@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "idea_id": 14,
+  "formula": "#22 Contrarian Flip",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 28.2 WEAK (no concrete marker, no stakes); rewritten inside #22 to 77.8 STRONG, same idea and formula, on-screen card kept",
+  "edit_notes": [
+    "Hard cuts only, cut on the syllable. No transitions, no zooms on the face, no intro frame.",
+    "Burn in captions for every spoken line; most people watch muted first.",
+    "Keep all text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One room, phone propped at chest height, window light on the face. No music with lyrics.",
+    "Export 1080x1920, 30fps. No logo, no title card."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, phone propped on a shelf at chest height. Static, no movement.",
+      "action": "Eyeline straight into the lens. Flat delivery, no smile until the last word.",
+      "spoken": "Boring works. Fun is why you quit.",
+      "on_screen": "BORING IS THE PROGRAM",
+      "edit": "Open on the first syllable. No lead-in frames, nothing before the line.",
+      "hold": 0.2
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "Small head shake on 'not this week'.",
+      "spoken": "Not this week. Week three, when it stops being new.",
+      "on_screen": "WEEK 3"
+    },
+    {
+      "camera": "Wide, sitting on the floor, a paper calendar taped to the wall behind you.",
+      "action": "Tap the calendar twice on 'survives', then let the hand drop.",
+      "spoken": "A program only works if it survives a bad week.",
+      "on_screen": "REPEAT IT ON A BAD WEEK"
+    },
+    {
+      "camera": "MCU back at the shelf, same framing as scene 1.",
+      "action": "Count the point on three fingers.",
+      "spoken": "The fun one changes every week. Nothing gets measured.",
+      "on_screen": "CHANGING IT EVERY WEEK"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "Push-up, split squat, row with a bag. One rep each, cut between them.",
+      "spoken": "Three moves. Same order. Monday, Wednesday, Friday.",
+      "on_screen": "3 MOVES - SAME ORDER"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands both in frame.",
+      "action": "Start the push-up, hold at the bottom while the line finishes.",
+      "spoken": "Push-ups. Split squats. Rows. Three hard sets each.",
+      "on_screen": "3 HARD SETS EACH"
+    },
+    {
+      "camera": "MCU, notebook in hand, held so the page is legible.",
+      "action": "Pen circles one number on the page.",
+      "spoken": "Two reps before you fail. Then one more rep next week.",
+      "on_screen": "+1 REP NEXT WEEK"
+    },
+    {
+      "camera": "MCU to camera, notebook down.",
+      "action": "Small shrug on the last two words.",
+      "spoken": "That's it. That's the whole program. It's boring.",
+      "on_screen": "THAT'S THE WHOLE PROGRAM"
+    },
+    {
+      "camera": "Wide, same floor, calendar behind you with three days crossed out.",
+      "action": "Gesture at the three crossed-out days, one at a time.",
+      "spoken": "Same four moves, three days a week, for months.",
+      "on_screen": "3 DAYS A WEEK"
+    },
+    {
+      "camera": "MCU, lean in, point at the lens once.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Comment PLAN and I'll send the four-move starter.",
+      "on_screen": "COMMENT PLAN"
+    }
+  ]
+}
