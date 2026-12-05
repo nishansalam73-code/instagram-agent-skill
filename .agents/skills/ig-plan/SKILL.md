@@ -1,100 +1,181 @@
 ---
 name: ig-plan
 description: >-
-  Build the week on Instagram - what to post, which format, when, and who to
-  engage with. Use when the user says "plan my week", "what should I post",
-  "content calendar", "I have nothing to post about", or wants a posting
-  schedule and an engagement list.
+  Turn a validated ig-trends research file into a dated 30-day Instagram
+  calendar - the day, the hook, the reel concept, the posting time and the CTA
+  for each one - with themes, hook formulas and asks kept far enough apart that
+  the month does not repeat itself. Use when the user says "plan my month",
+  "30-day content calendar", "what do I post and when", "schedule my next 30
+  days", or has a research file and does not know what to make first.
 ---
 
 # ig-plan
 
-The control room. Everything else in this pack executes; this decides what gets
-executed. Run it once a week, on the same day.
+The control room. `/ig-trends` decides what is worth making; this decides which
+day each idea gets, in what order, and what to say at the end of it.
 
-## Input
+It plans 30 days at a time on purpose. A week is too short to notice a theme
+repeating, and a month is short enough that the user can actually hold it in
+their head.
 
-If `~/.claude/instagram/voice.md`, `swipe.md` and `log.md` exist, read them.
-The swipe file is the user's own evidence from `/ig-viral` about which formulas
-are landing in their niche right now, and it outranks anything in this file.
-The log stops the plan repeating a theme from the last fortnight.
+## The rule that cannot bend
 
-If they do not exist, ask for four things and write them down:
+**No new ideas and no new numbers.** Every Reel in the calendar is an idea from
+a research file, carrying that file's evidence line. This skill never invents a
+topic, a statistic, a performance figure, or a filler idea to close a gap.
 
-1. What the user sells, and to whom.
-2. The three or four themes they want to be known for.
-3. What actually happened this week: a client call, a number, a mistake, a
-   thing they built, an argument they had. This is where posts come from.
-4. Ten accounts worth being visible to.
+If the research gives 13 usable ideas and the month has 15 slots, the month is
+13 Reels long, or the user runs `/ig-trends` again. `plan.py` stops with an
+error rather than pad the calendar. A made-up idea costs a real shooting day;
+a made-up number costs the account.
 
-## What to post
+## What it reads
 
-Four to five posts a week, and at least three of them Reels. Reels are the only
-format on Instagram that reliably reaches people who do not follow the account.
-Carousels go deep with the people who already do. Stories are daily and are
-planned separately.
+| file | what it supplies |
+| --- | --- |
+| `.agents/research/YYYY-MM-DD-*.json` | the scored ideas and their evidence. Newest file unless the user names one |
+| `~/.claude/instagram/voice.md` | the CTA keyword, the off-limits topics, the register |
+| `../ig-trends/score_ideas.py` | the voice guard and the band floors, so ranking matches the research |
+| `../ig-reel/hooks.json` | every `#id` in the plan has to exist there |
+| `~/.claude/instagram/plan.md` | the last plan, so last month's themes do not come straight back |
 
-Mix across the week, never two of the same type back to back:
+If there is no research file, stop. Run `/ig-trends` first. A calendar built
+without one is a list of guesses with dates on it.
 
-| type | share | job |
+## Step 1 - pick the file, and look at its date
+
+Take the newest `*.json` in `.agents/research/`. Read `meta.researched`. If it
+is more than 90 days old, say so in the receipt and offer a fresh
+`/ig-trends` run before planning a month on top of it. Trends move; a stale
+file is not wrong, it is just old, and the user should hear that before day 30.
+
+Read the voice profile here too, once. It is where the CTA keyword comes from
+and where the calendar could be built around something the account must not
+post.
+
+## Step 2 - build the calendar
+
+Start on a Monday. Three Reels a week is the default because it is the cadence
+the voice profile already talks about (Monday, Wednesday, Friday) and because
+it leaves room to actually shoot them.
+
+```bash
+cd .agents/skills/ig-plan
+python3 plan.py ../../research/2026-12-05-home-muscle-trends.json \
+  --start 2026-12-07 --days 30 --reels-per-week 3 --time 19:30 \
+  --out ../../plans/2026-12-07-30-day.md
+```
+
+| flag | default | what it does |
 | --- | --- | --- |
-| **Proof** | 1 per week | something that happened, with a number. Reel. |
-| **Teach** | 1 to 2 per week | one thing the viewer can do today. Reel or carousel. |
-| **Opinion** | 1 per week | a position that could lose you followers. Reel. |
-| **Story** | 1 per fortnight | a scene with a cost. Reel. |
-| **Offer** | 1 per fortnight | what you sell, said plainly, no apology. Carousel or stories. |
+| `--start` | today | first day of the window, `YYYY-MM-DD` |
+| `--days` | 30 | length of the window |
+| `--reels-per-week` | 3 | 2 Mon/Thu, 3 Mon/Wed/Fri, 4 Mon/Tue/Thu/Sat, 5 Mon-Fri |
+| `--days-of-week` | from the above | override it, `mon,wed,fri` or full names |
+| `--time` | 19:30 | the posting time written into each Reel row |
+| `--theme-gap` | 2 | Reels that must pass before a theme can return |
+| `--out` | none | write the markdown plan here |
+| `--json` | off | the plan and checks as JSON |
 
-For each slot give: the theme, the specific angle from what actually happened
-this week, the format, and the hook formula number from `ig-reel/hooks.json`.
-Not a topic, an angle. "AI" is not a plan. "The proposal we lost because the
-draft had an em dash in it" is a Reel.
+The script enforces three spacing rules, and each one is a real failure mode:
 
-## When to post
+- **The same theme cannot return within `--theme-gap` Reels.** This is the
+  repetition guard. Ten Reels about progression is a page people unfollow,
+  even when every Reel is good.
+- **The same hook formula cannot run back to back.** Two `#12 The Objection`
+  Reels in a row read as a template, because they are one.
+- **The same CTA cannot run twice in a row.** Rotate between the PLAN keyword,
+  a save, a send and a follow. Never two asks in one caption.
 
-Post when the user's audience is awake and not at work. For most consumer
-audiences that is early evening local time; for a business audience, early
-morning.
+It also refuses to schedule an idea whose evidence names no source, or one that
+trips the `/ig-trends` voice guard. Those are listed under `left out:` with the
+reason, and never quietly dropped.
 
-But say this plainly: **the hour matters far less than the first two seconds.**
-Instagram will keep showing a Reel for days if it performs, and will bury a
-well-timed one that does not. If the user is optimising posting times before
-their hooks work, they are polishing the wrong thing, and you should say so.
+## Step 3 - read the checks before showing the plan
 
-Anchor times to the audience's timezone, not the user's, if those differ.
+Ten checks run on the finished calendar. All ten have to pass.
 
-## The engagement round, which is not optional
+| check | if it fails |
+| --- | --- |
+| one row per day / weekday labels | a bug in the date window, not the content. Re-run with a clean `--start` |
+| reel days on cadence | `--days-of-week` disagreed with itself |
+| every reel has a full brief | an idea is missing a hook or a concept. Fix the research file |
+| hooks come from ig-reel | a `formula` string has no valid `#id`. Correct it to a real formula |
+| sources named | an idea has no `S#` in its evidence. Drop it or run `/ig-trends` |
+| no idea twice | the pool was smaller than the window. Lower `--reels-per-week` or add ideas |
+| themes N posts apart | too few themes for the month. This is the one to respect: run `/ig-trends` rather than lower `--theme-gap` |
+| no repeated formula / CTA back to back | only if there are fewer than two formulas or CTAs available |
 
-20 minutes a day, before posting, not after. Build a list of 10:
+Exit code is 1 when a check fails or the calendar is empty, so a wrapper
+script can gate on it.
 
-- **5 reach** - accounts with an audience the user wants, where a good comment
-  gets seen. Comment early, before the thread is 200 deep.
-- **3 peers** - same size, same field. This is the group that reciprocates.
-- **2 buyers** - people who could actually buy. Comment for weeks before any
-  DM, and never pitch in a comment.
+## Step 4 - hand each day to the right skill
 
-Hand the list to `/ig-comment`.
+The calendar is a brief, not a script. Each Reel row already has:
+
+- **the hook**, spoken and on screen, from the research file
+- **the concept** - one line on how to shoot it, so the day is not spent
+  deciding in front of the camera
+- **the formula** - pass it to `/ig-reel` so the hook gets scored
+- **the CTA** - exactly one ask
+
+So the handoff is short:
+
+```
+/ig-reel <idea title> - hook "<spoken hook>", formula <#id>, concept <concept line>
+/ig-caption - job A, keyword PLAN
+```
+
+Timing stays in `/ig-reel`: the beat sheet runs at the pace in the voice
+profile (170 wpm), not a default.
+
+A stories day is not filler. It teases the next Reel with a poll, so the people
+who already follow get a second look at it, and the final day collects
+questions for the next `/ig-trends` run.
+
+## Step 5 - the rhythm around the calendar
+
+- **Reels on the calendar days.** Three a week, shot in batches if that is
+  easier, posted on the day.
+- **Stories on the other days.** Three to five frames, a poll or a question box.
+- **20 minutes of commenting before posting, not after.** Five accounts with an
+  audience worth reaching, three peers the same size, two people who could
+  actually need the routine. Comment for weeks before any DM, and never pitch
+  in a comment. Hand the list to `/ig-comment`.
+- **The hour matters far less than the first two seconds.** Instagram will keep
+  showing a Reel for days if it performs and bury a well-timed one that does
+  not. If the user is tuning posting times before their hooks work, say that
+  out loud instead of moving the slot again.
 
 ## Output
 
+`--out` writes `.agents/plans/YYYY-MM-DD-30-day.md`:
+
+1. **Header** - window, the research file it came from and its date, the rhythm.
+2. **The calendar** - one block per day: date, slot, idea, hook, on-screen
+   text, concept, CTA, and for Reels the evidence line it stands on.
+3. **Held in reserve** - validated ideas the month did not need, so a slipped
+   day has a replacement that is already scored.
+4. **Checks** - the ten results, as run.
+
+Then print the receipt:
+
 ```
-WEEK OF SEP 15
-
-MON  engage only  (20 min, list below)
-TUE  7:30pm  REEL      PROOF    #5  Time Collapse   - 5hr proposal to 20 min
-WED  stories only + engage
-THU  7:00pm  CAROUSEL  TEACH    Job B caption       - the 4-slide clause breakdown
-FRI  7:30pm  REEL      OPINION  #2  Negative Command - stop doing discovery calls
-SAT  -
-SUN  6:00pm  REEL      STORY    #21 Mid-Sentence    - the refund email
-
-STORIES  every day, 3 to 5 frames, question box on Thursday.
-
-ENGAGE  (5 reach / 3 peers / 2 buyers)
-  ...
-
-Say "write Tuesday" and I will draft it.
+PLAN READY
+window:     2026-12-07 to 2027-01-05 (30 days)
+slots:      13 reels, 17 story days
+ideas used: 13 of 15 validated, 2 in reserve
+themes:     9 across 13 reels, 2 posts apart minimum
+checks:     10/10 passed
+saved:      .agents/plans/2026-12-07-30-day.md
+next:       /ig-reel on 2026-12-07 - #14 Boring is the program
 ```
 
-Write the plan to `~/.claude/instagram/plan.md` so the other skills can read
-it. Nothing is scheduled or posted anywhere. This is a plan and the user runs
-it.
+## What this skill does not do
+
+- It does not write scripts, captions, comments or DMs. It schedules the ideas
+  and hands each day to `/ig-reel` and `/ig-caption`.
+- It does not invent an idea, a trend or a number to fill a slot. A short
+  calendar is the honest one.
+- It does not post, schedule or scrape anything. The user runs the calendar.
+- It does not touch `skills/`. Everything it writes goes under `.agents/`.
