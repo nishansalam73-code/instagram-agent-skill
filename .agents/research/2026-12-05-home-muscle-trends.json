@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "niche": "home workouts, beginner fitness, muscle building without gym equipment",
+    "account": "@riseup1275",
+    "researched": "2026-12-05",
+    "voice_profile": "~/.claude/instagram/voice.md",
+    "scoring": "total = relevance*0.4 + originality*0.3 + potential*0.3"
+  },
+  "ideas": [
+    {
+      "id": 1,
+      "title": "Tutorial hell: 40 videos, no routine",
+      "spoken_hook": "Nobody tells you that watching more tutorials makes you worse at starting.",
+      "on_screen": "40 VIDEOS, NO ROUTINE",
+      "formula": "#3 Nobody Tells You",
+      "relevance": 9,
+      "originality": 8,
+      "potential": 8,
+      "voice_fit": 9,
+      "evidence": "S11: r/CalisthenicsBeginners post, 21 Aug 2026, 'stuck in tutorial hell ... every video has a slightly different structure'. S2: tutorials broke out for 44 accounts, median 4.5x (Virlo, 19 Nov 2026)."
+    },
+    {
+      "id": 2,
+      "title": "Progression without adding weight",
+      "spoken_hook": "You don't need heavier. You need harder.",
+      "on_screen": "NO WEIGHTS? GET HARDER",
+      "formula": "#7 Wrong Way, Right Way",
+      "relevance": 9,
+      "originality": 8,
+      "potential": 9,
+      "voice_fit": 9,
+      "evidence": "S12: three progression levers (volume, leverage, tempo), 11 Sep 2026. S4: strength is 30.3% of new workouts and 'make progression easier to understand' is named as the opportunity (Hyperhuman, 2 Sep 2026)."
+    },
+    {
+      "id": 3,
+      "title": "Twice a week is a real program",
+      "spoken_hook": "You're allowed to train twice a week.",
+      "on_screen": "2 DAYS IS ENOUGH",
+      "formula": "#20 Permission",
+      "relevance": 8,
+      "originality": 7,
+      "potential": 8,
+      "voice_fit": 10,
+      "evidence": "S13: beginner start is two full-body sessions a week, 2 sets, 2-3 reps in reserve (Trainera, 20 Nov 2026). S4: full session completion is 32%, up from 19% (Hyperhuman, 2 Sep 2026)."
+    },
+    {
+      "id": 4,
+      "title": "Your last rep looks like your first",
+      "spoken_hook": "If your last rep looks like your first, that set was easy.",
+      "on_screen": "THAT SET WAS EASY",
+      "formula": "#10 If This, Then Watch",
+      "relevance": 9,
+      "originality": 7,
+      "potential": 9,
+      "voice_fit": 9,
+      "evidence": "S12: aim for 2-3 reps in reserve, so the last rep should be slower and messier. S7: fact-led tips reached 3.79x usual views against 0.91x for the guilt-trip opener (Blossom, 30 Nov 2026)."
+    },
+    {
+      "id": 5,
+      "title": "Squats got easy, so you stopped training legs",
+      "spoken_hook": "Squats got easy, so you stopped training legs. Try this instead.",
+      "on_screen": "SQUATS GOT EASY?",
+      "formula": "#12 The Objection",
+      "relevance": 8,
+      "originality": 8,
+      "potential": 9,
+      "voice_fit": 8,
+      "evidence": "S12: move to the next variation once you clear the top of the rep range at 2 RIR. S13: progression ladders with split squats for beginners at home, 20 Nov 2026."
+    },
+    {
+      "id": 6,
+      "title": "Home training isn't the beginner version",
+      "spoken_hook": "Nobody tells you the home version isn't the easier version.",
+      "on_screen": "HOME ISN'T THE EASY OPTION",
+      "formula": "#3 Nobody Tells You",
+      "relevance": 8,
+      "originality": 9,
+      "potential": 8,
+      "voice_fit": 8,
+      "evidence": "S5: rising gym anxiety, not pandemic habit, is driving at-home demand; bodyweight and bands 'delivers' (Tidbits of Experience, 13 Oct 2026)."
+    },
+    {
+      "id": 7,
+      "title": "Sore for three days doesn't mean it worked",
+      "spoken_hook": "Sore for 3 days doesn't mean the workout worked.",
+      "on_screen": "SORE ISN'T PROOF",
+      "formula": "#12 The Objection",
+      "relevance": 8,
+      "originality": 8,
+      "potential": 8,
+      "voice_fit": 9,
+      "evidence": "S12: soreness peaks 24-72 hours and fades as the body adapts, 2 Sep 2026. S1: realism over hype is the trend, and no guaranteed-results language is the category requirement (VideoIdeas, 29 Sep 2026)."
+    },
+    {
+      "id": 8,
+      "title": "One shake a day is not your protein",
+      "spoken_hook": "If your protein is one shake a day, watch this.",
+      "on_screen": "ONE SHAKE ISN'T ENOUGH",
+      "formula": "#10 If This, Then Watch",
+      "relevance": 8,
+      "originality": 6,
+      "potential": 8,
+      "voice_fit": 9,
+      "evidence": "S13: protein target stated per kg of bodyweight, spread across meals, 20 Nov 2026. S12: 1.6-2.2 g per kg cited for beginners, 2 Sep 2026."
+    },
+    {
+      "id": 9,
+      "title": "Walking is trending and it still won't build your legs",
+      "spoken_hook": "Walking is trending. It still won't build your legs.",
+      "on_screen": "WALKING WON'T BUILD LEGS",
+      "formula": "#22 Contrarian Flip",
+      "relevance": 7,
+      "originality": 9,
+      "potential": 7,
+      "voice_fit": 8,
+      "evidence": "S3: Japanese walking search interest up 2,968% and walking yoga up 2,414% heading into 2026 (PureGym UK Fitness Report, 8 Dec 2025). S2: workout demos break out at a median 4.7x (Virlo, 19 Nov 2026)."
+    },
+    {
+      "id": 10,
+      "title": "The 15-minute version is the whole program",
+      "spoken_hook": "Stop training for 45 minutes. 15 is the whole program.",
+      "on_screen": "15 MIN IS THE PROGRAM",
+      "formula": "#2 Negative Command",
+      "relevance": 8,
+      "originality": 7,
+      "potential": 8,
+      "voice_fit": 9,
+      "evidence": "S4: 45.1% of new workouts are under 15 minutes, 2 Sep 2026. S9: 30-60s Reels had the highest reach rate in Socialinsider's sample (5.60%), decision inside 3 seconds (19 Nov 2026)."
+    },
+    {
+      "id": 11,
+      "title": "POV: 9pm, push-ups beside the bed",
+      "spoken_hook": "POV: it's 9pm and you're doing push-ups next to your bed.",
+      "on_screen": "9PM, BESIDE THE BED",
+      "formula": "#21 Mid-Sentence Start",
+      "relevance": 7,
+      "originality": 7,
+      "potential": 8,
+      "voice_fit": 6,
+      "notes": "POV opening is the strongest measured opener in Blossom's data but conflicts with the to-camera format in the voice profile; test as a deliberate exception.",
+      "evidence": "S6: POV openings reached 7.24x usual views against 1.30x for a tip-promise opener and 2.13x typical (Blossom, 14 Nov 2026)."
+    },
+    {
+      "id": 12,
+      "title": "A 60-second plank is a start, not a workout",
+      "spoken_hook": "A 60-second plank isn't a workout. It's a start.",
+      "on_screen": "PLANK ISN'T A WORKOUT",
+      "formula": "#12 The Objection",
+      "relevance": 6,
+      "originality": 8,
+      "potential": 6,
+      "voice_fit": 7,
+      "evidence": "S3: 'plank hover' micro-workout searches up 967% (PureGym, 8 Dec 2025). S1: micro-formats are rising but need a real training mechanism to keep credibility (29 Sep 2026)."
+    },
+    {
+      "id": 13,
+      "title": "Write it down or you didn't train",
+      "spoken_hook": "Stop tracking your sets in your head.",
+      "on_screen": "WRITE IT DOWN",
+      "formula": "#2 Negative Command",
+      "relevance": 7,
+      "originality": 7,
+      "potential": 7,
+      "voice_fit": 9,
+      "evidence": "S13: 'write down every set, because you cannot progress what you do not track', 20 Nov 2026."
+    },
+    {
+      "id": 14,
+      "title": "Boring is the program",
+      "spoken_hook": "Your program is supposed to be boring.",
+      "on_screen": "BORING IS THE PROGRAM",
+      "formula": "#22 Contrarian Flip",
+      "relevance": 8,
+      "originality": 8,
+      "potential": 8,
+      "voice_fit": 10,
+      "evidence": "S13: 'good beginner workouts at home look boring on paper, and that is fine', 20 Nov 2026. S1: realism over aesthetics is the 2026 shift (29 Sep 2026)."
+    },
+    {
+      "id": 15,
+      "title": "The muscle home workouts forget: your back",
+      "spoken_hook": "Nobody tells you home workouts skip the muscle that fixes your posture.",
+      "on_screen": "YOU'RE SKIPPING BACK",
+      "formula": "#3 Nobody Tells You",
+      "relevance": 9,
+      "originality": 9,
+      "potential": 8,
+      "voice_fit": 9,
+      "evidence": "S11: beginner routines requested as push/pull/legs and most at-home answers list push-ups and squats only (r/CalisthenicsBeginners, 21 Aug 2026). S13: row variations with a bag named for home beginners, 20 Nov 2026."
+    }
+  ]
+}
