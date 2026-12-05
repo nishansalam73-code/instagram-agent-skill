@@ -227,7 +227,55 @@ about half a second of beat length.
 
 ---
 
-## 8. Receipt
+## 8. Caption and hashtags
+
+**Job A** — the reel carries the hook, so the caption does the ask, the context and
+the search terms. Line one is the ask, inside the 125-character window; it is not a
+second hook.
+
+```
+Save this before your next set: 5 fixes to build muscle at home.
+
+Most beginners don't quit home training because they're short on gear. They quit because they do 14 moves instead of 4, stop each set when it gets uncomfortable instead of 2 reps before failure, skip legs, never add a rep, and get their protein in one shake.
+
+Four moves. 3 hard sets each. Split squats in there, because legs count. Add 1 rep a week. Protein at every meal.
+
+That's your home workout with no equipment, and it fits in 20 minutes, 3 days a week. It's boring, and boring is the bit nobody posts.
+
+#homeworkout #buildmuscle #beginnerworkout
+```
+
+- **Ask:** one — save it. It is the first line, at 64 characters, so it lands whole
+  before the cut.
+- **Why not PLAN here:** the keyword ask only works when it is said out loud in the
+  video as well. This script never says PLAN, so the caption asks for the save and
+  leaves the keyword for a reel that speaks it. If you add "Comment PLAN" to the CTA
+  beat, this line becomes "Comment PLAN and I'll send it over."
+- **Search terms:** "build muscle at home" (line 1), "home workout" and "no
+  equipment" (line 4) — written as phrases a person would type, not tags.
+- **Hashtags:** 3, all topic labels, below the fold. Instagram caps tags at five per
+  post since 18 December 2025, and `#fyp` / `#viral` do nothing.
+- **Voice:** contractions throughout, second person, numbers said flat (14 moves, 2
+  reps, 1 rep a week, 20 minutes, 3 days). One dry joke, on its own at the end of the
+  last line. No emoji, no brand talk, no medical claim, no invented history — the
+  only figures are instructions, not outcomes. No body talk, so nothing near the
+  before/after line.
+
+```
+CAPTION READY
+job:        A - the reel carries the hook
+voice:      loaded from ~/.claude/instagram/voice.md, applied to the draft
+visible:    64 of 125 characters, first line lands whole; feed cuts inside the second paragraph
+ask:        one, save this
+hashtags:   3
+search:     "build muscle at home" line 1, "home workout" + "no equipment" line 4
+linter:     READY (619 of 2200 chars, 9 PASS, 0 WARN)
+humanizer:  84.2 PASS (BURSTINESS 100, SLOP 100, VOICE 69.7)
+```
+
+---
+
+## 9. Receipt
 
 ```
 REEL READY
@@ -235,7 +283,7 @@ hook:       #2 Negative Command, scored {h[1]['score']:.1f} STRONG
 length:     {b['total_seconds']:.1f}s across {len(b['beats'])} beats at {int(b['wpm'])} wpm
 on-screen:  {len(cards)} cards
 humanizer:  0 artefacts stripped, human score 78.5 PASS
-caption:    run /ig-caption next
+caption:    section 8, caption.py READY (619 chars, 3 tags)
 
 Reply "yes" to log it, or tell me what to change.
 ```
