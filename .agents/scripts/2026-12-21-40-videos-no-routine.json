@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-21",
+  "idea_id": 1,
+  "formula": "#3 Nobody Tells You",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 50.8 OK in 12 words (4.4s, over the 3s hook window, no concrete marker); rewritten inside #3 to 81.4 STRONG in 8 words (2.9s), same idea and formula, on-screen card kept",
+  "edit_notes": [
+    "Hard cuts only, cut on the syllable. No transitions, no zooms on the face, no intro frame.",
+    "Burn in captions for every spoken line; most people watch muted first.",
+    "Keep all text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One room, paper calendar taped to the wall behind you, phone propped at chest height, window light on the face. No music with lyrics.",
+    "Export 1080x1920, 30fps. No logo, no title card."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, phone propped on a shelf at chest height. Static, no movement.",
+      "action": "Eyeline straight into the lens. Flat delivery, one small head shake on 'isn't'.",
+      "spoken": "Nobody tells you 40 videos isn't a routine.",
+      "on_screen": "40 VIDEOS, NO ROUTINE",
+      "edit": "Open on the first syllable. No lead-in frames, nothing before the line."
+    },
+    {
+      "camera": "Same MCU, seated on the floor near the wall. Jump cut, no transition.",
+      "action": "Tap the phone screen twice, one tap for each 'one more'.",
+      "spoken": "You watch one more. Then one more.",
+      "on_screen": "ONE MORE VIDEO"
+    },
+    {
+      "camera": "MCU, one step closer. Same room, same light.",
+      "action": "Open both hands apart on 'different structure', then let them drop.",
+      "spoken": "Every video has a slightly different structure.",
+      "on_screen": "EVERY VIDEO DIFFERS"
+    },
+    {
+      "camera": "Wide, sitting on the floor, paper calendar taped to the wall behind you with three days crossed out.",
+      "action": "Point at the blank calendar squares, not the phone. Hand drops on 'planning'.",
+      "spoken": "So you never start. You just keep planning.",
+      "on_screen": "PLANNING ISN'T STARTING"
+    },
+    {
+      "camera": "MCU back at the shelf, same framing as scene 1.",
+      "action": "Count the four moves on four fingers, one finger per move.",
+      "spoken": "Pick 4 moves. A push-up, split squat, row, glute bridge.",
+      "on_screen": "PICK 4 MOVES"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, calendar visible behind you.",
+      "action": "Point at three calendar days in a row, then tap the floor twice.",
+      "spoken": "Do them Monday, Wednesday, Friday. Same order.",
+      "on_screen": "MON, WED, FRI"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands both in frame.",
+      "action": "Start a push-up, hold at the bottom while the line finishes.",
+      "spoken": "Three hard sets each. Stop 2 reps before you fail.",
+      "on_screen": "3 HARD SETS EACH"
+    },
+    {
+      "camera": "MCU, notebook in hand, held so the page is legible.",
+      "action": "Pen circles one number on the page on 'write down'.",
+      "spoken": "Write down your reps. Add one rep next week.",
+      "on_screen": "+1 REP NEXT WEEK"
+    },
+    {
+      "camera": "MCU to camera, notebook down, calendar behind you.",
+      "action": "Gesture back at the calendar with one thumb. Small shrug on the last word.",
+      "spoken": "That's a routine. 40 videos never gave you one.",
+      "on_screen": "THAT'S A ROUTINE"
+    },
+    {
+      "camera": "MCU, lean in slightly, point at the lens once.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Send it to someone training at home with nothing.",
+      "on_screen": "SEND THIS"
+    }
+  ]
+}
