@@ -309,6 +309,26 @@ your name. If a draft needs a number you have not given, it comes back with
 2025 while this repo was being written, and the linter had the old number in it
 until the fact got checked. If something here contradicts what Instagram is
 doing when you read it, Instagram is right.
+## Official Reel publishing (optional)
+
+This repository also includes an experimental publishing workflow at
+`.agents/skills/ig-publish/`. It can publish Reels through Meta's official
+Instagram API when all account, app, hosting and scheduling requirements
+are met.
+
+It is not enabled automatically. It starts in dry-run mode, requires a
+professional Instagram account and valid Meta app permissions, and requires
+a public HTTPS URL for each finished video. The scheduler must run on an
+always-on machine or hosting service. Meta account restrictions can prevent
+publishing regardless of whether the code is configured correctly.
+
+See [the publishing skill](.agents/skills/ig-publish/SKILL.md) and
+[its setup guide](.agents/skills/ig-publish/SETUP.md) for requirements
+and safety gates. The first live post must be explicitly approved by the
+account owner. Never commit app secrets or access tokens.
+
+The general content skills remain draft-and-review tools; publishing
+is a separate, opt-in workflow.
 
 ## Files
 

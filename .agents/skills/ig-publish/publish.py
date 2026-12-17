@@ -28,6 +28,7 @@ The code is split by concern: store.py (state, token, lock, notify), checks.py
 (preflight to publish). This file is the CLI.
 """
 import argparse
+import hmac
 import json
 import pathlib
 import signal
@@ -82,9 +83,10 @@ def cmd_connect(args):
 def cmd_exchange(args):
     app_id, app_secret = app_credentials()
     expected = connect_state()
-    if expected and args.state and args.state != expected:
-        print("state mismatch: the redirect did not come from the URL this skill printed. "
-              "Start again with --connect.", file=sys.stderr)
+    supplied = (args.state or "").strip()
+    if not expected or not supplied or not hmac.compare_digest(supplied, expected):
+        print("OAuth state is missing or invalid. Start again with --connect.",
+              file=sys.stderr)
         return 2
     code = args.exchange.strip()
     if code.startswith("http"):
