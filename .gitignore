@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 *.tmp
+.agents/.state/
+.agents/.secrets/
+.agents/videos/
+.env
