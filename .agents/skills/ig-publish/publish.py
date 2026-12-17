@@ -83,11 +83,11 @@ def cmd_connect(args):
 def cmd_exchange(args):
     app_id, app_secret = app_credentials()
     expected = connect_state()
-supplied = (args.state or "").strip()
-if not expected or not supplied or not hmac.compare_digest(supplied, expected):
-    print("OAuth state is missing or invalid. Start again with --connect.",
-          file=sys.stderr)
-    return 2
+    supplied = (args.state or "").strip()
+    if not expected or not supplied or not hmac.compare_digest(supplied, expected):
+        print("OAuth state is missing or invalid. Start again with --connect.",
+              file=sys.stderr)
+        return 2
     code = args.exchange.strip()
     if code.startswith("http"):
         query = urllib.parse.parse_qs(urllib.parse.urlparse(code).query)
