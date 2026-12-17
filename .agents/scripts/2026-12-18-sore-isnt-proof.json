@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18",
+  "idea_id": 7,
+  "formula": "#12 The Objection",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 56.0 OK in 9 words (3.3s, over the 3s hook window); rewritten inside #12 to 59.0 OK in 8 words (2.9s), same idea and formula, on-screen card kept",
+  "edit_notes": [
+    "Hard cuts only, cut on the syllable. No transitions, no zooms on the face, no intro frame.",
+    "Burn in captions for every spoken line; most people watch muted first.",
+    "Keep all text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One room, sitting on the floor, phone propped at chest height, window light on the face. No music with lyrics.",
+    "Export 1080x1920, 30fps. No logo, no title card."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, sitting on the floor with knees up. Phone propped on a chair at chest height. Static.",
+      "action": "Eyeline straight into the lens. Flat delivery on the question, small nod on 'Fine'.",
+      "spoken": "Sore for 3 days? Fine. Try this instead.",
+      "on_screen": "SORE ISN'T PROOF",
+      "edit": "Open on the first syllable. No lead-in frames, nothing before the line."
+    },
+    {
+      "camera": "Same MCU, seated, back against the wall. Jump cut, no transition.",
+      "action": "Small head shake on 'isn't', then open one hand flat on 'something new'.",
+      "spoken": "Soreness isn't a scorecard. It means you did something new.",
+      "on_screen": "SORE ISN'T A SCORECARD"
+    },
+    {
+      "camera": "MCU, one step closer. Same room, same light.",
+      "action": "Raise two fingers on '24', then let the hand drop flat on 'fades'.",
+      "spoken": "It peaks at 24 to 72 hours. Then it fades.",
+      "on_screen": "PEAKS 24-72 HOURS"
+    },
+    {
+      "camera": "Same MCU, sit up off the wall.",
+      "action": "Tap your own chest once on 'body', then point at the floor on 'same workout'.",
+      "spoken": "Your body adapts. The same workout stops making you sore.",
+      "on_screen": "YOUR BODY ADAPTS"
+    },
+    {
+      "camera": "MCU to camera, closer. Jump cut.",
+      "action": "Small shrug, one corner of the mouth. No smile.",
+      "spoken": "That doesn't mean it stopped working.",
+      "on_screen": "STILL WORKING"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "Push-up position, one slow rep. Hold at the bottom while the line finishes.",
+      "spoken": "A hard set is the proof.",
+      "on_screen": "HARD SETS ARE PROOF"
+    },
+    {
+      "camera": "MCU, sitting back up, notebook in hand held so the page is legible.",
+      "action": "Pen circles one number on the page on 'write down'.",
+      "spoken": "Stop 2 reps before you fail. Write down the reps.",
+      "on_screen": "2 REPS BEFORE FAIL"
+    },
+    {
+      "camera": "MCU to camera, notebook down.",
+      "action": "Tap the pen twice on 'reps go up'. One nod.",
+      "spoken": "When those reps go up, it worked.",
+      "on_screen": "MORE REPS = IT WORKED"
+    },
+    {
+      "camera": "MCU, lean in slightly. Same framing as scene 1.",
+      "action": "Flat face through the first line, tiny shrug on 'The stairs count'.",
+      "spoken": "Sore or not, do the next session. The stairs count.",
+      "on_screen": "DO THE NEXT SESSION"
+    },
+    {
+      "camera": "MCU, point at the lens once, then drop the hand.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Save it for your next session.",
+      "on_screen": "SAVE THIS"
+    }
+  ]
+}
