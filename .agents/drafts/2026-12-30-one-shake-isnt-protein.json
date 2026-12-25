@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-30",
+  "idea_id": 8,
+  "formula": "#10 If This, Then Watch",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 37.8 WEAK in 10 words (3.5s) (over the 3s hook window, under 50); rewritten inside #10 If This, Then Watch to 51.8 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "protein shake",
+    "protein at each meal",
+    "home workout"
+  ],
+  "hashtags": [
+    "#protein",
+    "#homeworkout",
+    "#nutritiontips",
+    "#homecooking"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera at the kitchen counter, phone propped at chest height. One shaker on the counter.",
+      "action": "Point at the shaker on 'one shake', then straight at the lens on 'watch this'.",
+      "spoken": "If your protein is 1 shake, watch this.",
+      "on_screen": "ONE SHAKE ISN'T ENOUGH",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "Pick up the shaker, then set it down beside the plate.",
+      "spoken": "One shake is a small part of your day.",
+      "on_screen": "ONE SHAKE IS A START"
+    },
+    {
+      "camera": "MCU at the counter, face and plate in frame.",
+      "action": "Tap the counter three times, once for each meal.",
+      "spoken": "Your body needs protein across the day.",
+      "on_screen": "PROTEIN ACROSS THE DAY"
+    },
+    {
+      "camera": "Wide kitchen shot, three plates on the counter.",
+      "action": "Point at each plate in turn: breakfast, lunch, dinner.",
+      "spoken": "Breakfast, lunch, dinner. Add protein to each.",
+      "on_screen": "PROTEIN AT EACH MEAL"
+    },
+    {
+      "camera": "Close on the counter, face still in frame.",
+      "action": "Lift each item as you name it, then set it back down.",
+      "spoken": "Eggs. Beans. Chicken. Fish. Whatever fits your plate.",
+      "on_screen": "EGGS. BEANS. CHICKEN."
+    },
+    {
+      "camera": "MCU to camera, shaker in one hand, plate in the other.",
+      "action": "Hold the shaker up, then set it down and lift the plate.",
+      "spoken": "At home, a shake is easy. A meal is better.",
+      "on_screen": "A MEAL IS BETTER"
+    },
+    {
+      "camera": "MCU, one step closer. Jump cut.",
+      "action": "Point at the plates, then shake the head on 'Not one drink'.",
+      "spoken": "Aim for protein at every meal. Not one drink.",
+      "on_screen": "PROTEIN EVERY MEAL"
+    },
+    {
+      "camera": "Wide kitchen shot, same three plates in the same spots.",
+      "action": "Tap each plate once in the same order.",
+      "spoken": "Keep it simple. Same meals. Same portions.",
+      "on_screen": "SAME MEALS. SAME PORTIONS."
+    },
+    {
+      "camera": "MCU to camera, shaker pushed to the side of the frame.",
+      "action": "Slide the shaker away with one finger.",
+      "spoken": "When your meals carry protein, your shake is a backup.",
+      "on_screen": "SHAKE IS A BACKUP"
+    },
+    {
+      "camera": "MCU, lean in slightly, point at the lens once.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Send it to someone training at home with nothing.",
+      "on_screen": "SEND THIS"
+    }
+  ]
+}

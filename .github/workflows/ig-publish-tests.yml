@@ -4,16 +4,26 @@ on:
   push:
     paths:
       - ".agents/skills/ig-publish/**"
+      - ".agents/skills/ig-prep/**"
       - ".agents/skills/ig-script/**"
+      - ".agents/skills/ig-reel/**"
+      - ".agents/skills/ig-caption/**"
+      - ".agents/skills/ig-trends/**"
       - ".agents/plans/**"
       - ".agents/scripts/**"
+      - ".agents/drafts/**"
       - ".github/workflows/ig-publish-tests.yml"
   pull_request:
     paths:
       - ".agents/skills/ig-publish/**"
+      - ".agents/skills/ig-prep/**"
       - ".agents/skills/ig-script/**"
+      - ".agents/skills/ig-reel/**"
+      - ".agents/skills/ig-caption/**"
+      - ".agents/skills/ig-trends/**"
       - ".agents/plans/**"
       - ".agents/scripts/**"
+      - ".agents/drafts/**"
       - ".github/workflows/ig-publish-tests.yml"
 
 permissions:
@@ -32,6 +42,9 @@ jobs:
       - name: Run offline publishing tests
         working-directory: .agents/skills/ig-publish
         run: python -m unittest test_publish -v
+      - name: Run offline content prep tests
+        working-directory: .agents/skills/ig-prep
+        run: python -m unittest test_prep -v
       - name: Verify live publishing stays gated
         working-directory: .agents/skills/ig-publish
         run: |

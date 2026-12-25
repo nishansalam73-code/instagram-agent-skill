@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-11",
+  "idea_id": 15,
+  "formula": "#3 Nobody Tells You",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 50.8 OK in 12 words (4.2s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "home workout",
+    "row with a bag",
+    "back workout"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#backworkout",
+    "#beginnerworkout",
+    "#homefitness"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, seated on the floor. Phone propped at chest height. Static.",
+      "action": "Flat face on 'Nobody tells you', one nod on 'your back'.",
+      "spoken": "Nobody tells you home workouts skip your back.",
+      "on_screen": "YOU'RE SKIPPING BACK",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "One push-up, one squat, then stop and look at the lens.",
+      "spoken": "Push-ups and squats get all the attention at home.",
+      "on_screen": "PUSH-UPS GET ATTENTION"
+    },
+    {
+      "camera": "MCU, one step closer. Jump cut, no transition.",
+      "action": "Look left and right, then back at the lens.",
+      "spoken": "Your back gets none. That gap shows.",
+      "on_screen": "YOUR BACK GETS NONE"
+    },
+    {
+      "camera": "MCU, bag on the floor beside you, face and hands in frame.",
+      "action": "Lift the bag by its handles and set it in front of you.",
+      "spoken": "Add one row. A bag works fine.",
+      "on_screen": "ADD ONE ROW"
+    },
+    {
+      "camera": "Wide floor shot, hinged forward, full body in frame.",
+      "action": "Hinge forward and pull the bag to your ribs once.",
+      "spoken": "Hinge forward. Pull the bag to your ribs.",
+      "on_screen": "PULL TO YOUR RIBS"
+    },
+    {
+      "camera": "MCU, hinged forward, bag in hand, face still visible.",
+      "action": "Squeeze the shoulder blades at the top, then lower the bag slowly.",
+      "spoken": "Squeeze your shoulder blades. Then lower the bag slow.",
+      "on_screen": "SQUEEZE AND LOWER"
+    },
+    {
+      "camera": "MCU, sitting on the floor beside the bag.",
+      "action": "Hold up three fingers, then two.",
+      "spoken": "Three hard sets each side. Stop 2 short.",
+      "on_screen": "3 HARD SETS EACH"
+    },
+    {
+      "camera": "MCU to camera, back at the shelf. Jump cut.",
+      "action": "Point at an imaginary calendar twice, one for each row day.",
+      "spoken": "Rows twice a week. Same spot in the routine.",
+      "on_screen": "ROWS TWICE A WEEK"
+    },
+    {
+      "camera": "MCU, straight posture, lean in slightly.",
+      "action": "Tap your upper back once, then sit tall.",
+      "spoken": "Your back holds you upright all day.",
+      "on_screen": "YOUR BACK HOLDS YOU UP"
+    },
+    {
+      "camera": "MCU, point at the lens once, then drop the hand.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Send it to someone training at home with nothing.",
+      "on_screen": "SEND THIS"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-04",
+  "idea_id": 9,
+  "formula": "#22 Contrarian Flip",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 52.2 OK in 9 words (3.2s) (over the 3s hook window); rewritten inside #22 Contrarian Flip to 87.0 STRONG in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "leg workout",
+    "home workout",
+    "squats"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#legworkout",
+    "#beginnerworkout",
+    "#bodyweightworkout"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, standing in the room, phone propped at chest height. Static.",
+      "action": "Flat face on 'trending', small head shake on 'won't build your legs'.",
+      "spoken": "Walking is trending. Still won't build your legs.",
+      "on_screen": "WALKING WON'T BUILD LEGS",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "One small nod on 'good', then a flat hand on 'isn't'.",
+      "spoken": "Walking is good. It isn't a leg workout.",
+      "on_screen": "WALKING ISN'T LEG DAY"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "Tap one thigh, then take one step forward and stop.",
+      "spoken": "Your legs need load. Not just more steps.",
+      "on_screen": "LEGS NEED LOAD"
+    },
+    {
+      "camera": "Low angle on the floor, face and legs in frame.",
+      "action": "One squat, one split squat, one glute bridge. Cut between them.",
+      "spoken": "Squats. Split squats. Glute bridges. All at home.",
+      "on_screen": "SQUAT. SPLIT SQUAT. BRIDGE."
+    },
+    {
+      "camera": "Low angle on the floor, start a squat and hold at the bottom.",
+      "action": "Hold the bottom while the line finishes, then stand.",
+      "spoken": "Three hard sets each. Stop 2 reps before you fail.",
+      "on_screen": "3 HARD SETS EACH"
+    },
+    {
+      "camera": "Wide floor shot, push-up position, full body in frame.",
+      "action": "One push-up, then one row with a bag. Cut between them.",
+      "spoken": "Push-ups and rows round out the routine.",
+      "on_screen": "PUSH-UPS AND ROWS"
+    },
+    {
+      "camera": "MCU, sitting on the floor, calendar taped to the wall behind you.",
+      "action": "Point at three days on the calendar, one at a time.",
+      "spoken": "Do it Monday, Wednesday, Friday. Same moves.",
+      "on_screen": "MON, WED, FRI"
+    },
+    {
+      "camera": "MCU to camera, same framing as scene 1. Jump cut.",
+      "action": "Shrug once on 'stays', then point at the floor.",
+      "spoken": "Walking stays. It just isn't your strength work.",
+      "on_screen": "WALKING STAYS"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible.",
+      "action": "Circle one number, then add one tally mark.",
+      "spoken": "Add one rep next week. Write the number down.",
+      "on_screen": "+1 REP NEXT WEEK"
+    },
+    {
+      "camera": "MCU, lean in slightly, point at the lens once.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Comment PLAN and I'll send the four-move starter.",
+      "on_screen": "COMMENT PLAN"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "idea_id": 13,
+  "formula": "#2 Negative Command",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "",
+  "search_terms": [
+    "home workout plan",
+    "write down",
+    "track your reps"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#workouttracking",
+    "#beginnerworkout",
+    "#fitnessjournal"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, notebook in hand, phone at chest height. Static.",
+      "action": "Tap your temple once on 'in your head', then drop the hand.",
+      "spoken": "Stop tracking your sets in your head.",
+      "on_screen": "WRITE IT DOWN",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "Open the notebook and hold it up to the lens.",
+      "spoken": "If it isn't written, it didn't happen.",
+      "on_screen": "IF IT'S NOT WRITTEN"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible.",
+      "action": "Point at a blank line, then at the empty page.",
+      "spoken": "You remember the hard set. You forget the number.",
+      "on_screen": "YOU FORGET THE NUMBER"
+    },
+    {
+      "camera": "Close on the notebook, face in frame.",
+      "action": "Write one short line with a pen.",
+      "spoken": "Paper and pen. One line per set.",
+      "on_screen": "PAPER AND PEN"
+    },
+    {
+      "camera": "Same close shot, pen moving across the page.",
+      "action": "Tap each part of the line on the page as you name it.",
+      "spoken": "Write the move. The reps. The weight or band.",
+      "on_screen": "MOVE. REPS. WEIGHT."
+    },
+    {
+      "camera": "MCU, notebook held steady, page legible.",
+      "action": "Flip back one page and tap the old numbers.",
+      "spoken": "Three sets. Copy the numbers from last week.",
+      "on_screen": "CHECK LAST WEEK"
+    },
+    {
+      "camera": "Close on the notebook, pen in frame.",
+      "action": "Circle one number, then add one tally mark beside it.",
+      "spoken": "Beat one number. Add one rep or one set.",
+      "on_screen": "BEAT ONE NUMBER"
+    },
+    {
+      "camera": "MCU to camera, notebook down, phone up.",
+      "action": "Tap the phone screen twice, then turn it toward the lens.",
+      "spoken": "No notebook? Use your phone notes. Same thing.",
+      "on_screen": "USE YOUR PHONE"
+    },
+    {
+      "camera": "MCU, notebook and phone both down, lean in slightly.",
+      "action": "Tap the notebook once, then point at the lens.",
+      "spoken": "Progress is a list. Not a feeling in your head.",
+      "on_screen": "PROGRESS IS A LIST"
+    },
+    {
+      "camera": "MCU to camera, point at the lens once, then drop the hand.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Follow for the next one. No equipment, no gym.",
+      "on_screen": "FOLLOW FOR MORE"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-28",
+  "idea_id": 6,
+  "formula": "#3 Nobody Tells You",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 52.2 OK in 10 words (3.5s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 7 words (2.5s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "home workout",
+    "beginner workout",
+    "home training"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#beginnerworkout",
+    "#homefitness",
+    "#bodyweightworkout"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, seated on the floor against the wall. Phone propped at chest height. Static.",
+      "action": "Eyeline straight into the lens. Small head shake on 'Nobody tells you'.",
+      "spoken": "Nobody tells you home training isn't easier.",
+      "on_screen": "HOME ISN'T THE EASY OPTION",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "Look around the room, then back to the lens on 'with you'.",
+      "spoken": "At home, every excuse is in the room with you.",
+      "on_screen": "EXCUSES ARE IN THE ROOM"
+    },
+    {
+      "camera": "Wide, sitting on the floor, empty space around you.",
+      "action": "Count three things on three fingers, then let the hand drop.",
+      "spoken": "No rack. No spotter. No one to impress.",
+      "on_screen": "NO RACK. NO SPOTTER."
+    },
+    {
+      "camera": "MCU to camera, closer. Jump cut.",
+      "action": "Flat face. One small nod on 'isn't easier'.",
+      "spoken": "That's harder to start. It isn't easier.",
+      "on_screen": "HARDER TO START"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands in frame.",
+      "action": "Tap the floor twice with a flat palm.",
+      "spoken": "The floor still asks for real work.",
+      "on_screen": "REAL WORK"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "One push-up, one split squat, one row with a bag. Cut between them.",
+      "spoken": "Push-ups. Split squats. Rows with a bag.",
+      "on_screen": "PUSH. SQUAT. ROW."
+    },
+    {
+      "camera": "Low angle on the floor, start a push-up and hold at the bottom.",
+      "action": "Hold the bottom while the line finishes, then stand up.",
+      "spoken": "Three hard sets. Stop 2 reps before you fail.",
+      "on_screen": "3 HARD SETS"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible.",
+      "action": "Pen writes one line, then circles the rep number.",
+      "spoken": "No machine counts the reps for you. Write them down.",
+      "on_screen": "COUNT YOUR OWN REPS"
+    },
+    {
+      "camera": "Wide, same floor, sitting with the notebook down.",
+      "action": "Shrug once, then look straight at the lens.",
+      "spoken": "Home training is the honest version. Not the easy one.",
+      "on_screen": "HOME ISN'T EASY"
+    },
+    {
+      "camera": "MCU to camera, lean in slightly.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Save it for your next session.",
+      "on_screen": "SAVE THIS"
+    }
+  ]
+}

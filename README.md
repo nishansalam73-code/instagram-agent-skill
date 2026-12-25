@@ -331,6 +331,16 @@ account owner. Never commit app secrets or access tokens.
 The general content skills remain draft-and-review tools; publishing
 is a separate, opt-in workflow.
 
+## Offline Reel drafts (optional)
+
+The workflow at `.agents/skills/ig-prep/` builds draft scenes, captions,
+hashtags and shoot documents from the content plan. Every draft is checked by
+`ig-script` and `ig-caption` before it is saved. Drafts stay in `.agents/drafts/`
+and are not read by the publishing scheduler. Nothing connects to Instagram,
+uploads video or publishes a post.
+
+See [the draft prep skill](.agents/skills/ig-prep/SKILL.md) for commands.
+
 ## Files
 
 ```

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-25",
+  "idea_id": 5,
+  "formula": "#12 The Objection",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 60.8 OK in 11 words (3.9s) (over the 3s hook window); rewritten inside #12 The Objection to 59.0 OK in 7 words (2.5s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "split squat",
+    "home workout",
+    "leg workout"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#splitsquat",
+    "#legworkout",
+    "#beginnerworkout"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, phone propped on a shelf at chest height. Static.",
+      "action": "Flat face on the question, then a small shrug on 'Fine'.",
+      "spoken": "Squats got easy? Fine. Try this instead.",
+      "on_screen": "SQUATS GOT EASY?",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "MCU, one step closer. Jump cut, no transition.",
+      "action": "Tap one thigh twice, then give a small nod.",
+      "spoken": "Easy squats mean your legs adapted. Good.",
+      "on_screen": "YOUR LEGS ADAPTED"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "Step one foot back toward a chair behind you.",
+      "spoken": "Now make the same move harder. Split squat.",
+      "on_screen": "SPLIT SQUAT"
+    },
+    {
+      "camera": "Low angle on the floor, legs and face both in frame.",
+      "action": "Place the back foot on the chair and the front foot flat on the floor.",
+      "spoken": "Back foot on a chair. Front foot on the floor.",
+      "on_screen": "BACK FOOT ON CHAIR"
+    },
+    {
+      "camera": "Same low angle, hold steady through the rep.",
+      "action": "Lower slowly, then point at the front knee.",
+      "spoken": "Lower slow. Front knee tracks over your toes.",
+      "on_screen": "LOWER SLOW"
+    },
+    {
+      "camera": "MCU on the floor, full body in frame.",
+      "action": "Stand up through the front foot, then mark one rep with a finger.",
+      "spoken": "Stand up through the front foot. That's one rep.",
+      "on_screen": "ONE REP"
+    },
+    {
+      "camera": "MCU, sitting on the floor beside the chair.",
+      "action": "Count three sets on three fingers, then hold two fingers up.",
+      "spoken": "Three hard sets each side. Stop 2 reps short.",
+      "on_screen": "3 HARD SETS EACH SIDE"
+    },
+    {
+      "camera": "Low angle, same setup. Hold the bottom of the split squat.",
+      "action": "Pause at the bottom for one second, then stand.",
+      "spoken": "Next week, hold the bottom for one second.",
+      "on_screen": "HOLD ONE SECOND"
+    },
+    {
+      "camera": "MCU to camera, back at the shelf. Jump cut.",
+      "action": "One small thumbs-up at chest height. No big smile.",
+      "spoken": "Squats didn't stop working. You got stronger.",
+      "on_screen": "YOU GOT STRONGER"
+    },
+    {
+      "camera": "MCU, lean in slightly, point at the lens once.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Comment PLAN and I'll send the four-move starter.",
+      "on_screen": "COMMENT PLAN"
+    }
+  ]
+}

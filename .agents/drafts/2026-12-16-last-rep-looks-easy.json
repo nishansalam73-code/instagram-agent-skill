@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-16",
+  "idea_id": 4,
+  "formula": "#10 If This, Then Watch",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 45.0 WEAK in 12 words (4.2s) (over the 3s hook window, under 50); rewritten inside #10 If This, Then Watch to 62.6 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "last rep",
+    "hard set",
+    "home workout"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#beginnerworkout",
+    "#musclebuilding",
+    "#strengthtraining"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, seated on the floor. Phone propped at chest height. Static.",
+      "action": "Flat face on the question, small head shake on 'stop'.",
+      "spoken": "If rep 8 looks like rep 1, stop.",
+      "on_screen": "THAT SET WAS EASY",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Wide floor shot, push-up position, full body in frame.",
+      "action": "Do one slow rep, then look at the lens.",
+      "spoken": "Your last reps should slow down. Not speed up.",
+      "on_screen": "LAST REPS SLOW DOWN"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands in frame.",
+      "action": "Start a rep and pause halfway down.",
+      "spoken": "If rep 8 looks easy, the set was light.",
+      "on_screen": "THE SET WAS LIGHT"
+    },
+    {
+      "camera": "MCU to camera, one step closer. Jump cut.",
+      "action": "Count two reps out loud on your fingers, mouth clearly moving.",
+      "spoken": "Count every rep out loud. Let the camera hear it.",
+      "on_screen": "COUNT REPS OUT LOUD"
+    },
+    {
+      "camera": "Low angle on the floor, hold the bottom of a rep.",
+      "action": "Hold two fingers up, then finish the rep.",
+      "spoken": "Stop two reps before you fail. Not at failure.",
+      "on_screen": "STOP 2 REPS SHORT"
+    },
+    {
+      "camera": "MCU, sitting up, one hand on the floor.",
+      "action": "Tap two fingers on the floor, then nod.",
+      "spoken": "Two reps left. They should feel hard.",
+      "on_screen": "TWO HARD REPS LEFT"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible.",
+      "action": "Write the rep count and circle it.",
+      "spoken": "Write down the rep count. That's your number.",
+      "on_screen": "WRITE THE COUNT"
+    },
+    {
+      "camera": "MCU, notebook down, lean in slightly.",
+      "action": "Hold up one finger, then tap the notebook.",
+      "spoken": "Next week, beat that number by one rep.",
+      "on_screen": "BEAT IT BY ONE REP"
+    },
+    {
+      "camera": "MCU to camera, same framing as scene 1. Jump cut.",
+      "action": "One slow nod on 'shows', then a small shrug.",
+      "spoken": "Every set should have a last rep that shows.",
+      "on_screen": "MAKE THE LAST REP COUNT"
+    },
+    {
+      "camera": "MCU, point at the lens once, then drop the hand.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Comment PLAN and I'll send the four-move starter.",
+      "on_screen": "COMMENT PLAN"
+    }
+  ]
+}

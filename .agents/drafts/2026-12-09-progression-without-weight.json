@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-09",
+  "idea_id": 2,
+  "formula": "#7 Wrong Way, Right Way",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "",
+  "search_terms": [
+    "home workout",
+    "push-up",
+    "split squat"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#pushups",
+    "#squats",
+    "#beginnerworkout"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, phone propped at chest height. Static.",
+      "action": "Flat face on 'heavier', small nod on 'harder'.",
+      "spoken": "You don't need heavier. You need harder.",
+      "on_screen": "NO WEIGHTS? GET HARDER",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, seated on the floor. Jump cut, no transition.",
+      "action": "Hold one hand up like a weight, then let it drop.",
+      "spoken": "Adding weight is one way. It isn't the only way.",
+      "on_screen": "WEIGHT ISN'T THE ONLY WAY"
+    },
+    {
+      "camera": "Wide floor shot, push-up position, full body in frame.",
+      "action": "Get into a push-up position and pause.",
+      "spoken": "Do the same push-up. Change just one thing.",
+      "on_screen": "CHANGE ONE THING"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands in frame.",
+      "action": "Lower slowly for one rep, counting the seconds with fingers.",
+      "spoken": "Slow the lowering down. Three full seconds each rep.",
+      "on_screen": "SLOW THE LOWERING"
+    },
+    {
+      "camera": "Same low angle, hold steady.",
+      "action": "Pause at the bottom of the push-up for one second.",
+      "spoken": "Pause at the bottom. Hold for one full second.",
+      "on_screen": "PAUSE AT THE BOTTOM"
+    },
+    {
+      "camera": "Close on the hands and face, floor level.",
+      "action": "Bring both hands closer together, then look at the lens.",
+      "spoken": "Move your hands closer. Same push-up, much harder.",
+      "on_screen": "HANDS CLOSER"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, split squat position.",
+      "action": "Lower into a split squat slowly, then stand up.",
+      "spoken": "Take a split squat. Lower for three seconds.",
+      "on_screen": "LOWER FOR 3 SECONDS"
+    },
+    {
+      "camera": "Low angle on the floor, face and legs in frame.",
+      "action": "Start a rep, hold two fingers up before the bottom.",
+      "spoken": "Three hard sets. Stop 2 reps before you fail.",
+      "on_screen": "3 HARD SETS"
+    },
+    {
+      "camera": "MCU to camera, back at the shelf. Jump cut.",
+      "action": "Shrug once, then tap the floor.",
+      "spoken": "Harder is a choice. Heavier is only one option.",
+      "on_screen": "CHOOSE HARDER"
+    },
+    {
+      "camera": "MCU, lean in slightly.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Save it for your next session.",
+      "on_screen": "SAVE THIS"
+    }
+  ]
+}

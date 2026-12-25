@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-14",
+  "idea_id": 3,
+  "formula": "#20 Permission",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 48.2 WEAK in 7 words (2.5s) (under 50); rewritten inside #20 Permission to 77.8 STRONG in 7 words (2.5s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "home workout",
+    "twice a week",
+    "beginner workout"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#beginnerworkout",
+    "#musclebuilding",
+    "#homefitness"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, phone propped at chest height. Static.",
+      "action": "Hold up two fingers on '2 days', then one small nod.",
+      "spoken": "You only need 2 days a week.",
+      "on_screen": "2 DAYS IS ENOUGH",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "Tap the floor twice, one for each session.",
+      "spoken": "Two full-body sessions. That's the whole week.",
+      "on_screen": "TWO FULL-BODY SESSIONS"
+    },
+    {
+      "camera": "MCU, count moves on four fingers.",
+      "action": "Count four moves on four fingers, one finger per move.",
+      "spoken": "Pick four moves. Push, squat, row, bridge.",
+      "on_screen": "PICK 4 MOVES"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands in frame.",
+      "action": "Start a push-up, count two sets on two fingers, stop short of the bottom.",
+      "spoken": "Two sets each. Stop 2 reps before you fail.",
+      "on_screen": "2 SETS EACH"
+    },
+    {
+      "camera": "Wide, sitting on the floor, calendar taped to the wall behind you.",
+      "action": "Point at Monday and Thursday on the calendar.",
+      "spoken": "Monday and Thursday. Same four moves, same order.",
+      "on_screen": "MONDAY AND THURSDAY"
+    },
+    {
+      "camera": "MCU to camera, closer. Jump cut.",
+      "action": "Shrug once, then hold one palm up on 'Don't add more'.",
+      "spoken": "Miss a day? Do the next one. Don't add more.",
+      "on_screen": "DO THE NEXT ONE"
+    },
+    {
+      "camera": "MCU, one step closer. Same room, same light.",
+      "action": "Tap two fingers on the knee, then make a small circle with one hand.",
+      "spoken": "Two days you repeat beats five you skip.",
+      "on_screen": "2 DAYS YOU REPEAT"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible.",
+      "action": "Write one number and circle it.",
+      "spoken": "Write the reps down. Add one next week.",
+      "on_screen": "WRITE THE REPS DOWN"
+    },
+    {
+      "camera": "MCU to camera, notebook down, small nod.",
+      "action": "One nod on 'keep', relaxed shoulders.",
+      "spoken": "A real program is one you can keep.",
+      "on_screen": "ONE YOU CAN KEEP"
+    },
+    {
+      "camera": "MCU, lean in slightly, point at the lens once.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Follow for the next one. No equipment, no gym.",
+      "on_screen": "FOLLOW FOR MORE"
+    }
+  ]
+}

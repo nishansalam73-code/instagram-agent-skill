@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-23",
+  "idea_id": 10,
+  "formula": "#2 Negative Command",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 83.2 STRONG in 10 words (3.5s) (over the 3s hook window); rewritten inside #2 Negative Command to 83.2 STRONG in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "15 minute home workout",
+    "home workout routine",
+    "no equipment workout"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#homeworkoutroutine",
+    "#beginnerworkout",
+    "#musclebuilding"
+  ],
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, phone propped at chest height. A timer is already running on the phone beside you.",
+      "action": "Eyeline straight into the lens. Point at the timer on '45', then hold up one hand on '15'.",
+      "spoken": "Stop training 45 minutes. 15 is the program.",
+      "on_screen": "15 MIN IS THE PROGRAM",
+      "edit": "Open on the timer already moving. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, seated on the floor. Jump cut, no transition.",
+      "action": "Small shrug, then tap the floor twice.",
+      "spoken": "You don't need a longer workout. You need less sitting.",
+      "on_screen": "LONGER ISN'T BETTER"
+    },
+    {
+      "camera": "MCU, one step closer. Same room, same light.",
+      "action": "Count four moves on four fingers, one finger per move.",
+      "spoken": "Pick four moves. Push-up, split squat, row, glute bridge.",
+      "on_screen": "PICK 4 MOVES"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame. The timer stays visible on the phone.",
+      "action": "Move through the first two moves at normal pace, then pause on the cut.",
+      "spoken": "Do them back to back. Rest, then go again.",
+      "on_screen": "BACK TO BACK"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands in frame.",
+      "action": "Start a push-up, hold at the bottom while the line finishes.",
+      "spoken": "Three rounds. Stop 2 reps before you fail.",
+      "on_screen": "3 ROUNDS, 2 REPS SHORT"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible to the lens.",
+      "action": "Pen writes one line, then taps the rep number.",
+      "spoken": "Write your reps down. Add one next week.",
+      "on_screen": "WRITE IT DOWN"
+    },
+    {
+      "camera": "MCU to camera, timer in the foreground.",
+      "action": "Tap the timer once as it stops, then look back at the lens.",
+      "spoken": "The timer says 15. Your legs say it worked.",
+      "on_screen": "15 MINUTES DONE"
+    },
+    {
+      "camera": "Wide, same floor, empty room around you.",
+      "action": "Look left, look right, then back to the lens.",
+      "spoken": "No gym. No drive. No excuse to skip.",
+      "on_screen": "NO GYM. NO EXCUSE."
+    },
+    {
+      "camera": "MCU, lean in slightly. Same framing as scene 1.",
+      "action": "One flat hand on the floor, then one nod.",
+      "spoken": "This is the whole program. Not a warm-up.",
+      "on_screen": "THE WHOLE PROGRAM"
+    },
+    {
+      "camera": "MCU to camera, point at the lens once, then drop the hand.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Follow for the next one. No equipment, no gym.",
+      "on_screen": "FOLLOW FOR MORE"
+    }
+  ]
+}
