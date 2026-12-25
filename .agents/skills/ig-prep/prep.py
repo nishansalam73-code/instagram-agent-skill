@@ -13,6 +13,13 @@ document. It validates each draft with the existing ig-script and ig-caption
 tools before it writes anything. It never connects to the network, never
 touches a video, never edits .agents/scripts and never publishes.
 
+Script validation checks format, timing, CTA match, caption rules and the voice
+guard. It does NOT verify factual truth. Complete FACT_CHECK.md before filming
+or publishing. Captions that promise a manual DM need FULFILLMENT.md.
+
+Overdue Reel dates are marked OVERDUE, not upcoming. Old drafts stay available
+for review or repurpose.
+
 Drafts go to .agents/drafts/ by default. A finished script in .agents/scripts/
 is never overwritten. Promote a draft by reviewing it and copying it into
 .agents/scripts/ yourself.
@@ -24,6 +31,8 @@ import re
 import subprocess
 import sys
 import tempfile
+from datetime import date as date_cls, datetime
+from zoneinfo import ZoneInfo
 
 HERE = pathlib.Path(__file__).resolve().parent
 SKILLS = HERE.parent
@@ -44,6 +53,14 @@ DEFAULT_SCRIPTS = AGENTS / "scripts"
 DEFAULT_DRAFTS = AGENTS / "drafts"
 WPM = 170
 TARGET_SECONDS = 30
+TZ = ZoneInfo("Asia/Kolkata")
+FACT_CHECK_NOTE = ("Script validation checks format and voice rules, not factual truth. "
+                   "Complete FACT_CHECK.md before filming or publishing.")
+FULFILLMENT_NOTE = ("No automated DM exists. "
+                    "Follow FULFILLMENT.md before publishing.")
+DM_PROMISE_RE = re.compile(
+    r"(?i)(?:\bcomment\s+plan\b[^.\n]*(?:\bby\s+dm\b|\bi'?ll\s+send\b|\bdm\s+you\b)"
+    r"|\bi'?ll\s+send\b[^.\n]*\bby\s+dm\b)")
 DEFAULT_EDIT_NOTES = [
     "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
     "Burn in captions for the whole body; most people watch muted first.",
@@ -56,6 +73,29 @@ PLAN_CHECK_RE = re.compile(r"checks:\s+(\d+)/(\d+)\s+passed")
 
 class PrepError(Exception):
     pass
+
+
+def resolve_today(value):
+    if not value:
+        return datetime.now(TZ).date()
+    try:
+        return date_cls.fromisoformat(value)
+    except ValueError as exc:
+        raise PrepError(f"--today must be YYYY-MM-DD, got '{value}'") from exc
+
+
+def timing_for(date_text, today):
+    day = date_cls.fromisoformat(date_text)
+    if day < today:
+        return "OVERDUE"
+    if day == today:
+        return "TODAY"
+    return "UPCOMING"
+
+
+def dm_promise_in(payload, caption):
+    pieces = [caption or ""] + [s.get("spoken", "") for s in payload.get("scenes", [])]
+    return bool(DM_PROMISE_RE.search(" ".join(pieces)))
 
 
 def slugify(text):
@@ -171,6 +211,8 @@ def build_payload(day, blueprint):
         "hook_note": hook_note_for(day, blueprint),
         "search_terms": [t.strip() for t in blueprint.get("search_terms", []) if t.strip()],
         "hashtags": [t.strip() for t in blueprint.get("hashtags", []) if t.strip()],
+        "draft": True,
+        "fact_check": "pending",
         "edit_notes": blueprint.get("edit_notes") or list(DEFAULT_EDIT_NOTES),
         "scenes": json.loads(json.dumps(scenes)),
     }
@@ -240,27 +282,42 @@ def _remove_old_draft(out_dir, date, keep_base):
                 pass
 
 
-def cmd_list(args):
+def cmd_list(args, today):
     days = load_plan(args.plan)
     scripts_dir = pathlib.Path(args.scripts_dir).expanduser()
     out_dir = pathlib.Path(args.out_dir).expanduser()
-    print(f"{'date':<12} {'idea':<7} {'state':<9} title")
+    print(f"{'date':<12} {'idea':<7} {'state':<9} {'timing':<9} title")
     counts = {"finished": 0, "draft": 0, "none": 0}
+    drafted_by_timing = {"OVERDUE": 0, "TODAY": 0, "UPCOMING": 0}
+    overdue_unfinished = []
     for day in days:
+        timing = timing_for(day["date"], today)
         if find_finished_script(scripts_dir, day["date"]):
             state = "finished"
         elif find_draft(out_dir, day["date"]):
             state = "draft"
+            drafted_by_timing[timing] += 1
         else:
             state = "none"
         counts[state] += 1
-        print(f"{day['date']:<12} #{day['idea_id']:<6} {state:<9} {day['title']}")
+        if state != "finished" and timing == "OVERDUE":
+            overdue_unfinished.append(f"{day['date']}({state})")
+        print(f"{day['date']:<12} #{day['idea_id']:<6} {state:<9} {timing:<9} {day['title']}")
     print(f"\n{len(days)} reels: {counts['finished']} finished, "
           f"{counts['draft']} drafted, {counts['none']} with no draft")
+    print(f"drafts: {drafted_by_timing['OVERDUE']} overdue, "
+          f"{drafted_by_timing['TODAY']} today, "
+          f"{drafted_by_timing['UPCOMING']} upcoming")
+    if overdue_unfinished:
+        print(f"WARNING: {len(overdue_unfinished)} Reel day(s) are overdue and not finished: "
+              + ", ".join(overdue_unfinished))
+        print("         Past Reel dates are not upcoming. Old drafts stay available for "
+              "review or repurpose; do not count them as future posts.")
+    print(f"NOTE    {FACT_CHECK_NOTE}")
     return 0
 
 
-def cmd_check(args):
+def cmd_check(args, today):
     plan_days = load_plan(args.plan)
     out_dir = pathlib.Path(args.out_dir).expanduser()
     if args.dates or args.all:
@@ -276,20 +333,24 @@ def cmd_check(args):
 
     failures = 0
     checked = 0
+    checked_by_timing = {"OVERDUE": 0, "TODAY": 0, "UPCOMING": 0}
+    dm_notes = 0
     for day in selected:
+        timing = timing_for(day["date"], today)
         base = find_draft(out_dir, day["date"])
         if not base:
             if args.dates:
-                print(f"MISSING {day['date']} #{day['idea_id']}: no draft in {out_dir}")
+                print(f"MISSING [{timing}] {day['date']} #{day['idea_id']}: no draft in {out_dir}")
                 failures += 1
             continue
         stem = base.with_suffix("")
         json_path = pathlib.Path(str(stem) + ".json")
         caption_path = pathlib.Path(str(stem) + ".caption.txt")
         if not caption_path.exists():
-            print(f"FAIL    {day['date']} #{day['idea_id']}: missing caption file")
+            print(f"FAIL    [{timing}] {day['date']} #{day['idea_id']}: missing caption file")
             failures += 1
             continue
+        payload, caption_text = {}, ""
         try:
             payload = json.loads(json_path.read_text(encoding="utf-8"))
             caption_text = caption_path.read_text(encoding="utf-8")
@@ -298,17 +359,28 @@ def cmd_check(args):
         except (OSError, ValueError) as exc:
             ok, info = False, {"error": str(exc)}
         checked += 1
+        checked_by_timing[timing] += 1
+        if dm_promise_in(payload, caption_text):
+            dm_notes += 1
         if ok:
-            print(f"PASS    {day['date']} #{day['idea_id']} {day['title']}: "
+            print(f"PASS    [{timing}] {day['date']} #{day['idea_id']} {day['title']}: "
                   f"checks {info['checks']}, {info['caption']}")
         else:
             failures += 1
-            print(f"FAIL    {day['date']} #{day['idea_id']} {day['title']}: {info['error']}")
-    print(f"\nchecked {checked} draft(s), {failures} failure(s)")
+            print(f"FAIL    [{timing}] {day['date']} #{day['idea_id']} {day['title']}: {info['error']}")
+    print(f"\nchecked {checked} draft(s): {checked_by_timing['OVERDUE']} overdue, "
+          f"{checked_by_timing['TODAY']} today, {checked_by_timing['UPCOMING']} upcoming, "
+          f"{failures} failure(s)")
+    if checked_by_timing["OVERDUE"]:
+        print(f"WARNING: {checked_by_timing['OVERDUE']} checked draft(s) are overdue. "
+              "Past Reel dates are not upcoming; review or repurpose them.")
+    if dm_notes:
+        print(f"NOTE    {dm_notes} draft(s) promise a manual DM. {FULFILLMENT_NOTE}")
+    print(f"NOTE    {FACT_CHECK_NOTE}")
     return 1 if failures else 0
 
 
-def cmd_generate(args):
+def cmd_generate(args, today):
     plan_days = load_plan(args.plan)
     selected, error = select_days(plan_days, args.dates, args.all)
     if error:
@@ -327,21 +399,27 @@ def cmd_generate(args):
 
     blueprints = load_blueprints(args.blueprints)
     written, skipped, errors = 0, 0, 0
+    written_by_timing = {"OVERDUE": 0, "TODAY": 0, "UPCOMING": 0}
+    dm_notes = 0
     for day in selected:
+        timing = timing_for(day["date"], today)
         label = f"{day['date']} #{day['idea_id']} {day['title']}"
+        if timing == "OVERDUE":
+            print(f"WARNING {label}: date is overdue (before today {today}). "
+                  "Older draft stays available for review; past dates are not upcoming.")
         finished = find_finished_script(scripts_dir, day["date"])
         if finished:
-            print(f"SKIP    {label}: finished script exists ({finished.name})")
+            print(f"SKIP    [{timing}] {label}: finished script exists ({finished.name})")
             skipped += 1
             continue
         existing = find_draft(out_dir, day["date"])
         if existing and not args.force:
-            print(f"SKIP    {label}: draft exists ({existing.name}); use --force to refresh")
+            print(f"SKIP    [{timing}] {label}: draft exists ({existing.name}); use --force to refresh")
             skipped += 1
             continue
         blueprint = blueprints.get(str(day["idea_id"]))
         if not blueprint:
-            print(f"ERROR   {label}: no blueprint for idea #{day['idea_id']} "
+            print(f"ERROR   [{timing}] {label}: no blueprint for idea #{day['idea_id']} "
                   f"in {args.blueprints}", file=sys.stderr)
             errors += 1
             continue
@@ -351,7 +429,7 @@ def cmd_generate(args):
             with tempfile.TemporaryDirectory(prefix="ig-prep-") as tmp:
                 ok, info = validate_draft(args.plan, payload, caption, tmp)
             if not ok:
-                print(f"ERROR   {label}: draft failed validation: {info['error']}",
+                print(f"ERROR   [{timing}] {label}: draft failed validation: {info['error']}",
                       file=sys.stderr)
                 errors += 1
                 continue
@@ -365,15 +443,24 @@ def cmd_generate(args):
             _write_private(pathlib.Path(str(base) + ".hashtags.txt"),
                            "\n".join(payload["hashtags"]) + "\n")
             _write_private(base.with_suffix(".md"), info["markdown"])
-            print(f"DRAFT   {label}")
+            print(f"DRAFT   [{timing}] {label}")
             print(f"        -> {base}.json")
             print(f"        checks {info['checks']}, {info['caption']}, "
                   f"{len(payload['hashtags'])} hashtags")
+            if dm_promise_in(payload, caption):
+                dm_notes += 1
+                print("        note: manual DM promise; follow FULFILLMENT.md")
             written += 1
+            written_by_timing[timing] += 1
         except PrepError as exc:
-            print(f"ERROR   {label}: {exc}", file=sys.stderr)
+            print(f"ERROR   [{timing}] {label}: {exc}", file=sys.stderr)
             errors += 1
-    print(f"\nsummary: {written} written, {skipped} skipped, {errors} error(s)")
+    print(f"\nsummary: {written} written "
+          f"({written_by_timing['OVERDUE']} overdue, {written_by_timing['TODAY']} today, "
+          f"{written_by_timing['UPCOMING']} upcoming), {skipped} skipped, {errors} error(s)")
+    if dm_notes:
+        print(f"NOTE    {dm_notes} draft(s) promise a manual DM. {FULFILLMENT_NOTE}")
+    print(f"NOTE    {FACT_CHECK_NOTE}")
     return 1 if errors else 0
 
 
@@ -397,14 +484,16 @@ def main(argv=None):
                     help="validate existing drafts; write nothing")
     ap.add_argument("--force", action="store_true",
                     help="refresh an existing draft; never overwrites finished scripts")
+    ap.add_argument("--today", help="override today's date (YYYY-MM-DD) for offline planning and tests")
     args = ap.parse_args(argv)
 
     try:
+        today = resolve_today(args.today)
         if args.list:
-            return cmd_list(args)
+            return cmd_list(args, today)
         if args.check:
-            return cmd_check(args)
-        return cmd_generate(args)
+            return cmd_check(args, today)
+        return cmd_generate(args, today)
     except PrepError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

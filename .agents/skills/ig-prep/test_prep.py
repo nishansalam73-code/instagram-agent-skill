@@ -31,12 +31,14 @@ class PrepTests(unittest.TestCase):
 
     def args(self, *extra):
         return ["--plan", str(PLAN), "--out-dir", str(self.tmp / "drafts"),
-                "--scripts-dir", str(SCRIPTS), *extra]
+                "--scripts-dir", str(SCRIPTS), "--today", "2026-12-25", *extra]
 
     def test_generate_all_writes_ten_drafts_and_skips_finished(self):
         code, out, err = run_prep(self.args("--all"))
         self.assertEqual(code, 0, err)
-        self.assertIn("10 written, 3 skipped, 0 error(s)", out)
+        self.assertIn("10 written (5 overdue, 1 today, 4 upcoming), 3 skipped, 0 error(s)", out)
+        self.assertIn("OVERDUE", out)
+        self.assertIn("FACT_CHECK.md", out)
         drafts = sorted((self.tmp / "drafts").glob("*.json"))
         self.assertEqual(len(drafts), 10)
         dates = {p.name[:10] for p in drafts}
@@ -64,7 +66,7 @@ class PrepTests(unittest.TestCase):
         code, out, _ = run_prep(self.args("--date", "2026-12-23"))
         self.assertEqual(code, 0)
         self.assertIn("SKIP", out)
-        self.assertIn("0 written, 1 skipped", out)
+        self.assertIn("0 written (0 overdue, 0 today, 0 upcoming), 1 skipped", out)
         self.assertEqual(draft.read_text(encoding="utf-8"), before)
 
     def test_force_refreshes_draft_but_never_finished_script(self):
@@ -99,12 +101,13 @@ class PrepTests(unittest.TestCase):
         self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)
         code, out, _ = run_prep(self.args("--check", "--date", "2026-12-23"))
         self.assertEqual(code, 0)
-        self.assertIn("PASS    2026-12-23", out)
+        self.assertIn("PASS    [OVERDUE] 2026-12-23", out)
+        self.assertIn("FACT_CHECK.md", out)
         caption = self.tmp / "drafts" / "2026-12-23-15-minute-program.caption.txt"
         caption.write_text("Hello there.\n", encoding="utf-8")
         code, out, _ = run_prep(self.args("--check", "--date", "2026-12-23"))
         self.assertEqual(code, 1)
-        self.assertIn("FAIL    2026-12-23", out)
+        self.assertIn("FAIL    [OVERDUE] 2026-12-23", out)
 
     def test_bad_blueprint_fails_before_writing(self):
         data = json.loads(prep.DEFAULT_BLUEPRINTS.read_text(encoding="utf-8"))
@@ -134,6 +137,75 @@ class PrepTests(unittest.TestCase):
         code, _, err = run_prep(self.args())
         self.assertEqual(code, 2)
         self.assertIn("pass --all or at least one --date", err)
+
+    def test_list_marks_overdue_today_and_upcoming_drafts(self):
+        self.assertEqual(run_prep(self.args("--all"))[0], 0)
+        code, out, _ = run_prep(self.args("--list"))
+        self.assertEqual(code, 0)
+        self.assertIn("WARNING: 5 Reel day(s) are overdue and not finished", out)
+        self.assertIn("not upcoming", out)
+        self.assertIn("drafts: 5 overdue, 1 today, 4 upcoming", out)
+        lines = {line.split()[0]: line for line in out.splitlines() if line[:4] == "2026"}
+        self.assertIn("OVERDUE", lines["2026-12-09"])
+        self.assertIn("draft", lines["2026-12-09"])
+        self.assertIn("TODAY", lines["2026-12-25"])
+        self.assertIn("UPCOMING", lines["2026-12-28"])
+        self.assertIn("draft", lines["2026-12-28"])
+
+        code, future_out, _ = run_prep([
+            "--plan", str(PLAN), "--out-dir", str(self.tmp / "drafts"),
+            "--scripts-dir", str(SCRIPTS), "--today", "2026-12-01", "--list"])
+        self.assertEqual(code, 0)
+        self.assertNotIn("WARNING:", future_out)
+        self.assertIn("0 overdue, 0 today, 10 upcoming", future_out)
+
+    def test_generate_warns_for_overdue_date_and_keeps_draft(self):
+        code, out, err = run_prep(self.args("--date", "2026-12-09"))
+        self.assertEqual(code, 0, err)
+        self.assertIn("WARNING 2026-12-09 #2", out)
+        self.assertIn("date is overdue", out)
+        self.assertIn("DRAFT   [OVERDUE]", out)
+        draft = self.tmp / "drafts" / "2026-12-09-progression-without-weight.json"
+        self.assertTrue(draft.exists())
+        data = json.loads(draft.read_text(encoding="utf-8"))
+        self.assertTrue(data["draft"])
+        self.assertEqual(data["fact_check"], "pending")
+        before = draft.read_text(encoding="utf-8")
+        code, out, _ = run_prep(self.args("--date", "2026-12-09"))
+        self.assertEqual(code, 0)
+        self.assertIn("WARNING 2026-12-09 #2", out)
+        self.assertIn("SKIP    [OVERDUE]", out)
+        self.assertEqual(draft.read_text(encoding="utf-8"), before)
+
+    def test_check_reports_overdue_counts_and_keeps_drafts(self):
+        self.assertEqual(run_prep(self.args("--all"))[0], 0)
+        code, out, _ = run_prep(self.args("--all", "--check"))
+        self.assertEqual(code, 0)
+        self.assertIn("checked 10 draft(s): 5 overdue, 1 today, 4 upcoming, 0 failure(s)", out)
+        self.assertIn("WARNING: 5 checked draft(s) are overdue", out)
+        self.assertEqual(len(list((self.tmp / "drafts").glob("*.json"))), 10)
+
+    def test_dm_promise_note_and_manual_fulfilment_checklist(self):
+        self.assertEqual(run_prep(self.args("--date", "2026-12-25"))[0], 0)
+        code, out, _ = run_prep(self.args("--check", "--date", "2026-12-25"))
+        self.assertEqual(code, 0)
+        self.assertIn("FULFILLMENT.md", out)
+        self.assertIn("manual DM", out)
+        self.assertIn("FACT_CHECK.md", out)
+        self.assertIn("not factual truth", out)
+        fulfillment = (HERE / "FULFILLMENT.md").read_text(encoding="utf-8")
+        fact_check = (HERE / "FACT_CHECK.md").read_text(encoding="utf-8")
+        self.assertIn("No tool in this repository sends DMs", fulfillment)
+        self.assertIn("official Instagram app", fulfillment)
+        self.assertIn("never commit", fulfillment.lower())
+        self.assertIn("Script validation is not fact-checking", fact_check)
+        self.assertIn("fitness", fact_check.lower())
+        self.assertIn("nutrition", fact_check.lower())
+
+    def test_invalid_today_is_rejected(self):
+        code, _, err = run_prep(self.args("--list", "--today", "2026-99-99"))
+        self.assertEqual(code, 2)
+        self.assertIn("--today must be YYYY-MM-DD", err)
 
     def test_scheduling_reads_only_the_scripts_folder(self):
         self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)

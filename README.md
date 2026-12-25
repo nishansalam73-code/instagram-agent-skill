@@ -339,6 +339,12 @@ hashtags and shoot documents from the content plan. Every draft is checked by
 and are not read by the publishing scheduler. Nothing connects to Instagram,
 uploads video or publishes a post.
 
+Past Reel dates are marked overdue, not upcoming. Script validation is not
+fact-checking: complete [FACT_CHECK.md](.agents/skills/ig-prep/FACT_CHECK.md)
+before filming or publishing. Captions that promise a DM for `PLAN` need the
+manual workflow in
+[FULFILLMENT.md](.agents/skills/ig-prep/FULFILLMENT.md).
+
 See [the draft prep skill](.agents/skills/ig-prep/SKILL.md) for commands.
 
 ## Files

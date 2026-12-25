@@ -21,12 +21,19 @@ Drafts go to `.agents/drafts/`, not `.agents/scripts/`. `ig-publish` only reads
 Promote a draft only after reading it and copying it into `.agents/scripts/`
 yourself.
 
+**Script validation is not fact-checking.** The checks cover format, timing,
+CTA match, caption rules, banned claims and unsourced `%`/`Nx` figures. They do
+not prove a fitness or nutrition claim is true. Complete
+[FACT_CHECK.md](FACT_CHECK.md) before filming or publishing. Captions that
+promise a DM for `PLAN` need the manual workflow in
+[FULFILLMENT.md](FULFILLMENT.md); this repository has no automated DM sender.
+
 ## Run it
 
 ```bash
 cd .agents/skills/ig-prep
 
-# See every Reel day and whether it is finished, drafted or empty
+# See every Reel day: finished/draft/none, and OVERDUE/TODAY/UPCOMING
 python3 prep.py --plan ../../plans/2026-12-07-30-day.md --list
 
 # Draft every Reel day that has no finished script yet
@@ -38,7 +45,18 @@ python3 prep.py --plan ../../plans/2026-12-07-30-day.md --date 2026-12-23 --forc
 
 # Check existing drafts offline
 python3 prep.py --plan ../../plans/2026-12-07-30-day.md --all --check
+
+# Offline date override for tests or checking an old plan
+python3 prep.py --plan ../../plans/2026-12-07-30-day.md --list --today 2026-12-25
 ```
+
+## Overdue dates
+
+`prep.py` compares each Reel date with today in Asia/Kolkata (or `--today`).
+Past Reel dates are marked **OVERDUE**, never upcoming. `--list`, generation
+and `--check` print a warning and keep the overdue/future counts separate.
+Old drafts remain available for review or repurpose. The tool never deletes
+an overdue draft and never counts it as a future post.
 
 ## What it writes
 
@@ -59,6 +77,12 @@ Every draft is validated before it is written:
 - The plan owns the date, idea id, formula, CTA and evidence. The blueprint owns
   the draft scenes, caption paragraphs and hashtags. If the draft hook differs
   from the calendar hook, the JSON records the score and reason.
+- Each JSON marks `"draft": true` and `"fact_check": "pending"`. Passing the
+  script checks does not change that status. Only a human completes
+  [FACT_CHECK.md](FACT_CHECK.md).
+- A caption or spoken line that promises a DM for `PLAN` gets a note pointing to
+  [FULFILLMENT.md](FULFILLMENT.md). The promise is manual; no bot or tool sends
+  it.
 
 ## Safety rules
 
