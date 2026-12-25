@@ -1,0 +1,9 @@
+# cron alternative to the systemd units. Both run in DRY RUN (no --live flag).
+# Install with: crontab -e
+# Edit the repo path if it is not $HOME/instagram-agent.
+
+# Check for due Reels every 5 minutes. The skill's own lock makes an overlap safe.
+*/5 * * * * cd "$HOME/instagram-agent/.agents/skills/ig-publish" && /usr/bin/python3 publish.py --run >> "$HOME/instagram-agent/.agents/.state/cron.log" 2>&1
+
+# Refresh the long-lived token on day 1 of each month at 09:00.
+0 9 1 * * cd "$HOME/instagram-agent/.agents/skills/ig-publish" && /usr/bin/python3 publish.py --refresh >> "$HOME/instagram-agent/.agents/.state/cron.log" 2>&1

@@ -1,0 +1,13 @@
+# Monthly token refresh. A token inside its last 7 days is reported as
+# expiring by --token-status; this timer keeps it well away from that edge.
+
+[Unit]
+Description=Monthly ig-publish token refresh
+
+[Timer]
+OnCalendar=*-*-01 09:00:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

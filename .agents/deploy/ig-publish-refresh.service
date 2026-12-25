@@ -1,0 +1,27 @@
+# systemd user oneshot: extend the 60-day Instagram token by another 60 days.
+# Needs a token at least 24 hours old. Never prints the token.
+
+[Unit]
+Description=ig-publish token refresh
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/instagram-agent/.agents/skills/ig-publish
+EnvironmentFile=-%h/instagram-agent/.agents/.secrets/ig.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 publish.py --refresh
+UMask=0077
+
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/instagram-agent/.agents/.state
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
