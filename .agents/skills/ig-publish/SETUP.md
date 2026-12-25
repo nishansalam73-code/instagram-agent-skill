@@ -20,7 +20,7 @@ and this file needs a date bump.
 | requirement | why |
 | --- | --- |
 | Instagram **professional** account: Business or Creator | the publishing API cannot post to a personal account. This is the first thing `--verify-account` checks |
-| The account is the one Marcus publishes from (@riseup1275) | the token is per account; a test account publishes to the test account |
+| The connected account is the intended Instagram professional account | the token is per account; verify the handle before any live publish |
 | Two-factor authentication on, if the connected Page requires it | publishing fails until the Facebook user has also done 2FA |
 | Page Publishing Authorization complete, if the Page requires it | same: the API refuses until it is done, and it cannot tell you in advance. Do it preemptively if there is a Page in the loop |
 
@@ -56,9 +56,9 @@ January 2025. If a doc or a tutorial shows those, it is out of date.
 
 **App Review / Advanced Access.** With a role on the app, Standard Access is
 enough for your own account. Publishing to accounts that do not have a role
-requires Advanced Access for both permissions, which means App Review, a
-screened business verification and a recorded screencast of the flow. For one
-account — this account — no review is needed.
+requires Advanced Access for both permissions, which means App Review and any
+business verification Meta requires. Confirm the current access requirements
+in the app dashboard before connecting an account.
 
 ## 3. Secrets
 
