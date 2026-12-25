@@ -1,0 +1,135 @@
+{
+  "idea_id": 10,
+  "status": "pending",
+  "reviewed": "2026-12-25",
+  "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+  "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+  "sources": [
+    {
+      "id": "ACSM-2026",
+      "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+      "date": "2026-04",
+      "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+      "supports": "Healthy adults should train all major muscle groups at least twice weekly; sufficient effort can be near failure or about 2-3 repetitions in reserve; progression needs a gradual increase in the training stimulus."
+    },
+    {
+      "id": "NHS-STRENGTH",
+      "title": "How to improve your strength and flexibility",
+      "publisher": "NHS",
+      "date": "2026-07-21",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+      "supports": "Muscle-strengthening work on at least 2 days a week; at least 2 sets, and 3 sets for more benefit; start gradually and build over weeks."
+    },
+    {
+      "id": "S4",
+      "title": "2026 State of Fitness & Wellness Content: What People Train, Finish and Come Back For",
+      "publisher": "Hyperhuman",
+      "date": "2026-09-02",
+      "url": "https://blog.hyperhuman.cc/2026-state-fitness-wellness-content-report/",
+      "supports": "45.1% of new workouts on the platform are under 15 minutes. This is content and usage data, not evidence that 15 minutes is enough for every goal."
+    },
+    {
+      "id": "S12",
+      "title": "How to Build a Workout Without Equipment: A Beginner's Complete Guide",
+      "publisher": "The Workout Mag",
+      "date": "2026-09-11",
+      "url": "https://theworkoutmag.com/training/beginner-workout-without-equipment-home-guide",
+      "supports": "A 15-minute density circuit is offered as an option when time is short; full sessions run 25-35 minutes. Secondary blog summary."
+    },
+    {
+      "id": "S13",
+      "title": "How to Build Muscle at Home, Even Without Weights",
+      "publisher": "Trainera",
+      "date": "2026-11-20",
+      "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+      "supports": "Beginners start with 2 full-body sessions a week, 2 sets, 2-3 reps before failure for the first 2-4 weeks, then build to 3 sessions and 3 sets. Table rows train the back and biceps. Secondary blog summary."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Stop thinking you need 45 minutes.",
+      "where": "spoken hook",
+      "verdict": "opinion",
+      "sources": ["S4", "S12"],
+      "action": "softened",
+      "note": "Changed from 'Stop training 45 minutes. 15 is the program.' S4 only reports that 45.1% of new workouts are under 15 minutes. It does not say 45 minutes is wrong or that 15 minutes is enough for every goal."
+    },
+    {
+      "claim": "Short on time? Try this 15 minute home workout.",
+      "where": "spoken, caption",
+      "verdict": "partly supported",
+      "sources": ["S12", "S4"],
+      "action": "softened",
+      "note": "The draft no longer says '15 is the program', 'the whole program' or 'enough'. S12 offers a 15-minute circuit as a short-session option."
+    },
+    {
+      "claim": "Pick 4 moves: push-up, split squat, table row, glute bridge. Do 2 rounds. Rest as needed.",
+      "where": "spoken, caption",
+      "verdict": "partly supported",
+      "sources": ["S12", "S13", "NHS-STRENGTH"],
+      "action": "softened",
+      "note": "Changed from 3 rounds to 2 rounds and from a bag row to a table row. The exercise selection is a practical circuit design, not a fixed guideline. The amount matches the beginner start of 2 sets."
+    },
+    {
+      "claim": "Stop two reps before you fail. Keep your form.",
+      "where": "spoken, caption",
+      "verdict": "supported",
+      "sources": ["ACSM-2026", "S13", "NHS-STRENGTH"],
+      "action": "keep",
+      "note": "ACSM supports about 2-3 reps in reserve; S13 says 2-3 reps before failure for beginners."
+    },
+    {
+      "claim": "Write your reps down. Add one next week.",
+      "where": "spoken, caption",
+      "verdict": "supported",
+      "sources": ["S13", "ACSM-2026"],
+      "action": "keep",
+      "note": "S13 supports tracking and adding reps; ACSM supports gradual progression."
+    },
+    {
+      "claim": "The timer says 15. The session is done.",
+      "where": "spoken",
+      "verdict": "opinion",
+      "sources": [],
+      "action": "softened",
+      "note": "Removed 'Your legs say it worked', which implied a guaranteed outcome."
+    },
+    {
+      "claim": "This is a short session. Not a warm-up.",
+      "where": "spoken",
+      "verdict": "partly supported",
+      "sources": ["S12"],
+      "action": "softened",
+      "note": "Changed from 'This is the whole program. Not a warm-up.' The draft now calls it a short session, not a complete program for every goal."
+    },
+    {
+      "claim": "Start with 2 days a week, then build to 3 when ready.",
+      "where": "caption",
+      "verdict": "supported",
+      "sources": ["ACSM-2026", "NHS-STRENGTH", "S13"],
+      "action": "softened",
+      "note": "Changed from 'repeat three days a week.' S13 starts beginners at 2 sessions for 2-4 weeks before 3."
+    },
+    {
+      "claim": "No gym. No weights. No equipment workout. Just your floor.",
+      "where": "old spoken and caption lines",
+      "verdict": "not supported",
+      "sources": [],
+      "action": "removed",
+      "note": "The old caption used a row with a bag while saying 'no equipment' and 'just your floor'. The draft now says 'No gym. No weights.' and uses a table row, so it does not claim no equipment."
+    },
+    {
+      "claim": "You don't need a longer workout. You need less sitting.",
+      "where": "old spoken line",
+      "verdict": "not supported",
+      "sources": [],
+      "action": "removed",
+      "note": "S4 is about workout length, not sitting time. Removed."
+    }
+  ],
+  "open_checks": [
+    "Check the table is heavy and stable. Check the table row setup and form on camera.",
+    "Time two rounds on camera. Confirm the session fits the 15-minute label with rest included."
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-11",
+  "idea_id": 15,
+  "formula": "#3 Nobody Tells You",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 50.8 OK in 12 words (4.2s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "home workout",
+    "table row",
+    "back workout"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#backworkout",
+    "#beginnerworkout",
+    "#homefitness"
+  ],
+  "draft": true,
+  "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 15,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "sources": [
+      {
+        "id": "ACSM-2026",
+        "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+        "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+        "date": "2026-04",
+        "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+        "supports": "Healthy adults should train all major muscle groups at least twice weekly. Sufficient effort can be near failure or about 2-3 repetitions in reserve."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work for all major muscle groups on at least 2 days a week; at least 2 sets; start gradually."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Table rows train the back and biceps; train each muscle at least twice a week; use a solid, heavy table that will not tip. Secondary blog summary, used as supporting detail only."
+      },
+      {
+        "id": "S12",
+        "title": "How to Build a Workout Without Equipment: A Beginner's Complete Guide",
+        "publisher": "The Workout Mag",
+        "date": "2026-09-11",
+        "url": "https://theworkoutmag.com/training/beginner-workout-without-equipment-home-guide",
+        "supports": "A horizontal pull can be done with a doorframe row or towel row; rows work the upper back and biceps. Secondary blog summary."
+      },
+      {
+        "id": "S11",
+        "title": "Beginner, confused after watching too many calisthenics tutorials - need help building a proper routine",
+        "publisher": "r/CalisthenicsBeginners",
+        "date": "2026-08-21",
+        "url": "https://www.reddit.com/r/CalisthenicsBeginners/comments/1vu9jy6/beginner_confused_after_watching_too_many/",
+        "supports": "One beginner asks for a push/pull/legs routine at home and says most pull progressions assume a bar. Single forum post, not population data."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "Don't let your home workout skip your back.",
+        "where": "spoken hook, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Home workouts skip your back.' This is now advice, not a claim that every home workout leaves out the back. ACSM and NHS say to train all major muscle groups."
+      },
+      {
+        "claim": "Push-ups and squats are common at home. Add a row.",
+        "where": "spoken",
+        "verdict": "opinion",
+        "sources": [
+          "S11",
+          "ACSM-2026"
+        ],
+        "action": "softened",
+        "note": "Removed 'get all the attention' and 'your back gets none'. S11 is one forum post, so the draft no longer makes a population claim. The row advice follows the all-muscle-groups guidance."
+      },
+      {
+        "claim": "Rows work your back and your biceps.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "S12",
+          "S13",
+          "ACSM-2026"
+        ],
+        "action": "keep",
+        "note": "S12 and S13 describe rows as back and biceps work. ACSM supports training all major muscle groups."
+      },
+      {
+        "claim": "Use a sturdy table. Grip the edge firmly. Hang under the table. Pull your chest to the edge.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "S13",
+          "S12"
+        ],
+        "action": "softened",
+        "note": "Changed from a bag row to a table row. S13 says to use a solid, heavy table that will not tip. Specific setup and form need an on-camera safety check. The plan evidence line mentions a bag row; that is not used in the draft."
+      },
+      {
+        "claim": "Start with two sets. Stop two reps short.",
+        "where": "spoken, caption, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Three hard sets each side.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets."
+      },
+      {
+        "claim": "Train your back twice a week.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "keep",
+        "note": "ACSM and NHS recommend at least 2 days a week for all major muscle groups; S13 says twice a week."
+      },
+      {
+        "claim": "Back work balances all those push-ups and squats.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH"
+        ],
+        "action": "softened",
+        "note": "Replaced 'Your back holds you upright all day' and 'That gap shows' with a balanced-training statement. No posture-fix claim remains."
+      },
+      {
+        "claim": "Your back holds you upright all day.",
+        "where": "old spoken line",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "Posture is not supported by the cited sources as an all-day function of the back. Removed."
+      },
+      {
+        "claim": "That gap shows.",
+        "where": "old spoken line",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "Vague and suggested a visible posture problem. Removed."
+      }
+    ],
+    "open_checks": [
+      "Check the table is heavy and stable. Check the table row setup and form on camera before filming.",
+      "Do not revive the old 'fixes your posture' or bag-row lines."
+    ]
+  },
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, seated on the floor. Phone propped at chest height. Static.",
+      "action": "Flat face on 'home workout', one nod on 'back'.",
+      "spoken": "Don't let your home workout skip your back.",
+      "on_screen": "DON'T SKIP YOUR BACK",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "One push-up, one squat, then stop and look at the lens.",
+      "spoken": "Push-ups and squats are common at home. Add a row.",
+      "on_screen": "ADD A ROW"
+    },
+    {
+      "camera": "MCU, one step closer. Jump cut, no transition.",
+      "action": "Point at your upper back, then back at the lens.",
+      "spoken": "Rows work your back and your biceps.",
+      "on_screen": "ROWS WORK YOUR BACK"
+    },
+    {
+      "camera": "MCU, a sturdy table beside you, face and hands in frame.",
+      "action": "Grip the table edge with both hands.",
+      "spoken": "Use a sturdy table. Grip the edge firmly.",
+      "on_screen": "USE A STURDY TABLE"
+    },
+    {
+      "camera": "Wide floor shot, under a sturdy table, full body in frame.",
+      "action": "Hang under the table and pull your chest to the edge once.",
+      "spoken": "Hang under the table. Pull your chest to the edge.",
+      "on_screen": "PULL TO THE EDGE"
+    },
+    {
+      "camera": "MCU under the table, face still visible.",
+      "action": "Squeeze the shoulder blades at the top, then lower slowly.",
+      "spoken": "Squeeze your shoulder blades. Then lower slowly.",
+      "on_screen": "SQUEEZE AND LOWER"
+    },
+    {
+      "camera": "MCU, sitting on the floor beside the table.",
+      "action": "Hold up two fingers, then two again.",
+      "spoken": "Start with two sets. Stop two reps short.",
+      "on_screen": "START WITH 2 SETS"
+    },
+    {
+      "camera": "MCU to camera, back at the shelf. Jump cut.",
+      "action": "Point at an imaginary calendar twice, one for each row day.",
+      "spoken": "Train your back twice a week. Same spot.",
+      "on_screen": "TWICE A WEEK"
+    },
+    {
+      "camera": "MCU, straight posture, lean in slightly.",
+      "action": "Tap your upper back once, then sit tall.",
+      "spoken": "Back work balances all those push-ups and squats.",
+      "on_screen": "BALANCE YOUR PUSH"
+    },
+    {
+      "camera": "MCU, point at the lens once, then drop the hand.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Send it to someone training at home with nothing.",
+      "on_screen": "SEND THIS"
+    }
+  ]
+}

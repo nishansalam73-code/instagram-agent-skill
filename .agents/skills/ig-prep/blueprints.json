@@ -1,0 +1,846 @@
+{
+  "version": 1,
+  "note": "Draft blueprints keyed by ig-plan idea id. The plan owns the date, idea, formula, CTA and evidence. These blueprints supply draft scenes, caption text and hashtags. prep.py validates every draft with ig-script and ig-caption before writing it.",
+  "drafts": {
+    "2": {
+      "slug": "progression-without-weight",
+      "search_terms": [
+        "home workout",
+        "push-up",
+        "split squat"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#pushups",
+        "#squats",
+        "#beginnerworkout"
+      ],
+      "caption_paragraphs": [
+        "Save this for your next session.",
+        "You don't need heavier weights to make a home workout harder. Start with 2 sets.",
+        "Do the same push-up slower. Pause at the bottom, or move your hands closer.",
+        "Try a split squat and lower slowly for three. Stop 2 reps before you fail.",
+        "After a few weeks, build to 3 sets. Write down what happened."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, phone propped at chest height. Static.",
+          "action": "Flat face on 'heavier', small nod on 'harder'.",
+          "spoken": "You don't need heavier. Make it harder.",
+          "on_screen": "NO WEIGHTS? GET HARDER",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Same MCU, seated on the floor. Jump cut, no transition.",
+          "action": "Hold one hand up like a weight, then let it drop.",
+          "spoken": "Adding weight is one way. It isn't the only way.",
+          "on_screen": "WEIGHT ISN'T THE ONLY WAY"
+        },
+        {
+          "camera": "Wide floor shot, push-up position, full body in frame.",
+          "action": "Get into a push-up position and pause.",
+          "spoken": "Do the same push-up. Change just one thing.",
+          "on_screen": "CHANGE ONE THING"
+        },
+        {
+          "camera": "Low angle on the floor, face and hands in frame.",
+          "action": "Lower slowly for one rep, counting the seconds with fingers.",
+          "spoken": "Slow the lowering down. Try three full seconds.",
+          "on_screen": "SLOW THE LOWERING"
+        },
+        {
+          "camera": "Same low angle, hold steady.",
+          "action": "Pause at the bottom of the push-up for one second.",
+          "spoken": "Pause at the bottom. Hold for one second.",
+          "on_screen": "PAUSE AT THE BOTTOM"
+        },
+        {
+          "camera": "Close on the hands and face, floor level.",
+          "action": "Bring both hands closer together, then look at the lens.",
+          "spoken": "Move your hands closer. Same push-up, harder.",
+          "on_screen": "HANDS CLOSER"
+        },
+        {
+          "camera": "Wide floor shot, full body in frame, split squat position.",
+          "action": "Lower into a split squat slowly, then stand up.",
+          "spoken": "Take a split squat. Lower slowly for three.",
+          "on_screen": "LOWER SLOWLY"
+        },
+        {
+          "camera": "Low angle on the floor, face and legs in frame.",
+          "action": "Start a rep, hold two fingers up before the bottom.",
+          "spoken": "Start with two sets. Stop two reps before you fail.",
+          "on_screen": "START WITH 2 SETS"
+        },
+        {
+          "camera": "MCU to camera, back at the shelf. Jump cut.",
+          "action": "Shrug once, then tap the floor.",
+          "spoken": "Harder is a choice. Heavier is one option.",
+          "on_screen": "CHOOSE HARDER"
+        },
+        {
+          "camera": "MCU, lean in slightly.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Save it for your next session.",
+          "on_screen": "SAVE THIS"
+        }
+      ]
+    },
+    "15": {
+      "slug": "home-workouts-skip-back",
+      "search_terms": [
+        "home workout",
+        "table row",
+        "back workout"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#backworkout",
+        "#beginnerworkout",
+        "#homefitness"
+      ],
+      "caption_paragraphs": [
+        "Share this with someone training at home with nothing.",
+        "Your home workout may miss your back. Add a row.",
+        "This back workout uses a table row on a sturdy table. Rows work your back and biceps.",
+        "Start with 2 sets. Stop 2 reps before you fail. Train your back twice a week.",
+        "Back work balances your push-ups and squats. Add one rep next week."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, seated on the floor. Phone propped at chest height. Static.",
+          "action": "Flat face on 'home workout', one nod on 'back'.",
+          "spoken": "Don't let your home workout skip your back.",
+          "on_screen": "DON'T SKIP YOUR BACK",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Wide floor shot, full body in frame, same room.",
+          "action": "One push-up, one squat, then stop and look at the lens.",
+          "spoken": "Push-ups and squats are common at home. Add a row.",
+          "on_screen": "ADD A ROW"
+        },
+        {
+          "camera": "MCU, one step closer. Jump cut, no transition.",
+          "action": "Point at your upper back, then back at the lens.",
+          "spoken": "Rows work your back and your biceps.",
+          "on_screen": "ROWS WORK YOUR BACK"
+        },
+        {
+          "camera": "MCU, a sturdy table beside you, face and hands in frame.",
+          "action": "Grip the table edge with both hands.",
+          "spoken": "Use a sturdy table. Grip the edge firmly.",
+          "on_screen": "USE A STURDY TABLE"
+        },
+        {
+          "camera": "Wide floor shot, under a sturdy table, full body in frame.",
+          "action": "Hang under the table and pull your chest to the edge once.",
+          "spoken": "Hang under the table. Pull your chest to the edge.",
+          "on_screen": "PULL TO THE EDGE"
+        },
+        {
+          "camera": "MCU under the table, face still visible.",
+          "action": "Squeeze the shoulder blades at the top, then lower slowly.",
+          "spoken": "Squeeze your shoulder blades. Then lower slowly.",
+          "on_screen": "SQUEEZE AND LOWER"
+        },
+        {
+          "camera": "MCU, sitting on the floor beside the table.",
+          "action": "Hold up two fingers, then two again.",
+          "spoken": "Start with two sets. Stop two reps short.",
+          "on_screen": "START WITH 2 SETS"
+        },
+        {
+          "camera": "MCU to camera, back at the shelf. Jump cut.",
+          "action": "Point at an imaginary calendar twice, one for each row day.",
+          "spoken": "Train your back twice a week. Same spot.",
+          "on_screen": "TWICE A WEEK"
+        },
+        {
+          "camera": "MCU, straight posture, lean in slightly.",
+          "action": "Tap your upper back once, then sit tall.",
+          "spoken": "Back work balances all those push-ups and squats.",
+          "on_screen": "BALANCE YOUR PUSH"
+        },
+        {
+          "camera": "MCU, point at the lens once, then drop the hand.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Send it to someone training at home with nothing.",
+          "on_screen": "SEND THIS"
+        }
+      ]
+    },
+    "3": {
+      "slug": "twice-a-week-program",
+      "search_terms": [
+        "home workout",
+        "twice a week",
+        "beginner workout"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#beginnerworkout",
+        "#musclebuilding",
+        "#homefitness"
+      ],
+      "caption_paragraphs": [
+        "Follow for the next one. No gym. No weights.",
+        "Start with 2 days a week for a home workout that fits your week.",
+        "Do two full-body sessions: Monday and Thursday. Pick 4 moves: a push-up, a split squat, a row and a glute bridge.",
+        "Start with 2 sets each. Stop 2 reps before you fail. After 2 to 4 weeks, build to 3 sets and add one rep.",
+        "Twice a week is a good beginner workout to repeat. A plan you can keep beats one you drop."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, phone propped at chest height. Static.",
+          "action": "Hold up two fingers on '2 days', then one small nod.",
+          "spoken": "Start with 2 days a week.",
+          "on_screen": "START WITH 2 DAYS",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Same MCU, one step closer. Jump cut, no transition.",
+          "action": "Tap the floor twice, one for each session.",
+          "spoken": "Two full-body sessions. That's the start.",
+          "on_screen": "TWO FULL-BODY SESSIONS"
+        },
+        {
+          "camera": "MCU, count moves on four fingers.",
+          "action": "Count four moves on four fingers, one finger per move.",
+          "spoken": "Pick four moves. Push, squat, row, bridge.",
+          "on_screen": "PICK 4 MOVES"
+        },
+        {
+          "camera": "Low angle on the floor, face and hands in frame.",
+          "action": "Start a push-up, count two sets on two fingers, stop short of the bottom.",
+          "spoken": "Two sets each. Stop 2 reps before you fail.",
+          "on_screen": "2 SETS EACH"
+        },
+        {
+          "camera": "Wide, sitting on the floor, calendar taped to the wall behind you.",
+          "action": "Point at Monday and Thursday on the calendar.",
+          "spoken": "Monday and Thursday. Same four moves, same order.",
+          "on_screen": "MONDAY AND THURSDAY"
+        },
+        {
+          "camera": "MCU to camera, closer. Jump cut.",
+          "action": "Shrug once, then hold one palm up on 'Don't add more'.",
+          "spoken": "Miss a day? Do the next one. Don't add more.",
+          "on_screen": "DO THE NEXT ONE"
+        },
+        {
+          "camera": "MCU, one step closer. Same room, same light.",
+          "action": "Tap two fingers on the knee, then make a small circle with one hand.",
+          "spoken": "Two days you repeat is a good start.",
+          "on_screen": "2 DAYS YOU REPEAT"
+        },
+        {
+          "camera": "MCU, notebook in hand, page legible.",
+          "action": "Write one number and circle it.",
+          "spoken": "Write the reps down. Add one next week.",
+          "on_screen": "WRITE THE REPS DOWN"
+        },
+        {
+          "camera": "MCU to camera, notebook down, small nod.",
+          "action": "One nod on 'keep', relaxed shoulders.",
+          "spoken": "A real program is one you can keep.",
+          "on_screen": "ONE YOU CAN KEEP"
+        },
+        {
+          "camera": "MCU, lean in slightly, point at the lens once.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Follow for the next one. No gym. No weights.",
+          "on_screen": "FOLLOW FOR MORE"
+        }
+      ]
+    },
+    "4": {
+      "slug": "last-rep-looks-easy",
+      "search_terms": [
+        "last rep",
+        "hard set",
+        "home workout"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#beginnerworkout",
+        "#musclebuilding",
+        "#strengthtraining"
+      ],
+      "caption_paragraphs": [
+        "Comment PLAN for the 4-move starter routine.",
+        "If rep 8 feels easy, do two more. Stop with 2 reps left.",
+        "Count every rep out loud. Don't chase failure. Keep your form clean.",
+        "Write down your reps. Next week, beat that number by one rep.",
+        "Keep the last reps controlled on a hard set. That is how to make a home workout count."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, seated on the floor. Phone propped at chest height. Static.",
+          "action": "Flat face on 'rep 8', small nod on 'two more'.",
+          "spoken": "If rep 8 feels easy, do two more.",
+          "on_screen": "IF REP 8 FEELS EASY",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Low angle on the floor, face and hands in frame.",
+          "action": "Hold two fingers up, then finish the rep.",
+          "spoken": "Stop with two reps left. They should feel hard.",
+          "on_screen": "STOP WITH 2 LEFT"
+        },
+        {
+          "camera": "MCU to camera, one step closer. Jump cut.",
+          "action": "Count two reps out loud on your fingers, mouth clearly moving.",
+          "spoken": "Count every rep out loud. Let the camera hear it.",
+          "on_screen": "COUNT REPS OUT LOUD"
+        },
+        {
+          "camera": "Wide floor shot, push-up position, full body in frame.",
+          "action": "Start a rep, keep your body straight, then finish clean.",
+          "spoken": "Don't chase failure. Keep your form clean.",
+          "on_screen": "DON'T CHASE FAILURE"
+        },
+        {
+          "camera": "MCU, sitting up, one hand on the floor.",
+          "action": "Tap two fingers on the floor, then nod.",
+          "spoken": "Two reps left. That is your stopping point.",
+          "on_screen": "TWO REPS LEFT"
+        },
+        {
+          "camera": "MCU, notebook in hand, page legible.",
+          "action": "Write the rep count and circle it.",
+          "spoken": "Write down the rep count. That's your number.",
+          "on_screen": "WRITE THE COUNT"
+        },
+        {
+          "camera": "MCU, notebook down, lean in slightly.",
+          "action": "Hold up one finger, then tap the notebook.",
+          "spoken": "Next week, beat that number by one rep.",
+          "on_screen": "BEAT IT BY ONE REP"
+        },
+        {
+          "camera": "MCU to camera, same framing as scene 1. Jump cut.",
+          "action": "One slow nod, then a small shrug.",
+          "spoken": "Keep the last reps controlled on a hard set.",
+          "on_screen": "KEEP IT CONTROLLED"
+        },
+        {
+          "camera": "MCU, point at the lens once, then drop the hand.",
+          "action": "Hold one finger up, then drop the hand.",
+          "spoken": "If the last rep feels easy, add a rep next time.",
+          "on_screen": "ADD ONE NEXT TIME"
+        },
+        {
+          "camera": "MCU, point at the lens once, then drop the hand.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Comment PLAN for the four-move starter.",
+          "on_screen": "COMMENT PLAN"
+        }
+      ]
+    },
+    "10": {
+      "slug": "15-minute-program",
+      "search_terms": [
+        "15 minute home workout",
+        "home workout routine",
+        "bodyweight workout"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#homeworkoutroutine",
+        "#beginnerworkout",
+        "#musclebuilding"
+      ],
+      "caption_paragraphs": [
+        "Follow for the next one. No gym. No weights.",
+        "Short on time? Try this 15 minute home workout.",
+        "Pick 4 moves: a push-up, a split squat, a table row and a glute bridge. Do 2 rounds. Rest as needed.",
+        "Stop 2 reps before you fail. Write your reps down. Add one next week.",
+        "This home workout routine is a short bodyweight workout you can repeat. Start with 2 days a week, then build to 3 when ready."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, phone propped at chest height. A timer is already running on the phone beside you.",
+          "action": "Eyeline straight into the lens. Point at the timer on '45', then hold up one hand on '15'.",
+          "spoken": "Stop thinking you need 45 minutes.",
+          "on_screen": "TRY A 15-MINUTE SESSION",
+          "edit": "Open on the timer already moving. No lead-in frames."
+        },
+        {
+          "camera": "Same MCU, seated on the floor. Jump cut, no transition.",
+          "action": "Small shrug, then tap the floor twice.",
+          "spoken": "Short on time? Try this 15 minute home workout.",
+          "on_screen": "TRY 15 MINUTES"
+        },
+        {
+          "camera": "MCU, one step closer. Same room, same light.",
+          "action": "Count four moves on four fingers, one finger per move.",
+          "spoken": "Pick four moves. Push-up, split squat, table row, glute bridge.",
+          "on_screen": "PICK 4 MOVES"
+        },
+        {
+          "camera": "Wide floor shot, full body in frame. The timer stays visible on the phone.",
+          "action": "Move through the first two moves at normal pace, then pause on the cut.",
+          "spoken": "Do two rounds. Rest, then go again.",
+          "on_screen": "2 ROUNDS, REST AS NEEDED"
+        },
+        {
+          "camera": "Low angle on the floor, face and hands in frame.",
+          "action": "Start a push-up, hold at the bottom while the line finishes.",
+          "spoken": "Stop two reps before you fail. Keep your form.",
+          "on_screen": "STOP 2 REPS SHORT"
+        },
+        {
+          "camera": "MCU, notebook in hand, page legible to the lens.",
+          "action": "Pen writes one line, then taps the rep number.",
+          "spoken": "Write your reps down. Add one next week.",
+          "on_screen": "WRITE IT DOWN"
+        },
+        {
+          "camera": "MCU to camera, timer in the foreground.",
+          "action": "Tap the timer once as it stops, then look back at the lens.",
+          "spoken": "The timer says 15. The session is done.",
+          "on_screen": "15 MINUTES DONE"
+        },
+        {
+          "camera": "Wide, same floor, empty room around you.",
+          "action": "Look left, look right, then back to the lens.",
+          "spoken": "No gym. No drive. No excuse to skip.",
+          "on_screen": "NO GYM. NO EXCUSE."
+        },
+        {
+          "camera": "MCU, lean in slightly. Same framing as scene 1.",
+          "action": "One flat hand on the floor, then one nod.",
+          "spoken": "This is a short session. Not a warm-up.",
+          "on_screen": "A SHORT SESSION"
+        },
+        {
+          "camera": "MCU to camera, point at the lens once, then drop the hand.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Follow for the next one. No gym. No weights.",
+          "on_screen": "FOLLOW FOR MORE"
+        }
+      ]
+    },
+    "5": {
+      "slug": "squats-got-easy",
+      "search_terms": [
+        "split squat",
+        "home workout",
+        "leg workout"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#splitsquat",
+        "#legworkout",
+        "#beginnerworkout"
+      ],
+      "caption_paragraphs": [
+        "Comment PLAN and I'll send you the 4-move starter routine by DM.",
+        "If squats feel easy, your legs may have adapted. Try a rear-foot-elevated split squat.",
+        "Put your back foot on a sturdy chair. Front foot on the floor. Lower slowly. Keep your kneecap in line with your toes.",
+        "Start with 2 sets each side. Stop 2 reps before you fail. After two weeks, hold the bottom for one second.",
+        "Easy squats may mean your leg workout needs a progression. Add it to your home workout and try a harder variation before adding time."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, phone propped on a shelf at chest height. Static.",
+          "action": "Flat face on the question, then a small shrug on 'Fine'.",
+          "spoken": "Squats got easy? Fine. Try this instead.",
+          "on_screen": "SQUATS GOT EASY?",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "MCU, one step closer. Jump cut, no transition.",
+          "action": "Tap one thigh twice, then give a small nod.",
+          "spoken": "Easy squats may mean your legs adapted.",
+          "on_screen": "YOUR LEGS MAY ADAPT"
+        },
+        {
+          "camera": "Wide floor shot, full body in frame, same room.",
+          "action": "Step one foot back toward a sturdy chair behind you.",
+          "spoken": "Try a rear-foot-elevated split squat.",
+          "on_screen": "REAR-FOOT SPLIT SQUAT"
+        },
+        {
+          "camera": "Low angle on the floor, legs and face both in frame.",
+          "action": "Place the back foot on the chair and the front foot flat on the floor.",
+          "spoken": "Back foot on a sturdy chair. Front foot on the floor.",
+          "on_screen": "BACK FOOT ON CHAIR"
+        },
+        {
+          "camera": "Same low angle, hold steady through the rep.",
+          "action": "Lower slowly, then point at the front knee.",
+          "spoken": "Lower slowly. Keep your kneecap in line with your toes.",
+          "on_screen": "LOWER SLOWLY"
+        },
+        {
+          "camera": "MCU on the floor, full body in frame.",
+          "action": "Stand up through the front foot, then mark one rep with a finger.",
+          "spoken": "Stand up through the front foot. That's one rep.",
+          "on_screen": "ONE REP"
+        },
+        {
+          "camera": "MCU, sitting on the floor beside the chair.",
+          "action": "Hold two fingers up twice.",
+          "spoken": "Start with two sets each side. Stop two reps short.",
+          "on_screen": "START WITH 2 SETS"
+        },
+        {
+          "camera": "Low angle, same setup. Hold the bottom of the split squat.",
+          "action": "Pause at the bottom for one second, then stand.",
+          "spoken": "After two weeks, hold the bottom for one second.",
+          "on_screen": "HOLD ONE SECOND"
+        },
+        {
+          "camera": "MCU to camera, back at the shelf. Jump cut.",
+          "action": "One small thumbs-up at chest height. No big smile.",
+          "spoken": "You may be ready for a harder variation.",
+          "on_screen": "TRY A HARDER VARIATION"
+        },
+        {
+          "camera": "MCU, lean in slightly, point at the lens once.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Comment PLAN and I'll send the four-move starter.",
+          "on_screen": "COMMENT PLAN"
+        }
+      ]
+    },
+    "6": {
+      "slug": "home-training-isnt-easier",
+      "search_terms": [
+        "home workout",
+        "beginner workout",
+        "home training"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#beginnerworkout",
+        "#homefitness",
+        "#bodyweightworkout"
+      ],
+      "caption_paragraphs": [
+        "Save this for your next session.",
+        "Home training is not the easy option. Every excuse sits in your room. Start with 2 sets each.",
+        "Push-ups, split squats and table rows. Stop 2 reps before you fail. Write your reps down.",
+        "That's a beginner workout at home. This home workout has no rack, no crowd, no machine counting reps.",
+        "Home training is real work. Start with 2 days a week, then build to 3 when ready."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, seated on the floor against the wall. Phone propped at chest height. Static.",
+          "action": "Eyeline straight into the lens. Small head shake on 'don't expect'.",
+          "spoken": "Don't expect your home training to be easy.",
+          "on_screen": "HOME STILL TAKES WORK",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Same MCU, one step closer. Jump cut, no transition.",
+          "action": "Look around the room, then back to the lens on 'with you'.",
+          "spoken": "At home, every excuse is in the room with you.",
+          "on_screen": "EXCUSES ARE IN THE ROOM"
+        },
+        {
+          "camera": "Wide, sitting on the floor, empty space around you.",
+          "action": "Count three things on three fingers, then let the hand drop.",
+          "spoken": "No rack here. No crowd. No machine.",
+          "on_screen": "NO RACK. NO CROWD."
+        },
+        {
+          "camera": "MCU to camera, closer. Jump cut.",
+          "action": "Flat face. One small nod on 'normal'.",
+          "spoken": "Starting at home can be hard. That is normal.",
+          "on_screen": "HARDER TO START"
+        },
+        {
+          "camera": "Low angle on the floor, face and hands in frame.",
+          "action": "Tap the floor twice with a flat palm.",
+          "spoken": "The floor still asks for real work.",
+          "on_screen": "REAL WORK"
+        },
+        {
+          "camera": "Wide floor shot, full body in frame, same room.",
+          "action": "One push-up, one split squat, one table row. Cut between them.",
+          "spoken": "Push-ups. Split squats. Sturdy table rows.",
+          "on_screen": "PUSH. SQUAT. ROW."
+        },
+        {
+          "camera": "Low angle on the floor, start a push-up and hold at the bottom.",
+          "action": "Hold the bottom while the line finishes, then stand up.",
+          "spoken": "Start with two sets. Stop two reps before you fail.",
+          "on_screen": "START WITH 2 SETS"
+        },
+        {
+          "camera": "MCU, notebook in hand, page legible.",
+          "action": "Pen writes one line, then circles the rep number.",
+          "spoken": "No machine counts here. Write your reps down.",
+          "on_screen": "COUNT YOUR OWN REPS"
+        },
+        {
+          "camera": "Wide, same floor, sitting with the notebook down.",
+          "action": "Shrug once, then look straight at the lens.",
+          "spoken": "Home training is real work. Not the easy option.",
+          "on_screen": "REAL WORK, NOT EASY"
+        },
+        {
+          "camera": "MCU to camera, lean in slightly.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Save it for your next session.",
+          "on_screen": "SAVE THIS"
+        }
+      ]
+    },
+    "8": {
+      "slug": "one-shake-isnt-protein",
+      "search_terms": [
+        "protein shake",
+        "protein at meals",
+        "home workout"
+      ],
+      "hashtags": [
+        "#protein",
+        "#homeworkout",
+        "#nutritiontips",
+        "#homecooking"
+      ],
+      "caption_paragraphs": [
+        "Share this with someone training at home with nothing.",
+        "One protein shake can be one part of your day. Spread protein across your meals.",
+        "Eggs, beans, chicken or fish can help. A shake is convenient. Food can help too.",
+        "If a home workout is your plan, your meals still matter. Aim for protein at meals, not one drink.",
+        "Keep the shake as a backup. Not the whole plan."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera at the kitchen counter, phone propped at chest height. One shaker on the counter.",
+          "action": "Point at the shaker on 'one shake', then straight at the lens on 'watch this'.",
+          "spoken": "If your protein is 1 shake, watch this.",
+          "on_screen": "ONE SHAKE IS A START",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Same MCU, one step closer. Jump cut, no transition.",
+          "action": "Pick up the shaker, then set it down beside the plate.",
+          "spoken": "One shake can be one part of your day.",
+          "on_screen": "ONE PART OF YOUR DAY"
+        },
+        {
+          "camera": "MCU at the counter, face and plate in frame.",
+          "action": "Tap the counter three times, once for each meal.",
+          "spoken": "Your body needs protein across the day.",
+          "on_screen": "PROTEIN ACROSS THE DAY"
+        },
+        {
+          "camera": "Wide kitchen shot, three plates on the counter.",
+          "action": "Point at each plate in turn: breakfast, lunch, dinner.",
+          "spoken": "Breakfast, lunch, dinner. Add protein to meals.",
+          "on_screen": "PROTEIN ACROSS MEALS"
+        },
+        {
+          "camera": "Close on the counter, face still in frame.",
+          "action": "Lift each item as you name it, then set it back down.",
+          "spoken": "Eggs. Beans. Chicken. Fish. Whatever fits your plate.",
+          "on_screen": "EGGS. BEANS. CHICKEN."
+        },
+        {
+          "camera": "MCU to camera, shaker in one hand, plate in the other.",
+          "action": "Hold the shaker up, then set it down and lift the plate.",
+          "spoken": "A shake is easy. Food can help too.",
+          "on_screen": "FOOD CAN HELP TOO"
+        },
+        {
+          "camera": "MCU, one step closer. Jump cut.",
+          "action": "Point at the plates, then shake the head on 'Not one drink'.",
+          "spoken": "Spread protein across your meals. Not one drink.",
+          "on_screen": "SPREAD PROTEIN OUT"
+        },
+        {
+          "camera": "Wide kitchen shot, same three plates in the same spots.",
+          "action": "Tap each plate once in the same order.",
+          "spoken": "Keep it simple. Same meals. Same portions.",
+          "on_screen": "SAME MEALS. SAME PORTIONS."
+        },
+        {
+          "camera": "MCU to camera, shaker pushed to the side of the frame.",
+          "action": "Slide the shaker away with one finger.",
+          "spoken": "A shake can be a backup. Not the whole plan.",
+          "on_screen": "SHAKE IS A BACKUP"
+        },
+        {
+          "camera": "MCU, lean in slightly, point at the lens once.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Send it to someone training at home with nothing.",
+          "on_screen": "SEND THIS"
+        }
+      ]
+    },
+    "13": {
+      "slug": "write-it-down",
+      "search_terms": [
+        "home workout plan",
+        "write down",
+        "track your reps"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#workouttracking",
+        "#beginnerworkout",
+        "#fitnessjournal"
+      ],
+      "caption_paragraphs": [
+        "Follow for the next one. No gym. No weights.",
+        "Write down every set. One line for the move, the reps and the weight.",
+        "Start with 2 sets. Check last week, then beat 1 number. Add one rep next week. That is how you track your reps.",
+        "No notebook? Use your phone notes. Same thing.",
+        "One way to see progress is a list. A simple home workout plan shows what changed."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, notebook in hand, phone at chest height. Static.",
+          "action": "Tap your temple once on 'in your head', then drop the hand.",
+          "spoken": "Stop tracking your sets in your head.",
+          "on_screen": "WRITE IT DOWN",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Same MCU, one step closer. Jump cut, no transition.",
+          "action": "Open the notebook and hold it up to the lens.",
+          "spoken": "If it isn't written, you can't check it.",
+          "on_screen": "IF IT'S NOT WRITTEN"
+        },
+        {
+          "camera": "MCU, notebook in hand, page legible.",
+          "action": "Point at a blank line, then at the empty page.",
+          "spoken": "It is easy to forget the number.",
+          "on_screen": "EASY TO FORGET"
+        },
+        {
+          "camera": "Close on the notebook, face in frame.",
+          "action": "Write one short line with a pen.",
+          "spoken": "Paper and pen. One line per set.",
+          "on_screen": "PAPER AND PEN"
+        },
+        {
+          "camera": "Same close shot, pen moving across the page.",
+          "action": "Tap each part of the line on the page as you name it.",
+          "spoken": "Write the move. The reps. The weight or band.",
+          "on_screen": "MOVE. REPS. WEIGHT."
+        },
+        {
+          "camera": "MCU, notebook held steady, page legible.",
+          "action": "Flip back one page and tap the old numbers.",
+          "spoken": "Check last week. Copy the numbers down.",
+          "on_screen": "CHECK LAST WEEK"
+        },
+        {
+          "camera": "Close on the notebook, pen in frame.",
+          "action": "Circle one number, then add one tally mark beside it.",
+          "spoken": "Beat one number. Add one rep next week.",
+          "on_screen": "BEAT ONE NUMBER"
+        },
+        {
+          "camera": "MCU to camera, notebook down, phone up.",
+          "action": "Tap the phone screen twice, then turn it toward the lens.",
+          "spoken": "No notebook? Use your phone notes. Same thing.",
+          "on_screen": "USE YOUR PHONE"
+        },
+        {
+          "camera": "MCU, notebook and phone both down, lean in slightly.",
+          "action": "Tap the notebook once, then point at the lens.",
+          "spoken": "One way to see progress is a list.",
+          "on_screen": "ONE WAY TO TRACK"
+        },
+        {
+          "camera": "MCU to camera, point at the lens once, then drop the hand.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Follow for the next one. No gym. No weights.",
+          "on_screen": "FOLLOW FOR MORE"
+        }
+      ]
+    },
+    "9": {
+      "slug": "walking-wont-build-legs",
+      "search_terms": [
+        "leg workout",
+        "home workout",
+        "squats"
+      ],
+      "hashtags": [
+        "#homeworkout",
+        "#legworkout",
+        "#beginnerworkout",
+        "#bodyweightworkout"
+      ],
+      "caption_paragraphs": [
+        "Comment PLAN and I'll send you the 4-move starter routine by DM.",
+        "Walking is good, but it is not strength training for your legs. Add some resistance for stronger legs.",
+        "Use this leg workout at home: squats, split squats and glute bridges. Start with 2 sets each. Stop 2 reps before you fail.",
+        "Add push-ups and sturdy table rows. Start with 2 days a week, then build to 3 when ready.",
+        "Walking stays. Add a home workout for your legs, not just more steps."
+      ],
+      "scenes": [
+        {
+          "camera": "MCU to camera, standing in the room, phone propped at chest height. Static.",
+          "action": "Flat face on 'swap', small head shake on 'steps'.",
+          "spoken": "Don't swap squats for steps. Add resistance.",
+          "on_screen": "DON'T SWAP SQUATS",
+          "edit": "Open on the first syllable. No lead-in frames."
+        },
+        {
+          "camera": "Same MCU, one step closer. Jump cut, no transition.",
+          "action": "One small nod on 'good', then a flat hand on 'not strength'.",
+          "spoken": "Walking is good. It is not strength training.",
+          "on_screen": "WALKING ISN'T STRENGTH WORK"
+        },
+        {
+          "camera": "Wide floor shot, full body in frame, same room.",
+          "action": "Tap one thigh, then take one step forward and stop.",
+          "spoken": "For stronger legs, add some resistance.",
+          "on_screen": "ADD RESISTANCE"
+        },
+        {
+          "camera": "Low angle on the floor, face and legs in frame.",
+          "action": "One squat, one split squat, one glute bridge. Cut between them.",
+          "spoken": "Squats. Split squats. Glute bridges. All doable at home.",
+          "on_screen": "SQUAT. SPLIT SQUAT. BRIDGE."
+        },
+        {
+          "camera": "Low angle on the floor, start a squat and hold at the bottom.",
+          "action": "Hold the bottom while the line finishes, then stand.",
+          "spoken": "Start with two sets each. Stop two reps short.",
+          "on_screen": "START WITH 2 SETS"
+        },
+        {
+          "camera": "Wide floor shot, push-up position, full body in frame.",
+          "action": "One push-up, then one table row. Cut between them.",
+          "spoken": "Add push-ups and sturdy table rows.",
+          "on_screen": "PUSH-UPS AND ROWS"
+        },
+        {
+          "camera": "MCU, sitting on the floor, calendar taped to the wall behind you.",
+          "action": "Point at two days on the calendar, then one more.",
+          "spoken": "Start with two days a week. Build to three.",
+          "on_screen": "START WITH 2 DAYS"
+        },
+        {
+          "camera": "MCU to camera, same framing as scene 1. Jump cut.",
+          "action": "Shrug once on 'stays', then point at the floor.",
+          "spoken": "Walking stays. It is not your strength work.",
+          "on_screen": "WALKING STAYS"
+        },
+        {
+          "camera": "MCU, notebook in hand, page legible.",
+          "action": "Circle one number, then add one tally mark.",
+          "spoken": "Add one rep next week. Write the number down.",
+          "on_screen": "+1 REP NEXT WEEK"
+        },
+        {
+          "camera": "MCU, lean in slightly, point at the lens once.",
+          "action": "One nod. No wave, no smiley sign-off.",
+          "spoken": "Comment PLAN and I'll send the four-move starter.",
+          "on_screen": "COMMENT PLAN"
+        }
+      ]
+    }
+  }
+}

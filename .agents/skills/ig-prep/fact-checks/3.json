@@ -1,0 +1,110 @@
+{
+  "idea_id": 3,
+  "status": "pending",
+  "reviewed": "2026-12-25",
+  "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+  "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+  "sources": [
+    {
+      "id": "ACSM-2026",
+      "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+      "date": "2026-04",
+      "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+      "supports": "Healthy adults should train all major muscle groups at least twice weekly; sufficient effort can be near failure or about 2-3 repetitions in reserve; progression needs a gradual increase in the training stimulus."
+    },
+    {
+      "id": "NHS-STRENGTH",
+      "title": "How to improve your strength and flexibility",
+      "publisher": "NHS",
+      "date": "2026-07-21",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+      "supports": "Muscle-strengthening work on at least 2 days a week; at least 2 sets, and 3 sets for more benefit; start gradually and build over weeks."
+    },
+    {
+      "id": "S13",
+      "title": "How to Build Muscle at Home, Even Without Weights",
+      "publisher": "Trainera",
+      "date": "2026-11-20",
+      "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+      "supports": "Start with 2 full-body sessions a week, 2 sets, 2-3 reps before failure for the first 2-4 weeks, then move to 3 sessions and 3 sets. Secondary blog summary."
+    },
+    {
+      "id": "S12",
+      "title": "How to Build a Workout Without Equipment: A Beginner's Complete Guide",
+      "publisher": "The Workout Mag",
+      "date": "2026-09-11",
+      "url": "https://theworkoutmag.com/training/beginner-workout-without-equipment-home-guide",
+      "supports": "Beginner start: 2 full-body sessions a week, 2-3 reps in reserve, 25-35 minutes. Secondary blog summary."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Start with 2 days a week.",
+      "where": "spoken hook, caption, on-screen",
+      "verdict": "supported",
+      "sources": ["ACSM-2026", "NHS-STRENGTH", "S12", "S13"],
+      "action": "softened",
+      "note": "Changed from 'You only need 2 days a week.' The sources support 2 days as a beginner start or minimum, not a universal 'only' rule."
+    },
+    {
+      "claim": "Two full-body sessions. That's the start.",
+      "where": "spoken",
+      "verdict": "supported",
+      "sources": ["NHS-STRENGTH", "S13"],
+      "action": "softened",
+      "note": "Changed from 'That's the whole week.' The draft no longer implies no other activity."
+    },
+    {
+      "claim": "Two sets each. Stop 2 reps before you fail.",
+      "where": "spoken, caption, on-screen",
+      "verdict": "supported",
+      "sources": ["ACSM-2026", "NHS-STRENGTH", "S13"],
+      "action": "keep",
+      "note": "S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets and 3 sets for more benefit."
+    },
+    {
+      "claim": "Monday and Thursday. Same four moves, same order.",
+      "where": "spoken, caption",
+      "verdict": "opinion",
+      "sources": ["NHS-STRENGTH"],
+      "action": "keep",
+      "note": "A simple schedule suggestion with rest days between sessions. Not a claim that these weekdays are required."
+    },
+    {
+      "claim": "After 2 to 4 weeks, build to 3 sets and add one rep.",
+      "where": "caption",
+      "verdict": "supported",
+      "sources": ["NHS-STRENGTH", "S13", "ACSM-2026"],
+      "action": "keep",
+      "note": "S13 moves beginners from 2 sets to 3 sets after 2-4 weeks. ACSM and NHS support gradual progression."
+    },
+    {
+      "claim": "Two days you repeat is a good start.",
+      "where": "spoken, caption",
+      "verdict": "opinion",
+      "sources": ["S12", "S13"],
+      "action": "softened",
+      "note": "Changed from 'Two days you repeat beats five you skip.' The old comparison was not directly supported. This is now an opinion about starting a repeatable plan."
+    },
+    {
+      "claim": "No gym. No weights.",
+      "where": "spoken, caption",
+      "verdict": "supported",
+      "sources": ["ACSM-2026"],
+      "action": "softened",
+      "note": "Changed from 'No equipment, no gym.' The routine may use a sturdy table or doorframe for the row, so the draft no longer says 'no equipment'. Show the row setup."
+    },
+    {
+      "claim": "A real program is one you can keep.",
+      "where": "spoken",
+      "verdict": "opinion",
+      "sources": ["ACSM-2026"],
+      "action": "keep",
+      "note": "Opinion about consistency. ACSM says the best program is one a person will do."
+    }
+  ],
+  "open_checks": [
+    "Show a row setup that matches 'No gym. No weights.' A sturdy table or doorframe is acceptable; do not call it 'no equipment' if it needs a table or towel."
+  ]
+}

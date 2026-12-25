@@ -1,0 +1,207 @@
+{
+  "date": "2027-01-01",
+  "idea_id": 13,
+  "formula": "#2 Negative Command",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "",
+  "search_terms": [
+    "home workout plan",
+    "write down",
+    "track your reps"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#workouttracking",
+    "#beginnerworkout",
+    "#fitnessjournal"
+  ],
+  "draft": true,
+  "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 13,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "sources": [
+      {
+        "id": "ACSM-2026",
+        "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+        "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+        "date": "2026-04",
+        "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+        "supports": "Healthy adults should train all major muscle groups at least twice weekly; progression needs a gradual increase in the training stimulus."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work on at least 2 days a week; at least 2 sets, and 3 sets for more benefit; start gradually."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Write down every set; add 1-2 reps per set each week; beginners start with 2 sets and 2-3 reps before failure, then build to 3 sets. Secondary blog summary."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "If it isn't written, you can't check it.",
+        "where": "spoken",
+        "verdict": "partly supported",
+        "sources": [
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'If it isn't written, it didn't happen.' The old line was literal and false. The new line is a practical tracking tip. S13 says to write down every set."
+      },
+      {
+        "claim": "It is easy to forget the number.",
+        "where": "spoken, caption",
+        "verdict": "opinion",
+        "sources": [],
+        "action": "softened",
+        "note": "Changed from 'You remember the hard set. You forget the number.' The new line is a soft observation, not a memory claim."
+      },
+      {
+        "claim": "Start with 2 sets. Check last week, then beat 1 number. Add one rep next week.",
+        "where": "caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Three sets each' and 'Add one rep or one set.' NHS supports at least 2 sets; S13 starts beginners at 2 sets and says add 1-2 reps each week. Adding a set every week is not supported."
+      },
+      {
+        "claim": "Beat one number. Add one rep next week.",
+        "where": "spoken, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Removed 'or one set' so the draft does not suggest adding a set every week. ACSM and S13 support gradual progression."
+      },
+      {
+        "claim": "One way to see progress is a list.",
+        "where": "spoken, caption",
+        "verdict": "opinion",
+        "sources": [
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Progress is a list. Not a feeling in your head.' Progress is broader than a list. The new line is an opinion and a practical tip."
+      },
+      {
+        "claim": "No notebook? Use your phone notes. Same thing.",
+        "where": "spoken, caption",
+        "verdict": "opinion",
+        "sources": [],
+        "action": "keep",
+        "note": "Practical tracking advice. No factual claim about memory."
+      },
+      {
+        "claim": "No equipment, no gym.",
+        "where": "old spoken and caption CTA",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "Changed to 'No gym. No weights.' The draft uses push-ups, split squats and a row, which may need a table or doorframe. It no longer claims no equipment."
+      },
+      {
+        "claim": "You cannot progress what you do not track.",
+        "where": "source note from S13, not used in draft",
+        "verdict": "insufficient",
+        "sources": [
+          "S13"
+        ],
+        "action": "removed",
+        "note": "S13 states this, but no primary guideline was found for the exact rule. The draft uses a softer practical tip and keeps fact_check pending."
+      }
+    ],
+    "open_checks": [
+      "The exact claim 'you cannot progress what you do not track' is not verified by a primary guideline. Keep the softer wording.",
+      "Show the notebook and phone notes clearly. No personal data on screen."
+    ]
+  },
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, notebook in hand, phone at chest height. Static.",
+      "action": "Tap your temple once on 'in your head', then drop the hand.",
+      "spoken": "Stop tracking your sets in your head.",
+      "on_screen": "WRITE IT DOWN",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "Open the notebook and hold it up to the lens.",
+      "spoken": "If it isn't written, you can't check it.",
+      "on_screen": "IF IT'S NOT WRITTEN"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible.",
+      "action": "Point at a blank line, then at the empty page.",
+      "spoken": "It is easy to forget the number.",
+      "on_screen": "EASY TO FORGET"
+    },
+    {
+      "camera": "Close on the notebook, face in frame.",
+      "action": "Write one short line with a pen.",
+      "spoken": "Paper and pen. One line per set.",
+      "on_screen": "PAPER AND PEN"
+    },
+    {
+      "camera": "Same close shot, pen moving across the page.",
+      "action": "Tap each part of the line on the page as you name it.",
+      "spoken": "Write the move. The reps. The weight or band.",
+      "on_screen": "MOVE. REPS. WEIGHT."
+    },
+    {
+      "camera": "MCU, notebook held steady, page legible.",
+      "action": "Flip back one page and tap the old numbers.",
+      "spoken": "Check last week. Copy the numbers down.",
+      "on_screen": "CHECK LAST WEEK"
+    },
+    {
+      "camera": "Close on the notebook, pen in frame.",
+      "action": "Circle one number, then add one tally mark beside it.",
+      "spoken": "Beat one number. Add one rep next week.",
+      "on_screen": "BEAT ONE NUMBER"
+    },
+    {
+      "camera": "MCU to camera, notebook down, phone up.",
+      "action": "Tap the phone screen twice, then turn it toward the lens.",
+      "spoken": "No notebook? Use your phone notes. Same thing.",
+      "on_screen": "USE YOUR PHONE"
+    },
+    {
+      "camera": "MCU, notebook and phone both down, lean in slightly.",
+      "action": "Tap the notebook once, then point at the lens.",
+      "spoken": "One way to see progress is a list.",
+      "on_screen": "ONE WAY TO TRACK"
+    },
+    {
+      "camera": "MCU to camera, point at the lens once, then drop the hand.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Follow for the next one. No gym. No weights.",
+      "on_screen": "FOLLOW FOR MORE"
+    }
+  ]
+}

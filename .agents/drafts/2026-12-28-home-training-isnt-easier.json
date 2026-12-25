@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-28",
+  "idea_id": 6,
+  "formula": "#3 Nobody Tells You",
+  "target_seconds": 30,
+  "pace_wpm": 170,
+  "hook_note": "calendar line scored 52.2 OK in 10 words (3.5s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "search_terms": [
+    "home workout",
+    "beginner workout",
+    "home training"
+  ],
+  "hashtags": [
+    "#homeworkout",
+    "#beginnerworkout",
+    "#homefitness",
+    "#bodyweightworkout"
+  ],
+  "draft": true,
+  "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 6,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "sources": [
+      {
+        "id": "ACSM-2026",
+        "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+        "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+        "date": "2026-04",
+        "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+        "supports": "Healthy adults should train all major muscle groups at least twice weekly; sufficient effort can be near failure or about 2-3 repetitions in reserve."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work on at least 2 days a week; at least 2 sets, and 3 sets for more benefit; start gradually."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Beginners start with 2 full-body sessions a week, 2 sets, 2-3 reps before failure for the first 2-4 weeks, then build to 3 sessions and 3 sets. Table rows train the back and biceps. Secondary blog summary."
+      },
+      {
+        "id": "S5",
+        "title": "Trending Workout Roundup: From HYROX's 266% Search Surge to the Pilates Boom",
+        "publisher": "Tidbits of Experience",
+        "date": "2026-10-13",
+        "url": "https://www.tidbitsofexperience.com/trending-workout-hyrox-pilates-boom/",
+        "supports": "Rising gym anxiety is a driver of at-home fitness demand; bodyweight and bands can deliver results. It does not compare home training difficulty with gym training."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "Don't expect your home training to be easy. Home training is not the easy option.",
+        "where": "spoken hook, caption",
+        "verdict": "opinion",
+        "sources": [
+          "S5"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Nobody tells you home training isn't easier' and 'Home training isn't easier.' S5 does not compare difficulty. The draft now uses opinion wording, not a factual comparison."
+      },
+      {
+        "claim": "At home, every excuse is in the room with you.",
+        "where": "spoken, caption",
+        "verdict": "opinion",
+        "sources": [],
+        "action": "keep",
+        "note": "Opinion and encouragement, not a factual claim."
+      },
+      {
+        "claim": "No rack here. No crowd. No machine.",
+        "where": "spoken",
+        "verdict": "supported",
+        "sources": [],
+        "action": "softened",
+        "note": "Changed from 'No rack. No spotter. No one to impress.' Added 'here' so it describes this room, not every home. Removed the universal spotter claim."
+      },
+      {
+        "claim": "Starting at home can be hard. That is normal.",
+        "where": "spoken",
+        "verdict": "opinion",
+        "sources": [
+          "S5"
+        ],
+        "action": "softened",
+        "note": "Changed from 'That's harder to start. It isn't easier.' S5 supports at-home demand and privacy, not a difficulty comparison. The new line is an opinion."
+      },
+      {
+        "claim": "The floor still asks for real work. Home training is real work. Not the easy option.",
+        "where": "spoken, caption",
+        "verdict": "opinion",
+        "sources": [],
+        "action": "softened",
+        "note": "Value statements, not health claims. Changed 'honest version' to 'real work' to avoid suggesting moral superiority."
+      },
+      {
+        "claim": "Push-ups. Split squats. Sturdy table rows.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "S13",
+          "ACSM-2026"
+        ],
+        "action": "softened",
+        "note": "Changed from rows with a bag to table rows. S13 lists table rows for back and biceps. The routine trains several major muscle groups."
+      },
+      {
+        "claim": "Start with two sets. Stop two reps before you fail.",
+        "where": "spoken, caption, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Three hard sets.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets."
+      },
+      {
+        "claim": "Start with 2 days a week, then build to 3 when ready.",
+        "where": "caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "keep",
+        "note": "S13 starts beginners at 2 sessions for 2-4 weeks before 3; ACSM and NHS recommend at least 2 days a week."
+      },
+      {
+        "claim": "No machine counts here. Write your reps down.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'No machine counts the reps for you.' Added 'here' so it describes the demo. Tracking is a practical tip supported by S13."
+      }
+    ],
+    "open_checks": [
+      "Check the table is heavy and stable. Check the table row setup and form on camera.",
+      "Keep the 'not easy' lines as opinion in delivery. Do not add a claim that home training is harder than gym training."
+    ]
+  },
+  "edit_notes": [
+    "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
+    "Burn in captions for the whole body; most people watch muted first.",
+    "Keep text inside the safe zone: nothing above y=230 or below y=1440, right 230px clear.",
+    "One location, phone at chest height, window light on the face, no music with lyrics.",
+    "Export 1080x1920, 30fps. No intro card, no logo."
+  ],
+  "scenes": [
+    {
+      "camera": "MCU to camera, seated on the floor against the wall. Phone propped at chest height. Static.",
+      "action": "Eyeline straight into the lens. Small head shake on 'don't expect'.",
+      "spoken": "Don't expect your home training to be easy.",
+      "on_screen": "HOME STILL TAKES WORK",
+      "edit": "Open on the first syllable. No lead-in frames."
+    },
+    {
+      "camera": "Same MCU, one step closer. Jump cut, no transition.",
+      "action": "Look around the room, then back to the lens on 'with you'.",
+      "spoken": "At home, every excuse is in the room with you.",
+      "on_screen": "EXCUSES ARE IN THE ROOM"
+    },
+    {
+      "camera": "Wide, sitting on the floor, empty space around you.",
+      "action": "Count three things on three fingers, then let the hand drop.",
+      "spoken": "No rack here. No crowd. No machine.",
+      "on_screen": "NO RACK. NO CROWD."
+    },
+    {
+      "camera": "MCU to camera, closer. Jump cut.",
+      "action": "Flat face. One small nod on 'normal'.",
+      "spoken": "Starting at home can be hard. That is normal.",
+      "on_screen": "HARDER TO START"
+    },
+    {
+      "camera": "Low angle on the floor, face and hands in frame.",
+      "action": "Tap the floor twice with a flat palm.",
+      "spoken": "The floor still asks for real work.",
+      "on_screen": "REAL WORK"
+    },
+    {
+      "camera": "Wide floor shot, full body in frame, same room.",
+      "action": "One push-up, one split squat, one table row. Cut between them.",
+      "spoken": "Push-ups. Split squats. Sturdy table rows.",
+      "on_screen": "PUSH. SQUAT. ROW."
+    },
+    {
+      "camera": "Low angle on the floor, start a push-up and hold at the bottom.",
+      "action": "Hold the bottom while the line finishes, then stand up.",
+      "spoken": "Start with two sets. Stop two reps before you fail.",
+      "on_screen": "START WITH 2 SETS"
+    },
+    {
+      "camera": "MCU, notebook in hand, page legible.",
+      "action": "Pen writes one line, then circles the rep number.",
+      "spoken": "No machine counts here. Write your reps down.",
+      "on_screen": "COUNT YOUR OWN REPS"
+    },
+    {
+      "camera": "Wide, same floor, sitting with the notebook down.",
+      "action": "Shrug once, then look straight at the lens.",
+      "spoken": "Home training is real work. Not the easy option.",
+      "on_screen": "REAL WORK, NOT EASY"
+    },
+    {
+      "camera": "MCU to camera, lean in slightly.",
+      "action": "One nod. No wave, no smiley sign-off.",
+      "spoken": "Save it for your next session.",
+      "on_screen": "SAVE THIS"
+    }
+  ]
+}
