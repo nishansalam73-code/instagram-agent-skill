@@ -7,7 +7,7 @@
   "hook_note": "calendar line scored 37.8 WEAK in 10 words (3.5s) (over the 3s hook window, under 50); rewritten inside #10 If This, Then Watch to 51.8 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
   "search_terms": [
     "protein shake",
-    "protein at each meal",
+    "protein at meals",
     "home workout"
   ],
   "hashtags": [
@@ -18,6 +18,127 @@
   ],
   "draft": true,
   "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 8,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "sources": [
+      {
+        "id": "ISSN-2017",
+        "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+        "publisher": "Journal of the International Society of Sports Nutrition 14:20",
+        "date": "2017-06-20",
+        "url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8",
+        "supports": "For most exercising individuals, 1.4-2.0 g protein/kg/day supports muscle mass. General per-serving advice is 20-40 g of high-quality protein. Protein doses should be evenly distributed every 3-4 hours across the day. Whole foods and supplements can both supply protein."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work on at least 2 days a week; start gradually."
+      },
+      {
+        "id": "S12",
+        "title": "How to Build a Workout Without Equipment: A Beginner's Complete Guide",
+        "publisher": "The Workout Mag",
+        "date": "2026-09-11",
+        "url": "https://theworkoutmag.com/training/beginner-workout-without-equipment-home-guide",
+        "supports": "Protein intake of 1.6-2.2 g/kg for resistance training, spread across 3-5 meals. Secondary blog summary that cites the ISSN."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Protein intake of 1.4-2.0 g/kg/day and about 20-40 g per meal, spread every 3-4 hours. Secondary blog summary that cites the ISSN."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "One protein shake can be one part of your day.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ISSN-2017"
+        ],
+        "action": "softened",
+        "note": "Changed from 'One shake is a small part of your day' and '1 protein shake a day is not enough.' A shake can supply one serving; total daily protein still matters."
+      },
+      {
+        "claim": "ONE SHAKE ISN'T ENOUGH",
+        "where": "old on-screen card",
+        "verdict": "not supported",
+        "sources": [
+          "ISSN-2017"
+        ],
+        "action": "removed",
+        "note": "Absolute and depends on the shake size and the rest of the day. Changed to 'ONE SHAKE IS A START' and 'ONE PART OF YOUR DAY'."
+      },
+      {
+        "claim": "Your body needs protein across the day. Spread protein across your meals. Not one drink.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ISSN-2017"
+        ],
+        "action": "softened",
+        "note": "The ISSN says protein doses should be evenly distributed every 3-4 hours across the day. Changed from 'protein at every meal' to 'across your meals' and 'protein at meals' so it is not a rigid rule for every meal."
+      },
+      {
+        "claim": "Eggs. Beans. Chicken. Fish. Whatever fits your plate. Food can help too.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ISSN-2017"
+        ],
+        "action": "softened",
+        "note": "The ISSN says whole foods and supplements can both supply protein. Changed 'A meal is better' and 'make a bigger difference than one drink' to 'Food can help too'. No food is framed as better than a shake in every case."
+      },
+      {
+        "claim": "Keep it simple. Same meals. Same portions.",
+        "where": "spoken",
+        "verdict": "opinion",
+        "sources": [],
+        "action": "keep",
+        "note": "Practical habit advice, not a nutrition claim."
+      },
+      {
+        "claim": "A shake can be a backup. Not the whole plan.",
+        "where": "spoken, caption, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ISSN-2017"
+        ],
+        "action": "softened",
+        "note": "Changed from 'When your meals carry protein, your shake is a backup.' The new line is a simple serving suggestion, not a rule."
+      },
+      {
+        "claim": "Eggs, beans, chicken or fish at meals make a bigger difference than one drink.",
+        "where": "old caption line",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "The cited sources do not compare meals with shakes as a general rule. Removed."
+      },
+      {
+        "claim": "A meal is better.",
+        "where": "old spoken and on-screen line",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "Depends on the meal, the shake and total daily protein. Removed."
+      }
+    ],
+    "open_checks": [
+      "Do not add gram targets, body-weight doses or medical advice without a personal check. The draft avoids numbers for this reason.",
+      "The owner may add a protein target only after checking the ISSN and the viewer's needs. Do not present this as medical advice."
+    ]
+  },
   "edit_notes": [
     "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
     "Burn in captions for the whole body; most people watch muted first.",
@@ -30,14 +151,14 @@
       "camera": "MCU to camera at the kitchen counter, phone propped at chest height. One shaker on the counter.",
       "action": "Point at the shaker on 'one shake', then straight at the lens on 'watch this'.",
       "spoken": "If your protein is 1 shake, watch this.",
-      "on_screen": "ONE SHAKE ISN'T ENOUGH",
+      "on_screen": "ONE SHAKE IS A START",
       "edit": "Open on the first syllable. No lead-in frames."
     },
     {
       "camera": "Same MCU, one step closer. Jump cut, no transition.",
       "action": "Pick up the shaker, then set it down beside the plate.",
-      "spoken": "One shake is a small part of your day.",
-      "on_screen": "ONE SHAKE IS A START"
+      "spoken": "One shake can be one part of your day.",
+      "on_screen": "ONE PART OF YOUR DAY"
     },
     {
       "camera": "MCU at the counter, face and plate in frame.",
@@ -48,8 +169,8 @@
     {
       "camera": "Wide kitchen shot, three plates on the counter.",
       "action": "Point at each plate in turn: breakfast, lunch, dinner.",
-      "spoken": "Breakfast, lunch, dinner. Add protein to each.",
-      "on_screen": "PROTEIN AT EACH MEAL"
+      "spoken": "Breakfast, lunch, dinner. Add protein to meals.",
+      "on_screen": "PROTEIN ACROSS MEALS"
     },
     {
       "camera": "Close on the counter, face still in frame.",
@@ -60,14 +181,14 @@
     {
       "camera": "MCU to camera, shaker in one hand, plate in the other.",
       "action": "Hold the shaker up, then set it down and lift the plate.",
-      "spoken": "At home, a shake is easy. A meal is better.",
-      "on_screen": "A MEAL IS BETTER"
+      "spoken": "A shake is easy. Food can help too.",
+      "on_screen": "FOOD CAN HELP TOO"
     },
     {
       "camera": "MCU, one step closer. Jump cut.",
       "action": "Point at the plates, then shake the head on 'Not one drink'.",
-      "spoken": "Aim for protein at every meal. Not one drink.",
-      "on_screen": "PROTEIN EVERY MEAL"
+      "spoken": "Spread protein across your meals. Not one drink.",
+      "on_screen": "SPREAD PROTEIN OUT"
     },
     {
       "camera": "Wide kitchen shot, same three plates in the same spots.",
@@ -78,7 +199,7 @@
     {
       "camera": "MCU to camera, shaker pushed to the side of the frame.",
       "action": "Slide the shaker away with one finger.",
-      "spoken": "When your meals carry protein, your shake is a backup.",
+      "spoken": "A shake can be a backup. Not the whole plan.",
       "on_screen": "SHAKE IS A BACKUP"
     },
     {

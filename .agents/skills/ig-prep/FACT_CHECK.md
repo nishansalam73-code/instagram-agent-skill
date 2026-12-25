@@ -53,8 +53,11 @@ cue, safety claim, recovery claim or nutrition claim.
 
 ## 4. Record the review
 
-Keep this record with the draft or in a private working note. Do not commit
-personal or private information.
+Each generated draft JSON and shoot document carries a `fact_check_record` with
+this table's information: sources with title, publisher, date and URL; each
+claim with a verdict and action; and any open checks. Keep the record with the
+draft or in a private working note. Do not commit personal or private
+information.
 
 | draft file | line / claim | source checked | supports claim? | action | reviewer | date |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -65,5 +68,8 @@ Final decision for this Reel:
 - [ ] Fact-check complete. Ready to film.
 - [ ] Needs edits before filming.
 - [ ] Do not publish.
+
+Keep `"fact_check": "pending"` until the owner completes this decision. If the
+evidence is insufficient, leave it pending even after edits.
 
 Script validation can still pass after this review. It cannot replace it.

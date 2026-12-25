@@ -4,7 +4,7 @@
   "formula": "#22 Contrarian Flip",
   "target_seconds": 30,
   "pace_wpm": 170,
-  "hook_note": "calendar line scored 52.2 OK in 9 words (3.2s) (over the 3s hook window); rewritten inside #22 Contrarian Flip to 87.0 STRONG in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "hook_note": "calendar line scored 52.2 OK in 9 words (3.2s) (over the 3s hook window); rewritten inside #22 Contrarian Flip to 80.2 STRONG in 7 words (2.5s), same idea and formula, on-screen card kept",
   "search_terms": [
     "leg workout",
     "home workout",
@@ -18,6 +18,154 @@
   ],
   "draft": true,
   "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 9,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "cta_fulfillment": "PLAN DM kept because this Reel is upcoming and the manual workflow can be planned. The owner must check comments and message requests daily for 7 days and use FULFILLMENT.md. If not staffed, remove the DM promise before posting.",
+    "sources": [
+      {
+        "id": "ACSM-2026",
+        "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+        "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+        "date": "2026-04",
+        "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+        "supports": "Healthy adults should train all major muscle groups at least twice weekly; sufficient effort can be near failure or about 2-3 repetitions in reserve; progression needs a gradual increase in the training stimulus."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work on at least 2 days a week; at least 2 sets; start gradually. Walking is aerobic activity and does not count as strength work."
+      },
+      {
+        "id": "MERCK-WALKING",
+        "title": "Choosing the Right Exercise",
+        "publisher": "Merck Manual Consumer Version",
+        "date": "2026-04-02",
+        "url": "https://www.merckmanuals.com/home/fundamentals/exercise-and-fitness/choosing-the-right-exercise",
+        "supports": "Walking is aerobic exercise. Even vigorous walking has little strengthening effect on the lower body unless the person is initially very deconditioned. Strength training is the best method to build strength and muscle mass."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Beginners start with 2 full-body sessions a week, 2 sets, 2-3 reps before failure for the first 2-4 weeks, then build to 3 sessions and 3 sets. Table rows train the back and biceps. Secondary blog summary."
+      },
+      {
+        "id": "S3",
+        "title": "The UK Fitness Report - 2025/26 Gym Statistics",
+        "publisher": "PureGym",
+        "date": "2025-12-08",
+        "url": "https://www.puregym.com/blog/uk-fitness-report-gym-statistics-2025-2026",
+        "supports": "Japanese walking and walking yoga search interest rose heading into 2026; walking is popular. Trend data only, not evidence about leg strength. The report is now over one year old."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "Don't swap squats for steps. Add resistance. For stronger legs, add some resistance.",
+        "where": "spoken hook, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "MERCK-WALKING"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Walking is trending. Still won't build your legs' and 'Your legs need load.' The old lines were absolute and used trend data for a strength claim. The new lines are advice backed by strength guidance."
+      },
+      {
+        "claim": "Walking is good. It is not strength training. Walking stays. It is not your strength work.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "NHS-STRENGTH",
+          "MERCK-WALKING",
+          "ACSM-2026"
+        ],
+        "action": "softened",
+        "note": "Changed from 'It isn't a leg workout' and 'WALKING WON'T BUILD LEGS.' Walking is aerobic activity, not strength training. It can have some effect in deconditioned people, so the draft does not say it never builds any leg muscle."
+      },
+      {
+        "claim": "Squats. Split squats. Glute bridges. All doable at home.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "NHS-STRENGTH",
+          "ACSM-2026"
+        ],
+        "action": "keep",
+        "note": "Bodyweight exercises that train the legs and hips. No equipment required."
+      },
+      {
+        "claim": "Start with two sets each. Stop two reps short.",
+        "where": "spoken, caption, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Three hard sets each.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets."
+      },
+      {
+        "claim": "Add push-ups and sturdy table rows.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "S13",
+          "ACSM-2026"
+        ],
+        "action": "softened",
+        "note": "Changed from 'rows with a bag' to table rows. S13 lists table rows for back and biceps; ACSM supports training all major muscle groups. Check table stability on camera."
+      },
+      {
+        "claim": "Start with two days a week. Build to three.",
+        "where": "spoken, caption, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Monday, Wednesday, Friday.' S13 starts beginners at 2 sessions for 2-4 weeks before 3; ACSM and NHS recommend at least 2 days a week."
+      },
+      {
+        "claim": "Add one rep next week. Write the number down.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "S13"
+        ],
+        "action": "keep",
+        "note": "S13 says add 1-2 reps each week; ACSM supports gradual progression."
+      },
+      {
+        "claim": "WALKING WON'T BUILD LEGS. Walking is trending.",
+        "where": "old hook, on-screen, caption",
+        "verdict": "not supported",
+        "sources": [
+          "S3",
+          "MERCK-WALKING"
+        ],
+        "action": "removed",
+        "note": "The old hook was absolute. S3 is trend data and is over a year old. Removed the trend claim and the absolute leg-building claim."
+      }
+    ],
+    "open_checks": [
+      "Check the table is heavy and stable. Check the table row setup and form on camera.",
+      "If a trend claim is added later, use current data. S3 is over one year old."
+    ]
+  },
   "edit_notes": [
     "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
     "Burn in captions for the whole body; most people watch muted first.",
@@ -28,51 +176,51 @@
   "scenes": [
     {
       "camera": "MCU to camera, standing in the room, phone propped at chest height. Static.",
-      "action": "Flat face on 'trending', small head shake on 'won't build your legs'.",
-      "spoken": "Walking is trending. Still won't build your legs.",
-      "on_screen": "WALKING WON'T BUILD LEGS",
+      "action": "Flat face on 'swap', small head shake on 'steps'.",
+      "spoken": "Don't swap squats for steps. Add resistance.",
+      "on_screen": "DON'T SWAP SQUATS",
       "edit": "Open on the first syllable. No lead-in frames."
     },
     {
       "camera": "Same MCU, one step closer. Jump cut, no transition.",
-      "action": "One small nod on 'good', then a flat hand on 'isn't'.",
-      "spoken": "Walking is good. It isn't a leg workout.",
-      "on_screen": "WALKING ISN'T LEG DAY"
+      "action": "One small nod on 'good', then a flat hand on 'not strength'.",
+      "spoken": "Walking is good. It is not strength training.",
+      "on_screen": "WALKING ISN'T STRENGTH WORK"
     },
     {
       "camera": "Wide floor shot, full body in frame, same room.",
       "action": "Tap one thigh, then take one step forward and stop.",
-      "spoken": "Your legs need load. Not just more steps.",
-      "on_screen": "LEGS NEED LOAD"
+      "spoken": "For stronger legs, add some resistance.",
+      "on_screen": "ADD RESISTANCE"
     },
     {
       "camera": "Low angle on the floor, face and legs in frame.",
       "action": "One squat, one split squat, one glute bridge. Cut between them.",
-      "spoken": "Squats. Split squats. Glute bridges. All at home.",
+      "spoken": "Squats. Split squats. Glute bridges. All doable at home.",
       "on_screen": "SQUAT. SPLIT SQUAT. BRIDGE."
     },
     {
       "camera": "Low angle on the floor, start a squat and hold at the bottom.",
       "action": "Hold the bottom while the line finishes, then stand.",
-      "spoken": "Three hard sets each. Stop 2 reps before you fail.",
-      "on_screen": "3 HARD SETS EACH"
+      "spoken": "Start with two sets each. Stop two reps short.",
+      "on_screen": "START WITH 2 SETS"
     },
     {
       "camera": "Wide floor shot, push-up position, full body in frame.",
-      "action": "One push-up, then one row with a bag. Cut between them.",
-      "spoken": "Push-ups and rows round out the routine.",
+      "action": "One push-up, then one table row. Cut between them.",
+      "spoken": "Add push-ups and sturdy table rows.",
       "on_screen": "PUSH-UPS AND ROWS"
     },
     {
       "camera": "MCU, sitting on the floor, calendar taped to the wall behind you.",
-      "action": "Point at three days on the calendar, one at a time.",
-      "spoken": "Do it Monday, Wednesday, Friday. Same moves.",
-      "on_screen": "MON, WED, FRI"
+      "action": "Point at two days on the calendar, then one more.",
+      "spoken": "Start with two days a week. Build to three.",
+      "on_screen": "START WITH 2 DAYS"
     },
     {
       "camera": "MCU to camera, same framing as scene 1. Jump cut.",
       "action": "Shrug once on 'stays', then point at the floor.",
-      "spoken": "Walking stays. It just isn't your strength work.",
+      "spoken": "Walking stays. It is not your strength work.",
       "on_screen": "WALKING STAYS"
     },
     {

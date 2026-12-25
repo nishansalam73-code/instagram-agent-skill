@@ -4,7 +4,7 @@
   "formula": "#10 If This, Then Watch",
   "target_seconds": 30,
   "pace_wpm": 170,
-  "hook_note": "calendar line scored 45.0 WEAK in 12 words (4.2s) (over the 3s hook window, under 50); rewritten inside #10 If This, Then Watch to 62.6 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "hook_note": "calendar line scored 45.0 WEAK in 12 words (4.2s) (over the 3s hook window, under 50); rewritten inside #10 If This, Then Watch to 50.6 OK in 8 words (2.8s), same idea and formula, on-screen card kept",
   "search_terms": [
     "last rep",
     "hard set",
@@ -18,6 +18,145 @@
   ],
   "draft": true,
   "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 4,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "cta_fulfillment": "DM promise removed. This draft is overdue and manual follow-up is not guaranteed. The CTA asks for a comment without promising a DM. Do not add a DM promise unless FULFILLMENT.md is staffed.",
+    "sources": [
+      {
+        "id": "ACSM-2026",
+        "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+        "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+        "date": "2026-04",
+        "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+        "supports": "Sufficient effort can be near failure or about 2-3 repetitions in reserve. Training to failure is not obligatory. Gradual progression is needed."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work on at least 2 days a week; start gradually and build up over weeks."
+      },
+      {
+        "id": "TEMPO-2021",
+        "title": "The Influence of Movement Tempo During Resistance Training on Muscular Strength and Hypertrophy Responses: A Review",
+        "publisher": "Sports Medicine",
+        "date": "2021-05-27",
+        "url": "https://link.springer.com/article/10.1007/s40279-021-01465-2",
+        "supports": "Movement tempo should be controlled; a slower lowering with a faster lift may be favourable, but neither isolated slow nor fast tempo is best."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Beginners stop 2-3 reps before failure; add 1-2 reps per set each week; write down every set. Secondary blog summary."
+      },
+      {
+        "id": "S7",
+        "title": "Fitness Tips Videos: Lead With the Fact, Skip the Guilt Trip",
+        "publisher": "Blossom",
+        "date": "2026-11-30",
+        "url": "https://blossai.com/blog/fitness-informational-vs-problem-agitation-hook",
+        "supports": "Fact-led openings reached 3.79x usual views against 0.91x for guilt-trip openings. Reach data, not a health claim."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "If rep 8 feels easy, do two more.",
+        "where": "spoken hook, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "ACSM-2026",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'If rep 8 looks like rep 1, stop.' The old line could make people stop too early and used appearance. The draft now uses a conditional effort cue and keeps the 2-3 reps-in-reserve target. The fixed 'rep 8' is a teaching example, not a rule."
+      },
+      {
+        "claim": "Stop with two reps left. They should feel hard.",
+        "where": "spoken, caption, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "S13"
+        ],
+        "action": "keep",
+        "note": "ACSM says about 2-3 reps in reserve; S13 says 2-3 reps before failure for beginners."
+      },
+      {
+        "claim": "Don't chase failure. Keep your form clean.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH"
+        ],
+        "action": "softened",
+        "note": "Replaced the old 'last reps should slow down, not speed up' and 'a hard set slows down' lines. ACSM says failure is not obligatory; form should stay clean."
+      },
+      {
+        "claim": "Keep the last reps controlled on a hard set.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "TEMPO-2021",
+          "ACSM-2026"
+        ],
+        "action": "softened",
+        "note": "A controlled lowering is supported as one tempo option. The old claim that a hard set always slows down was removed."
+      },
+      {
+        "claim": "If the last rep feels easy, add a rep next time.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "S13",
+          "ACSM-2026",
+          "NHS-STRENGTH"
+        ],
+        "action": "keep",
+        "note": "S13 says add 1-2 reps per set each week; ACSM and NHS support gradual progression."
+      },
+      {
+        "claim": "Write down your reps. Next week, beat that number by one rep.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "S13",
+          "ACSM-2026"
+        ],
+        "action": "keep",
+        "note": "Tracking and adding a rep are supported by S13 and the progression principle."
+      },
+      {
+        "claim": "Every set should have a last rep that shows. Your last rep is the one that counts.",
+        "where": "old spoken and caption lines",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "Vague and misleading. All reps count. Replaced with the controlled last-rep cue above."
+      },
+      {
+        "claim": "A hard set slows down at the end.",
+        "where": "old caption line",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "Not universally true; some people speed up with momentum. Removed."
+      }
+    ],
+    "open_checks": [
+      "The 'rep 8' cue is an example. Do not present it as a fixed stopping rule for every exercise.",
+      "Show clean push-up and split-squat form while counting reps out loud."
+    ]
+  },
   "edit_notes": [
     "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
     "Burn in captions for the whole body; most people watch muted first.",
@@ -28,22 +167,16 @@
   "scenes": [
     {
       "camera": "MCU to camera, seated on the floor. Phone propped at chest height. Static.",
-      "action": "Flat face on the question, small head shake on 'stop'.",
-      "spoken": "If rep 8 looks like rep 1, stop.",
-      "on_screen": "THAT SET WAS EASY",
+      "action": "Flat face on 'rep 8', small nod on 'two more'.",
+      "spoken": "If rep 8 feels easy, do two more.",
+      "on_screen": "IF REP 8 FEELS EASY",
       "edit": "Open on the first syllable. No lead-in frames."
     },
     {
-      "camera": "Wide floor shot, push-up position, full body in frame.",
-      "action": "Do one slow rep, then look at the lens.",
-      "spoken": "Your last reps should slow down. Not speed up.",
-      "on_screen": "LAST REPS SLOW DOWN"
-    },
-    {
       "camera": "Low angle on the floor, face and hands in frame.",
-      "action": "Start a rep and pause halfway down.",
-      "spoken": "If rep 8 looks easy, the set was light.",
-      "on_screen": "THE SET WAS LIGHT"
+      "action": "Hold two fingers up, then finish the rep.",
+      "spoken": "Stop with two reps left. They should feel hard.",
+      "on_screen": "STOP WITH 2 LEFT"
     },
     {
       "camera": "MCU to camera, one step closer. Jump cut.",
@@ -52,16 +185,16 @@
       "on_screen": "COUNT REPS OUT LOUD"
     },
     {
-      "camera": "Low angle on the floor, hold the bottom of a rep.",
-      "action": "Hold two fingers up, then finish the rep.",
-      "spoken": "Stop two reps before you fail. Not at failure.",
-      "on_screen": "STOP 2 REPS SHORT"
+      "camera": "Wide floor shot, push-up position, full body in frame.",
+      "action": "Start a rep, keep your body straight, then finish clean.",
+      "spoken": "Don't chase failure. Keep your form clean.",
+      "on_screen": "DON'T CHASE FAILURE"
     },
     {
       "camera": "MCU, sitting up, one hand on the floor.",
       "action": "Tap two fingers on the floor, then nod.",
-      "spoken": "Two reps left. They should feel hard.",
-      "on_screen": "TWO HARD REPS LEFT"
+      "spoken": "Two reps left. That is your stopping point.",
+      "on_screen": "TWO REPS LEFT"
     },
     {
       "camera": "MCU, notebook in hand, page legible.",
@@ -77,14 +210,20 @@
     },
     {
       "camera": "MCU to camera, same framing as scene 1. Jump cut.",
-      "action": "One slow nod on 'shows', then a small shrug.",
-      "spoken": "Every set should have a last rep that shows.",
-      "on_screen": "MAKE THE LAST REP COUNT"
+      "action": "One slow nod, then a small shrug.",
+      "spoken": "Keep the last reps controlled on a hard set.",
+      "on_screen": "KEEP IT CONTROLLED"
+    },
+    {
+      "camera": "MCU, point at the lens once, then drop the hand.",
+      "action": "Hold one finger up, then drop the hand.",
+      "spoken": "If the last rep feels easy, add a rep next time.",
+      "on_screen": "ADD ONE NEXT TIME"
     },
     {
       "camera": "MCU, point at the lens once, then drop the hand.",
       "action": "One nod. No wave, no smiley sign-off.",
-      "spoken": "Comment PLAN and I'll send the four-move starter.",
+      "spoken": "Comment PLAN for the four-move starter.",
       "on_screen": "COMMENT PLAN"
     }
   ]

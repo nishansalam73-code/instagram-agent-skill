@@ -4,7 +4,7 @@
   "formula": "#7 Wrong Way, Right Way",
   "target_seconds": 30,
   "pace_wpm": 170,
-  "hook_note": "",
+  "hook_note": "calendar line scored 77.8 STRONG in 7 words (2.5s); rewritten inside #7 Wrong Way, Right Way to 77.8 STRONG in 7 words (2.5s), same idea and formula, on-screen card kept",
   "search_terms": [
     "home workout",
     "push-up",
@@ -18,6 +18,139 @@
   ],
   "draft": true,
   "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 2,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "sources": [
+      {
+        "id": "ACSM-2026",
+        "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+        "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+        "date": "2026-04",
+        "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+        "supports": "Healthy adults should train all major muscle groups at least twice weekly; sufficient effort can be near failure or about 2-3 repetitions in reserve; failure is not required; progression needs a gradual increase in the training stimulus."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work on at least 2 days a week; 8-12 repetitions per set; at least 2 sets, and 3 sets for more benefit; start gradually and build over weeks."
+      },
+      {
+        "id": "TEMPO-2021",
+        "title": "The Influence of Movement Tempo During Resistance Training on Muscular Strength and Hypertrophy Responses: A Review",
+        "publisher": "Sports Medicine",
+        "date": "2021-05-27",
+        "url": "https://link.springer.com/article/10.1007/s40279-021-01465-2",
+        "supports": "Movement tempo should be controlled. A slower lowering with a faster lift may be favourable, but neither isolated slow nor isolated fast tempo is best."
+      },
+      {
+        "id": "S12",
+        "title": "How to Build a Workout Without Equipment: A Beginner's Complete Guide",
+        "publisher": "The Workout Mag",
+        "date": "2026-09-11",
+        "url": "https://theworkoutmag.com/training/beginner-workout-without-equipment-home-guide",
+        "supports": "Beginner start: 2 full-body sessions a week and 2-3 reps in reserve; beginner tempo 2-1-2-0; later weeks slow the lowering to 3-4 seconds; doorframe or towel row. Secondary blog summary, used as supporting detail only."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Beginner start: 2 full-body sessions a week, 2 sets, 2-3 reps before failure for the first 2-4 weeks, then build to 3 sessions and 3 sets. Secondary blog summary, used as supporting detail only."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "You don't need heavier. Make it harder.",
+        "where": "spoken hook, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "S12"
+        ],
+        "action": "softened",
+        "note": "Changed from 'You don't need heavier. You need harder.' ACMS and S12 support making an exercise harder through leverage, tempo or volume, not only added weight."
+      },
+      {
+        "claim": "Adding weight is one way. It isn't the only way.",
+        "where": "spoken",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "S12"
+        ],
+        "action": "keep",
+        "note": "Supported by the progression principle and the bodyweight progression options."
+      },
+      {
+        "claim": "Slow the lowering down. Try three full seconds.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "TEMPO-2021",
+          "S12"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Three full seconds each rep.' The review supports controlled tempo and a slower lowering as an option; it does not make 3 seconds a rule. S12 places 3-4 seconds in later weeks."
+      },
+      {
+        "claim": "Pause at the bottom. Hold for one second.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "S12",
+          "TEMPO-2021"
+        ],
+        "action": "keep",
+        "note": "A coaching cue from S12's 2-1-2-0 beginner tempo. Not a primary guideline requirement."
+      },
+      {
+        "claim": "Move your hands closer. Same push-up, harder.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "ACSM-2026",
+          "S12"
+        ],
+        "action": "softened",
+        "note": "Removed 'much'. Changing leverage can make a push-up harder; check wrist and shoulder comfort on camera."
+      },
+      {
+        "claim": "Start with two sets. Stop two reps before you fail.",
+        "where": "spoken, caption, on-screen",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Three hard sets.' NHS supports at least 2 sets, and S13 starts beginners at 2 sets. ACSM supports stopping with about 2-3 reps in reserve. Caption says to build to 3 sets after a few weeks."
+      },
+      {
+        "claim": "Harder is a choice. Heavier is one option.",
+        "where": "spoken",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "S12"
+        ],
+        "action": "softened",
+        "note": "Removed 'only' from the old line so added weight is not framed as the single option."
+      }
+    ],
+    "open_checks": [
+      "Check close-grip push-up, split squat and pause form on camera, especially wrist and knee comfort.",
+      "Use the 3-second lowering as an option. Keep form clean; do not make it a fixed rule."
+    ]
+  },
   "edit_notes": [
     "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
     "Burn in captions for the whole body; most people watch muted first.",
@@ -29,7 +162,7 @@
     {
       "camera": "MCU to camera, phone propped at chest height. Static.",
       "action": "Flat face on 'heavier', small nod on 'harder'.",
-      "spoken": "You don't need heavier. You need harder.",
+      "spoken": "You don't need heavier. Make it harder.",
       "on_screen": "NO WEIGHTS? GET HARDER",
       "edit": "Open on the first syllable. No lead-in frames."
     },
@@ -48,37 +181,37 @@
     {
       "camera": "Low angle on the floor, face and hands in frame.",
       "action": "Lower slowly for one rep, counting the seconds with fingers.",
-      "spoken": "Slow the lowering down. Three full seconds each rep.",
+      "spoken": "Slow the lowering down. Try three full seconds.",
       "on_screen": "SLOW THE LOWERING"
     },
     {
       "camera": "Same low angle, hold steady.",
       "action": "Pause at the bottom of the push-up for one second.",
-      "spoken": "Pause at the bottom. Hold for one full second.",
+      "spoken": "Pause at the bottom. Hold for one second.",
       "on_screen": "PAUSE AT THE BOTTOM"
     },
     {
       "camera": "Close on the hands and face, floor level.",
       "action": "Bring both hands closer together, then look at the lens.",
-      "spoken": "Move your hands closer. Same push-up, much harder.",
+      "spoken": "Move your hands closer. Same push-up, harder.",
       "on_screen": "HANDS CLOSER"
     },
     {
       "camera": "Wide floor shot, full body in frame, split squat position.",
       "action": "Lower into a split squat slowly, then stand up.",
-      "spoken": "Take a split squat. Lower for three seconds.",
-      "on_screen": "LOWER FOR 3 SECONDS"
+      "spoken": "Take a split squat. Lower slowly for three.",
+      "on_screen": "LOWER SLOWLY"
     },
     {
       "camera": "Low angle on the floor, face and legs in frame.",
       "action": "Start a rep, hold two fingers up before the bottom.",
-      "spoken": "Three hard sets. Stop 2 reps before you fail.",
-      "on_screen": "3 HARD SETS"
+      "spoken": "Start with two sets. Stop two reps before you fail.",
+      "on_screen": "START WITH 2 SETS"
     },
     {
       "camera": "MCU to camera, back at the shelf. Jump cut.",
       "action": "Shrug once, then tap the floor.",
-      "spoken": "Harder is a choice. Heavier is only one option.",
+      "spoken": "Harder is a choice. Heavier is one option.",
       "on_screen": "CHOOSE HARDER"
     },
     {

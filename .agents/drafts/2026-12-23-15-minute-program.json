@@ -4,11 +4,11 @@
   "formula": "#2 Negative Command",
   "target_seconds": 30,
   "pace_wpm": 170,
-  "hook_note": "calendar line scored 83.2 STRONG in 10 words (3.5s) (over the 3s hook window); rewritten inside #2 Negative Command to 83.2 STRONG in 8 words (2.8s), same idea and formula, on-screen card kept",
+  "hook_note": "calendar line scored 83.2 STRONG in 10 words (3.5s) (over the 3s hook window); rewritten inside #2 Negative Command to 81.4 STRONG in 6 words (2.1s), same idea and formula, on-screen card kept",
   "search_terms": [
     "15 minute home workout",
     "home workout routine",
-    "no equipment workout"
+    "bodyweight workout"
   ],
   "hashtags": [
     "#homeworkout",
@@ -18,6 +18,164 @@
   ],
   "draft": true,
   "fact_check": "pending",
+  "fact_check_record": {
+    "idea_id": 10,
+    "status": "pending",
+    "reviewed": "2026-12-25",
+    "reviewer": "Freebuff editorial review; account owner must confirm before filming",
+    "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
+    "sources": [
+      {
+        "id": "ACSM-2026",
+        "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+        "publisher": "American College of Sports Medicine, Medicine & Science in Sports & Exercise",
+        "date": "2026-04",
+        "url": "https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx",
+        "supports": "Healthy adults should train all major muscle groups at least twice weekly; sufficient effort can be near failure or about 2-3 repetitions in reserve; progression needs a gradual increase in the training stimulus."
+      },
+      {
+        "id": "NHS-STRENGTH",
+        "title": "How to improve your strength and flexibility",
+        "publisher": "NHS",
+        "date": "2026-07-21",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility",
+        "supports": "Muscle-strengthening work on at least 2 days a week; at least 2 sets, and 3 sets for more benefit; start gradually and build over weeks."
+      },
+      {
+        "id": "S4",
+        "title": "2026 State of Fitness & Wellness Content: What People Train, Finish and Come Back For",
+        "publisher": "Hyperhuman",
+        "date": "2026-09-02",
+        "url": "https://blog.hyperhuman.cc/2026-state-fitness-wellness-content-report/",
+        "supports": "45.1% of new workouts on the platform are under 15 minutes. This is content and usage data, not evidence that 15 minutes is enough for every goal."
+      },
+      {
+        "id": "S12",
+        "title": "How to Build a Workout Without Equipment: A Beginner's Complete Guide",
+        "publisher": "The Workout Mag",
+        "date": "2026-09-11",
+        "url": "https://theworkoutmag.com/training/beginner-workout-without-equipment-home-guide",
+        "supports": "A 15-minute density circuit is offered as an option when time is short; full sessions run 25-35 minutes. Secondary blog summary."
+      },
+      {
+        "id": "S13",
+        "title": "How to Build Muscle at Home, Even Without Weights",
+        "publisher": "Trainera",
+        "date": "2026-11-20",
+        "url": "https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights",
+        "supports": "Beginners start with 2 full-body sessions a week, 2 sets, 2-3 reps before failure for the first 2-4 weeks, then build to 3 sessions and 3 sets. Table rows train the back and biceps. Secondary blog summary."
+      }
+    ],
+    "claims": [
+      {
+        "claim": "Stop thinking you need 45 minutes.",
+        "where": "spoken hook",
+        "verdict": "opinion",
+        "sources": [
+          "S4",
+          "S12"
+        ],
+        "action": "softened",
+        "note": "Changed from 'Stop training 45 minutes. 15 is the program.' S4 only reports that 45.1% of new workouts are under 15 minutes. It does not say 45 minutes is wrong or that 15 minutes is enough for every goal."
+      },
+      {
+        "claim": "Short on time? Try this 15 minute home workout.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "S12",
+          "S4"
+        ],
+        "action": "softened",
+        "note": "The draft no longer says '15 is the program', 'the whole program' or 'enough'. S12 offers a 15-minute circuit as a short-session option."
+      },
+      {
+        "claim": "Pick 4 moves: push-up, split squat, table row, glute bridge. Do 2 rounds. Rest as needed.",
+        "where": "spoken, caption",
+        "verdict": "partly supported",
+        "sources": [
+          "S12",
+          "S13",
+          "NHS-STRENGTH"
+        ],
+        "action": "softened",
+        "note": "Changed from 3 rounds to 2 rounds and from a bag row to a table row. The exercise selection is a practical circuit design, not a fixed guideline. The amount matches the beginner start of 2 sets."
+      },
+      {
+        "claim": "Stop two reps before you fail. Keep your form.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "S13",
+          "NHS-STRENGTH"
+        ],
+        "action": "keep",
+        "note": "ACSM supports about 2-3 reps in reserve; S13 says 2-3 reps before failure for beginners."
+      },
+      {
+        "claim": "Write your reps down. Add one next week.",
+        "where": "spoken, caption",
+        "verdict": "supported",
+        "sources": [
+          "S13",
+          "ACSM-2026"
+        ],
+        "action": "keep",
+        "note": "S13 supports tracking and adding reps; ACSM supports gradual progression."
+      },
+      {
+        "claim": "The timer says 15. The session is done.",
+        "where": "spoken",
+        "verdict": "opinion",
+        "sources": [],
+        "action": "softened",
+        "note": "Removed 'Your legs say it worked', which implied a guaranteed outcome."
+      },
+      {
+        "claim": "This is a short session. Not a warm-up.",
+        "where": "spoken",
+        "verdict": "partly supported",
+        "sources": [
+          "S12"
+        ],
+        "action": "softened",
+        "note": "Changed from 'This is the whole program. Not a warm-up.' The draft now calls it a short session, not a complete program for every goal."
+      },
+      {
+        "claim": "Start with 2 days a week, then build to 3 when ready.",
+        "where": "caption",
+        "verdict": "supported",
+        "sources": [
+          "ACSM-2026",
+          "NHS-STRENGTH",
+          "S13"
+        ],
+        "action": "softened",
+        "note": "Changed from 'repeat three days a week.' S13 starts beginners at 2 sessions for 2-4 weeks before 3."
+      },
+      {
+        "claim": "No gym. No weights. No equipment workout. Just your floor.",
+        "where": "old spoken and caption lines",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "The old caption used a row with a bag while saying 'no equipment' and 'just your floor'. The draft now says 'No gym. No weights.' and uses a table row, so it does not claim no equipment."
+      },
+      {
+        "claim": "You don't need a longer workout. You need less sitting.",
+        "where": "old spoken line",
+        "verdict": "not supported",
+        "sources": [],
+        "action": "removed",
+        "note": "S4 is about workout length, not sitting time. Removed."
+      }
+    ],
+    "open_checks": [
+      "Check the table is heavy and stable. Check the table row setup and form on camera.",
+      "Time two rounds on camera. Confirm the session fits the 15-minute label with rest included."
+    ]
+  },
   "edit_notes": [
     "Hard cuts only - cut on the beat, no transitions, no zooms on the face.",
     "Burn in captions for the whole body; most people watch muted first.",
@@ -29,33 +187,33 @@
     {
       "camera": "MCU to camera, phone propped at chest height. A timer is already running on the phone beside you.",
       "action": "Eyeline straight into the lens. Point at the timer on '45', then hold up one hand on '15'.",
-      "spoken": "Stop training 45 minutes. 15 is the program.",
-      "on_screen": "15 MIN IS THE PROGRAM",
+      "spoken": "Stop thinking you need 45 minutes.",
+      "on_screen": "TRY A 15-MINUTE SESSION",
       "edit": "Open on the timer already moving. No lead-in frames."
     },
     {
       "camera": "Same MCU, seated on the floor. Jump cut, no transition.",
       "action": "Small shrug, then tap the floor twice.",
-      "spoken": "You don't need a longer workout. You need less sitting.",
-      "on_screen": "LONGER ISN'T BETTER"
+      "spoken": "Short on time? Try this 15 minute home workout.",
+      "on_screen": "TRY 15 MINUTES"
     },
     {
       "camera": "MCU, one step closer. Same room, same light.",
       "action": "Count four moves on four fingers, one finger per move.",
-      "spoken": "Pick four moves. Push-up, split squat, row, glute bridge.",
+      "spoken": "Pick four moves. Push-up, split squat, table row, glute bridge.",
       "on_screen": "PICK 4 MOVES"
     },
     {
       "camera": "Wide floor shot, full body in frame. The timer stays visible on the phone.",
       "action": "Move through the first two moves at normal pace, then pause on the cut.",
-      "spoken": "Do them back to back. Rest, then go again.",
-      "on_screen": "BACK TO BACK"
+      "spoken": "Do two rounds. Rest, then go again.",
+      "on_screen": "2 ROUNDS, REST AS NEEDED"
     },
     {
       "camera": "Low angle on the floor, face and hands in frame.",
       "action": "Start a push-up, hold at the bottom while the line finishes.",
-      "spoken": "Three rounds. Stop 2 reps before you fail.",
-      "on_screen": "3 ROUNDS, 2 REPS SHORT"
+      "spoken": "Stop two reps before you fail. Keep your form.",
+      "on_screen": "STOP 2 REPS SHORT"
     },
     {
       "camera": "MCU, notebook in hand, page legible to the lens.",
@@ -66,7 +224,7 @@
     {
       "camera": "MCU to camera, timer in the foreground.",
       "action": "Tap the timer once as it stops, then look back at the lens.",
-      "spoken": "The timer says 15. Your legs say it worked.",
+      "spoken": "The timer says 15. The session is done.",
       "on_screen": "15 MINUTES DONE"
     },
     {
@@ -78,13 +236,13 @@
     {
       "camera": "MCU, lean in slightly. Same framing as scene 1.",
       "action": "One flat hand on the floor, then one nod.",
-      "spoken": "This is the whole program. Not a warm-up.",
-      "on_screen": "THE WHOLE PROGRAM"
+      "spoken": "This is a short session. Not a warm-up.",
+      "on_screen": "A SHORT SESSION"
     },
     {
       "camera": "MCU to camera, point at the lens once, then drop the hand.",
       "action": "One nod. No wave, no smiley sign-off.",
-      "spoken": "Follow for the next one. No equipment, no gym.",
+      "spoken": "Follow for the next one. No gym. No weights.",
       "on_screen": "FOLLOW FOR MORE"
     }
   ]

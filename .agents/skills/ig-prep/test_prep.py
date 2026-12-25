@@ -53,11 +53,95 @@ class PrepTests(unittest.TestCase):
             self.assertTrue(data["hashtags"])
             self.assertLessEqual(len(data["hashtags"]), 5)
             self.assertTrue(data["search_terms"])
+            self.assertEqual(data["fact_check"], "pending")
+            record = data["fact_check_record"]
+            self.assertEqual(record["status"], "pending")
+            self.assertTrue(record["sources"])
+            self.assertTrue(record["claims"])
+            for source in record["sources"]:
+                self.assertTrue(source.get("title"))
+                self.assertTrue(source.get("url"))
+                self.assertTrue(source.get("date"))
             caption = pathlib.Path(str(path.with_suffix("")) + ".caption.txt")
             self.assertTrue(caption.exists())
             self.assertIn(data["hashtags"][0], caption.read_text(encoding="utf-8"))
-            self.assertTrue(pathlib.Path(str(path.with_suffix("")) + ".md").exists())
+            md = pathlib.Path(str(path.with_suffix("")) + ".md")
+            self.assertTrue(md.exists())
+            md_text = md.read_text(encoding="utf-8")
+            self.assertIn("## Fact-check record", md_text)
+            self.assertIn("### Sources checked", md_text)
             self.assertTrue(pathlib.Path(str(path.with_suffix("")) + ".hashtags.txt").exists())
+
+    def test_corrected_claims_have_no_old_absolute_copy(self):
+        self.assertEqual(run_prep(self.args("--all"))[0], 0)
+        banned = [
+            "won't build your legs",
+            "walking won't build legs",
+            "isn't a leg workout",
+            "one shake isn't enough",
+            "1 protein shake a day is not enough",
+            "a meal is better",
+            "make a bigger difference than one drink",
+            "15 is the program",
+            "15 min is the program",
+            "the whole program",
+            "you need less sitting",
+            "home workouts skip your back",
+            "your back holds you upright all day",
+            "that gap shows",
+            "if rep 8 looks like rep 1, stop",
+            "your last rep is the one that counts",
+            "a hard set slows down at the end",
+            "every set should have a last rep that shows",
+            "if it isn't written, it didn't happen",
+            "three hard sets",
+            "no equipment, no gym",
+            "no equipment workout",
+            "just your floor",
+        ]
+        for path in sorted((self.tmp / "drafts").glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            base = path.with_suffix("")
+            caption = pathlib.Path(str(base) + ".caption.txt").read_text(encoding="utf-8")
+            spoken = " ".join(s.get("spoken", "") for s in data["scenes"])
+            cards = " ".join(s.get("on_screen", "") for s in data["scenes"])
+            full = " ".join([caption, spoken, cards]).lower()
+            for phrase in banned:
+                self.assertNotIn(phrase, full, f"{path.name}: {phrase}")
+
+    def test_fact_check_records_cover_key_sources_and_dm_limit(self):
+        self.assertEqual(run_prep(self.args("--all"))[0], 0)
+        drafts = {}
+        for path in sorted((self.tmp / "drafts").glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            drafts[data["idea_id"]] = data
+            self.assertEqual(data["fact_check"], "pending")
+            self.assertEqual(data["fact_check_record"]["status"], "pending")
+        self.assertIn("ACSM-2026", {s["id"] for s in drafts[4]["fact_check_record"]["sources"]})
+        self.assertIn("ISSN-2017", {s["id"] for s in drafts[8]["fact_check_record"]["sources"]})
+        self.assertIn("NHS-STRENGTH", {s["id"] for s in drafts[9]["fact_check_record"]["sources"]})
+        self.assertIn("MERCK-WALKING", {s["id"] for s in drafts[9]["fact_check_record"]["sources"]})
+        self.assertIn("removed", {c["action"] for c in drafts[4]["fact_check_record"]["claims"]})
+        self.assertIn("removed", {c["action"] for c in drafts[8]["fact_check_record"]["claims"]})
+        self.assertIn("removed", {c["action"] for c in drafts[9]["fact_check_record"]["claims"]})
+        self.assertIn("cta_fulfillment", drafts[4]["fact_check_record"])
+        self.assertIn("cta_fulfillment", drafts[5]["fact_check_record"])
+        self.assertIn("cta_fulfillment", drafts[9]["fact_check_record"])
+
+        def with_files(idea_id):
+            data = drafts[idea_id]
+            stem = next((self.tmp / "drafts").glob(f"{data['date']}-*.json"))
+            base = stem.with_suffix("")
+            return data, pathlib.Path(str(base) + ".caption.txt").read_text(encoding="utf-8")
+
+        data4, cap4 = with_files(4)
+        self.assertFalse(prep.dm_promise_in(data4, cap4))
+        self.assertIn("Comment PLAN", cap4)
+        self.assertNotIn("I'll send", cap4)
+        data5, cap5 = with_files(5)
+        self.assertTrue(prep.dm_promise_in(data5, cap5))
+        data9, cap9 = with_files(9)
+        self.assertTrue(prep.dm_promise_in(data9, cap9))
 
     def test_second_run_skips_existing_drafts(self):
         self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)

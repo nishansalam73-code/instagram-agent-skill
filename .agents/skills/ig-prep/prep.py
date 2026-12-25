@@ -48,6 +48,7 @@ except ImportError as exc:  # pragma: no cover - setup error, not logic
     sys.exit(f"ig-prep needs ig-script, ig-reel and ig-caption beside it: {exc}")
 
 DEFAULT_BLUEPRINTS = HERE / "blueprints.json"
+DEFAULT_FACT_CHECKS = HERE / "fact-checks"
 DEFAULT_PLAN = AGENTS / "plans" / "2026-12-07-30-day.md"
 DEFAULT_SCRIPTS = AGENTS / "scripts"
 DEFAULT_DRAFTS = AGENTS / "drafts"
@@ -129,6 +130,26 @@ def load_blueprints(path):
     return drafts
 
 
+def load_fact_check_records(folder):
+    """Load one fact-check record per idea id from a folder of JSON files."""
+    folder = pathlib.Path(folder).expanduser()
+    records = {}
+    if not folder.exists():
+        return records
+    for path in sorted(folder.glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            raise PrepError(f"cannot read fact-check record {path}: {exc}") from exc
+        if not isinstance(data, list):
+            data = [data]
+        for record in data:
+            if not isinstance(record, dict) or not record.get("idea_id"):
+                raise PrepError(f"bad fact-check record in {path}: missing idea_id")
+            records[str(record["idea_id"])] = record
+    return records
+
+
 def select_days(days, dates, all_days):
     if all_days:
         return list(days), None
@@ -195,10 +216,13 @@ def build_caption(blueprint):
     return "\n\n".join(paragraphs) + "\n\n" + " ".join(tags) + "\n"
 
 
-def build_payload(day, blueprint):
+def build_payload(day, blueprint, record=None):
     scenes = blueprint.get("scenes")
     if not isinstance(scenes, list) or not scenes:
         raise PrepError("blueprint has no scenes")
+    record = record or blueprint.get("fact_check_record")
+    if not isinstance(record, dict) or not record.get("sources") or not record.get("claims"):
+        raise PrepError("blueprint has no fact-check record with sources and claims")
     slug = blueprint.get("slug") or slugify(day["title"])
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", slug):
         raise PrepError(f"bad draft slug '{slug}'")
@@ -212,11 +236,50 @@ def build_payload(day, blueprint):
         "search_terms": [t.strip() for t in blueprint.get("search_terms", []) if t.strip()],
         "hashtags": [t.strip() for t in blueprint.get("hashtags", []) if t.strip()],
         "draft": True,
-        "fact_check": "pending",
+        "fact_check": blueprint.get("fact_check", "pending"),
+        "fact_check_record": json.loads(json.dumps(record)),
         "edit_notes": blueprint.get("edit_notes") or list(DEFAULT_EDIT_NOTES),
         "scenes": json.loads(json.dumps(scenes)),
     }
     return slug, payload
+
+
+def render_fact_check(record):
+    """Render the draft fact-check record for the shoot document."""
+    out = ["", "## Fact-check record", ""]
+    out.append(f"- **Status:** {record.get('status', 'pending')}")
+    out.append(f"- **Reviewed:** {record.get('reviewed', '')}")
+    out.append(f"- **Reviewer:** {record.get('reviewer', '')}")
+    if record.get("source_note"):
+        out.append(f"- **Note:** {record['source_note']}")
+    if record.get("cta_fulfillment"):
+        out.append(f"- **CTA fulfilment:** {record['cta_fulfillment']}")
+    out.append("")
+    out.append("### Sources checked")
+    out.append("")
+    for source in record.get("sources", []):
+        out.append(f"- **{source.get('id', '')}** - {source.get('title', '')}. "
+                   f"{source.get('publisher', '')}, {source.get('date', '')}. "
+                   f"{source.get('url', '')}")
+        if source.get("supports"):
+            out.append(f"  - Supports: {source['supports']}")
+    out.append("")
+    out.append("### Claims reviewed")
+    out.append("")
+    for claim in record.get("claims", []):
+        src = ", ".join(claim.get("sources", [])) or "no source needed"
+        out.append(f"- **{claim.get('verdict', 'pending')}** - \"{claim.get('claim', '')}\" "
+                   f"({claim.get('where', '')}). Source: {src}. "
+                   f"Action: {claim.get('action', '')}.")
+        if claim.get("note"):
+            out.append(f"  - {claim['note']}")
+    if record.get("open_checks"):
+        out.append("")
+        out.append("### Open checks before filming")
+        out.append("")
+        for item in record["open_checks"]:
+            out.append(f"- {item}")
+    return "\n".join(out) + "\n"
 
 
 def validate_draft(plan_path, payload, caption, workdir=None):
@@ -398,6 +461,7 @@ def cmd_generate(args, today):
         return 2
 
     blueprints = load_blueprints(args.blueprints)
+    records = load_fact_check_records(args.fact_checks)
     written, skipped, errors = 0, 0, 0
     written_by_timing = {"OVERDUE": 0, "TODAY": 0, "UPCOMING": 0}
     dm_notes = 0
@@ -424,7 +488,8 @@ def cmd_generate(args, today):
             errors += 1
             continue
         try:
-            slug, payload = build_payload(day, blueprint)
+            record = records.get(str(day["idea_id"])) or blueprint.get("fact_check_record")
+            slug, payload = build_payload(day, blueprint, record)
             caption = build_caption(blueprint)
             with tempfile.TemporaryDirectory(prefix="ig-prep-") as tmp:
                 ok, info = validate_draft(args.plan, payload, caption, tmp)
@@ -442,7 +507,9 @@ def cmd_generate(args, today):
             _write_private(pathlib.Path(str(base) + ".caption.txt"), caption)
             _write_private(pathlib.Path(str(base) + ".hashtags.txt"),
                            "\n".join(payload["hashtags"]) + "\n")
-            _write_private(base.with_suffix(".md"), info["markdown"])
+            _write_private(base.with_suffix(".md"),
+                           info["markdown"].rstrip() + "\n"
+                           + render_fact_check(payload["fact_check_record"]))
             print(f"DRAFT   [{timing}] {label}")
             print(f"        -> {base}.json")
             print(f"        checks {info['checks']}, {info['caption']}, "
@@ -470,6 +537,8 @@ def main(argv=None):
     ap.add_argument("--plan", default=str(DEFAULT_PLAN), help="ig-plan markdown calendar")
     ap.add_argument("--blueprints", default=str(DEFAULT_BLUEPRINTS),
                     help="JSON file with draft content keyed by idea id")
+    ap.add_argument("--fact-checks", default=str(DEFAULT_FACT_CHECKS),
+                    help="folder with fact-check records keyed by idea id")
     ap.add_argument("--scripts-dir", default=str(DEFAULT_SCRIPTS),
                     help="finished scripts folder (read only; never written)")
     ap.add_argument("--out-dir", default=str(DEFAULT_DRAFTS),

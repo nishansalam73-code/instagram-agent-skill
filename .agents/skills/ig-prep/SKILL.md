@@ -78,7 +78,9 @@ Every draft is validated before it is written:
   the draft scenes, caption paragraphs and hashtags. If the draft hook differs
   from the calendar hook, the JSON records the score and reason.
 - Each JSON marks `"draft": true` and `"fact_check": "pending"`. Passing the
-  script checks does not change that status. Only a human completes
+  script checks does not change that status. Each JSON also carries a
+  `fact_check_record` with the checked sources, claim decisions and open checks.
+  The same record is appended to the shoot document. Only a human completes
   [FACT_CHECK.md](FACT_CHECK.md).
 - A caption or spoken line that promises a DM for `PLAN` gets a note pointing to
   [FULFILLMENT.md](FULFILLMENT.md). The promise is manual; no bot or tool sends
@@ -99,9 +101,10 @@ Every draft is validated before it is written:
 ## Blueprints
 
 `.agents/skills/ig-prep/blueprints.json` holds draft content keyed by idea id.
-Add an entry before running a plan with a new idea. A missing blueprint is a
-clear error and writes nothing. Keep the blueprint aligned with the plan's idea
-and formula; the validator catches drift in idea, formula, CTA and figures.
+`.agents/skills/ig-prep/fact-checks/` holds one fact-check record per idea id.
+Add both before running a plan with a new idea. A missing blueprint or record
+is a clear error and writes nothing. Keep the blueprint aligned with the plan's
+idea and formula; the validator catches drift in idea, formula, CTA and figures.
 
 ## Tests
 

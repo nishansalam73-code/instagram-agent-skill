@@ -2,10 +2,10 @@
 
 - **Idea:** #15 The muscle home workouts forget: your back (imbalance)
 - **Formula:** #3 Nobody Tells You
-- **Hook:** "Nobody tells you home workouts skip your back." - 52.2 OK
+- **Hook:** "Don't let your home workout skip your back." - 52.2 OK
 - **Hook note:** calendar line scored 50.8 OK in 12 words (4.2s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 8 words (2.8s), same idea and formula, on-screen card kept
-- **On screen:** YOU'RE SKIPPING BACK
-- **Length:** 28.59s across 10 scenes at 170 wpm (voice.md pace)
+- **On screen:** DON'T SKIP YOUR BACK
+- **Length:** 29.28s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Send it to someone training at home with nothing
 - **Evidence:** S11: beginner routines requested as push/pull/legs and most at-home answers list push-ups and squats only (r/CalisthenicsBeginners, 21 Aug 2026). S13: row variations with a bag named for home beginners, 20 Nov 2026.
 
@@ -13,60 +13,60 @@
 
 ### Scene 1 - 0:00.0 to 0:02.8 (2.82s)
 - **Camera:** MCU to camera, seated on the floor. Phone propped at chest height. Static.
-- **Action:** Flat face on 'Nobody tells you', one nod on 'your back'.
-- **Say:** "Nobody tells you home workouts skip your back."
-- **On screen:** YOU'RE SKIPPING BACK
+- **Action:** Flat face on 'home workout', one nod on 'back'.
+- **Say:** "Don't let your home workout skip your back."
+- **On screen:** DON'T SKIP YOUR BACK
 - **Edit:** Open on the first syllable. No lead-in frames.
 
-### Scene 2 - 0:02.8 to 0:06.0 (3.18s)
+### Scene 2 - 0:02.8 to 0:06.3 (3.53s)
 - **Camera:** Wide floor shot, full body in frame, same room.
 - **Action:** One push-up, one squat, then stop and look at the lens.
-- **Say:** "Push-ups and squats get all the attention at home."
-- **On screen:** PUSH-UPS GET ATTENTION
+- **Say:** "Push-ups and squats are common at home. Add a row."
+- **On screen:** ADD A ROW
 
-### Scene 3 - 0:06.0 to 0:08.5 (2.47s)
+### Scene 3 - 0:06.3 to 0:08.8 (2.47s)
 - **Camera:** MCU, one step closer. Jump cut, no transition.
-- **Action:** Look left and right, then back at the lens.
-- **Say:** "Your back gets none. That gap shows."
-- **On screen:** YOUR BACK GETS NONE
+- **Action:** Point at your upper back, then back at the lens.
+- **Say:** "Rows work your back and your biceps."
+- **On screen:** ROWS WORK YOUR BACK
 
-### Scene 4 - 0:08.5 to 0:10.9 (2.47s)
-- **Camera:** MCU, bag on the floor beside you, face and hands in frame.
-- **Action:** Lift the bag by its handles and set it in front of you.
-- **Say:** "Add one row. A bag works fine."
-- **On screen:** ADD ONE ROW
+### Scene 4 - 0:08.8 to 0:11.6 (2.82s)
+- **Camera:** MCU, a sturdy table beside you, face and hands in frame.
+- **Action:** Grip the table edge with both hands.
+- **Say:** "Use a sturdy table. Grip the edge firmly."
+- **On screen:** USE A STURDY TABLE
 
-### Scene 5 - 0:10.9 to 0:13.8 (2.82s)
-- **Camera:** Wide floor shot, hinged forward, full body in frame.
-- **Action:** Hinge forward and pull the bag to your ribs once.
-- **Say:** "Hinge forward. Pull the bag to your ribs."
-- **On screen:** PULL TO YOUR RIBS
+### Scene 5 - 0:11.6 to 0:15.2 (3.53s)
+- **Camera:** Wide floor shot, under a sturdy table, full body in frame.
+- **Action:** Hang under the table and pull your chest to the edge once.
+- **Say:** "Hang under the table. Pull your chest to the edge."
+- **On screen:** PULL TO THE EDGE
 
-### Scene 6 - 0:13.8 to 0:16.9 (3.18s)
-- **Camera:** MCU, hinged forward, bag in hand, face still visible.
-- **Action:** Squeeze the shoulder blades at the top, then lower the bag slowly.
-- **Say:** "Squeeze your shoulder blades. Then lower the bag slow."
+### Scene 6 - 0:15.2 to 0:17.6 (2.47s)
+- **Camera:** MCU under the table, face still visible.
+- **Action:** Squeeze the shoulder blades at the top, then lower slowly.
+- **Say:** "Squeeze your shoulder blades. Then lower slowly."
 - **On screen:** SQUEEZE AND LOWER
 
-### Scene 7 - 0:16.9 to 0:19.8 (2.82s)
-- **Camera:** MCU, sitting on the floor beside the bag.
-- **Action:** Hold up three fingers, then two.
-- **Say:** "Three hard sets each side. Stop 2 short."
-- **On screen:** 3 HARD SETS EACH
+### Scene 7 - 0:17.6 to 0:20.5 (2.82s)
+- **Camera:** MCU, sitting on the floor beside the table.
+- **Action:** Hold up two fingers, then two again.
+- **Say:** "Start with two sets. Stop two reps short."
+- **On screen:** START WITH 2 SETS
 
-### Scene 8 - 0:19.8 to 0:22.9 (3.18s)
+### Scene 8 - 0:20.5 to 0:23.3 (2.82s)
 - **Camera:** MCU to camera, back at the shelf. Jump cut.
 - **Action:** Point at an imaginary calendar twice, one for each row day.
-- **Say:** "Rows twice a week. Same spot in the routine."
-- **On screen:** ROWS TWICE A WEEK
+- **Say:** "Train your back twice a week. Same spot."
+- **On screen:** TWICE A WEEK
 
-### Scene 9 - 0:22.9 to 0:25.4 (2.47s)
+### Scene 9 - 0:23.3 to 0:26.1 (2.82s)
 - **Camera:** MCU, straight posture, lean in slightly.
 - **Action:** Tap your upper back once, then sit tall.
-- **Say:** "Your back holds you upright all day."
-- **On screen:** YOUR BACK HOLDS YOU UP
+- **Say:** "Back work balances all those push-ups and squats."
+- **On screen:** BALANCE YOUR PUSH
 
-### Scene 10 - 0:25.4 to 0:28.6 (3.18s)
+### Scene 10 - 0:26.1 to 0:29.3 (3.18s)
 - **Camera:** MCU, point at the lens once, then drop the hand.
 - **Action:** One nod. No wave, no smiley sign-off.
 - **Say:** "Send it to someone training at home with nothing."
@@ -83,13 +83,13 @@
 
 Share this with someone training at home with nothing.
 
-Home workouts love push-ups and squats. Your back gets 0 attention.
+Your home workout may miss your back. Add a row.
 
-Add a row with a bag. Hinge forward, pull the bag to your ribs, squeeze your shoulder blades.
+This back workout uses a table row on a sturdy table. Rows work your back and biceps.
 
-Do 3 hard sets each side. Stop 2 reps before you fail. Rows twice a week.
+Start with 2 sets. Stop 2 reps before you fail. Train your back twice a week.
 
-This back workout needs one bag and a floor. Your back holds you upright all day.
+Back work balances your push-ups and squats. Add one rep next week.
 
 #homeworkout #backworkout #beginnerworkout #homefitness
 
@@ -101,13 +101,59 @@ This back workout needs one bag and a floor. Your back holds you upright all day
 - PASS - one ask only: none in the spoken script
 - PASS - hook scores 50+: 52.2 OK (8 words)
 - PASS - hook lands inside 3s: 2.8s
-- PASS - no scene over 4s: longest 3.2s
-- PASS - length in range: 28.6s
-- PASS - length near target: 28.6s against a 30.0s target
+- PASS - no scene over 4s: longest 3.5s
+- PASS - length in range: 29.3s
+- PASS - length near target: 29.3s against a 30.0s target
 - PASS - voice guard clean: no forbidden claim in the script
 - PASS - no figure without a source: 0 figure(s), all in the calendar evidence
-- PASS - on-screen cards are 6 words or fewer: longest 5 words across 10 cards
+- PASS - on-screen cards are 6 words or fewer: longest 4 words across 10 cards
 - PASS - every scene has a camera direction: 10 scenes
-- PASS - every scene has a spoken line: 10 scenes, 81 words
+- PASS - every scene has a spoken line: 10 scenes, 83 words
 - PASS - scenes run in order: timecodes ascend
 - PASS - caption lints READY: VERDICT  READY
+
+## Fact-check record
+
+- **Status:** pending
+- **Reviewed:** 2026-12-25
+- **Reviewer:** Freebuff editorial review; account owner must confirm before filming
+- **Note:** Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.
+
+### Sources checked
+
+- **ACSM-2026** - Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews. American College of Sports Medicine, Medicine & Science in Sports & Exercise, 2026-04. https://journals.lww.com/acsm-msse/fulltext/2026/04000/american_college_of_sports_medicine_position.21.aspx
+  - Supports: Healthy adults should train all major muscle groups at least twice weekly. Sufficient effort can be near failure or about 2-3 repetitions in reserve.
+- **NHS-STRENGTH** - How to improve your strength and flexibility. NHS, 2026-07-21. https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility
+  - Supports: Muscle-strengthening work for all major muscle groups on at least 2 days a week; at least 2 sets; start gradually.
+- **S13** - How to Build Muscle at Home, Even Without Weights. Trainera, 2026-11-20. https://trainera.fit/blogs/how-to-build-muscle-at-home-even-without-weights
+  - Supports: Table rows train the back and biceps; train each muscle at least twice a week; use a solid, heavy table that will not tip. Secondary blog summary, used as supporting detail only.
+- **S12** - How to Build a Workout Without Equipment: A Beginner's Complete Guide. The Workout Mag, 2026-09-11. https://theworkoutmag.com/training/beginner-workout-without-equipment-home-guide
+  - Supports: A horizontal pull can be done with a doorframe row or towel row; rows work the upper back and biceps. Secondary blog summary.
+- **S11** - Beginner, confused after watching too many calisthenics tutorials - need help building a proper routine. r/CalisthenicsBeginners, 2026-08-21. https://www.reddit.com/r/CalisthenicsBeginners/comments/1vu9jy6/beginner_confused_after_watching_too_many/
+  - Supports: One beginner asks for a push/pull/legs routine at home and says most pull progressions assume a bar. Single forum post, not population data.
+
+### Claims reviewed
+
+- **supported** - "Don't let your home workout skip your back." (spoken hook, caption). Source: ACSM-2026, NHS-STRENGTH. Action: softened.
+  - Changed from 'Home workouts skip your back.' This is now advice, not a claim that every home workout leaves out the back. ACSM and NHS say to train all major muscle groups.
+- **opinion** - "Push-ups and squats are common at home. Add a row." (spoken). Source: S11, ACSM-2026. Action: softened.
+  - Removed 'get all the attention' and 'your back gets none'. S11 is one forum post, so the draft no longer makes a population claim. The row advice follows the all-muscle-groups guidance.
+- **supported** - "Rows work your back and your biceps." (spoken, caption). Source: S12, S13, ACSM-2026. Action: keep.
+  - S12 and S13 describe rows as back and biceps work. ACSM supports training all major muscle groups.
+- **partly supported** - "Use a sturdy table. Grip the edge firmly. Hang under the table. Pull your chest to the edge." (spoken, caption). Source: S13, S12. Action: softened.
+  - Changed from a bag row to a table row. S13 says to use a solid, heavy table that will not tip. Specific setup and form need an on-camera safety check. The plan evidence line mentions a bag row; that is not used in the draft.
+- **supported** - "Start with two sets. Stop two reps short." (spoken, caption, on-screen). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
+  - Changed from 'Three hard sets each side.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets.
+- **supported** - "Train your back twice a week." (spoken, caption). Source: ACSM-2026, NHS-STRENGTH, S13. Action: keep.
+  - ACSM and NHS recommend at least 2 days a week for all major muscle groups; S13 says twice a week.
+- **supported** - "Back work balances all those push-ups and squats." (spoken, caption). Source: ACSM-2026, NHS-STRENGTH. Action: softened.
+  - Replaced 'Your back holds you upright all day' and 'That gap shows' with a balanced-training statement. No posture-fix claim remains.
+- **not supported** - "Your back holds you upright all day." (old spoken line). Source: no source needed. Action: removed.
+  - Posture is not supported by the cited sources as an all-day function of the back. Removed.
+- **not supported** - "That gap shows." (old spoken line). Source: no source needed. Action: removed.
+  - Vague and suggested a visible posture problem. Removed.
+
+### Open checks before filming
+
+- Check the table is heavy and stable. Check the table row setup and form on camera before filming.
+- Do not revive the old 'fixes your posture' or bag-row lines.
