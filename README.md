@@ -269,15 +269,16 @@ on `yt-dlp`, but the method is four lines and is written out in
 
 ## The fine print, which is the honest part
 
-**These skills do not post to Instagram.** There is a real Content Publishing
-API for Professional accounts, and it needs a Meta developer app, a linked
-Page, a long-lived token and app review, which is not a thing a skill can hand
-you. Everything else people use to automate posting, commenting, following or
-DMing is browser automation or a third-party tool, and both violate
-[Instagram's Terms of Use](https://help.instagram.com/581066165581870) and get
-accounts action-blocked. So every skill here ends the same way: a copy-ready
-block, and you post it. That is not a limitation bolted on afterwards, it is
-the design, and it is why the approval gate is real rather than a setting.
+**The general content skills do not post to Instagram.** They produce
+copy-ready drafts for you to review and publish manually. Separately, this
+repository includes the experimental official API publishing workflow
+documented below. That workflow requires a professional account, a Meta
+developer app, the correct permissions, a long-lived token and a publicly
+reachable HTTPS video URL. A linked Facebook Page or app review may be required
+depending on the login path, account setup and Meta's current access rules.
+Unofficial browser automation for posting, commenting, following or DMs can
+violate [Instagram's Terms of Use](https://help.instagram.com/581066165581870)
+and put accounts at risk.
 
 The one exception is keyword auto-replies in DMs, which Instagram supports
 through its own tools and approved partners, and which only fire after somebody
