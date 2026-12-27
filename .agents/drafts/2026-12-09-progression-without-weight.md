@@ -3,7 +3,6 @@
 - **Idea:** #2 Progression without adding weight (progression)
 - **Formula:** #7 Wrong Way, Right Way
 - **Hook:** "You don't need heavier. Make it harder." - 77.8 STRONG
-- **Hook note:** calendar line scored 77.8 STRONG in 7 words (2.5s); rewritten inside #7 Wrong Way, Right Way to 77.8 STRONG in 7 words (2.5s), same idea and formula, on-screen card kept
 - **On screen:** NO WEIGHTS? GET HARDER
 - **Length:** 28.22s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Save it for your next session

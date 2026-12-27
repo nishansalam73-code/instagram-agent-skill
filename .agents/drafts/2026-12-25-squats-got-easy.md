@@ -1,9 +1,8 @@
-# Reel script - 2026-12-25 19:30 - #5 Squats got easy, so you stopped training legs
+# Reel script - 2026-12-25 19:30 - #5 Squats got easy? Try a harder variation
 
-- **Idea:** #5 Squats got easy, so you stopped training legs (progression)
+- **Idea:** #5 Squats got easy? Try a harder variation (progression)
 - **Formula:** #12 The Objection
 - **Hook:** "Squats got easy? Fine. Try this instead." - 59.0 OK
-- **Hook note:** calendar line scored 60.8 OK in 11 words (3.9s) (over the 3s hook window); rewritten inside #12 The Objection to 59.0 OK in 7 words (2.5s), same idea and formula, on-screen card kept
 - **On screen:** SQUATS GOT EASY?
 - **Length:** 29.64s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Comment PLAN - the 4-move starter routine by DM

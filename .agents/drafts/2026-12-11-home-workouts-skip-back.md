@@ -1,9 +1,8 @@
-# Reel script - 2026-12-11 19:30 - #15 The muscle home workouts forget: your back
+# Reel script - 2026-12-11 19:30 - #15 Don't let your home workout skip your back
 
-- **Idea:** #15 The muscle home workouts forget: your back (imbalance)
+- **Idea:** #15 Don't let your home workout skip your back (imbalance)
 - **Formula:** #3 Nobody Tells You
 - **Hook:** "Don't let your home workout skip your back." - 52.2 OK
-- **Hook note:** calendar line scored 50.8 OK in 12 words (4.2s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 8 words (2.8s), same idea and formula, on-screen card kept
 - **On screen:** DON'T SKIP YOUR BACK
 - **Length:** 29.28s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Send it to someone training at home with nothing

@@ -1,12 +1,11 @@
-# Reel script - 2026-12-23 19:30 - #10 The 15-minute version is the whole program
+# Reel script - 2026-12-23 19:30 - #10 Try a 15-minute home workout
 
-- **Idea:** #10 The 15-minute version is the whole program (time)
+- **Idea:** #10 Try a 15-minute home workout (time)
 - **Formula:** #2 Negative Command
 - **Hook:** "Stop thinking you need 45 minutes." - 81.4 STRONG
-- **Hook note:** calendar line scored 83.2 STRONG in 10 words (3.5s) (over the 3s hook window); rewritten inside #2 Negative Command to 81.4 STRONG in 6 words (2.1s), same idea and formula, on-screen card kept
 - **On screen:** TRY A 15-MINUTE SESSION
 - **Length:** 29.29s across 10 scenes at 170 wpm (voice.md pace)
-- **CTA:** Follow for the next one - no equipment, no gym
+- **CTA:** Follow for the next one - no gym, no weights
 - **Evidence:** S4: 45.1% of new workouts on the platform are under 15 minutes (Hyperhuman, 2 Sep 2026; content and usage data, not proof that 15 minutes is enough for every goal). S12: a 15-minute density circuit is an option when time is short; full sessions run 25-35 minutes (The Workout Mag, 11 Sep 2026; secondary summary). S13: beginners start with 2 sessions a week, 2 sets, 2-3 reps before failure for 2-4 weeks, then build to 3 sessions and 3 sets; table rows train the back and biceps (Trainera, 20 Nov 2026; secondary summary). ACSM-2026 and NHS-STRENGTH: at least 2 days a week, at least 2 sets, and gradual progression (Apr and Jul 2026). Two sets of each move is a short-session design choice, not a fixed guideline.
 
 ## Scene by scene
@@ -97,7 +96,7 @@ This home workout routine is a short bodyweight workout you can repeat. Start wi
 
 - PASS - day is in the calendar: 2026-12-23 REEL #10
 - PASS - same idea and formula as the calendar: #10 #2 Negative Command
-- PASS - CTA matches the calendar: Follow for the next one - no equipment, no gym
+- PASS - CTA matches the calendar: Follow for the next one - no gym, no weights
 - PASS - one ask only: follow in the spoken script
 - PASS - hook scores 50+: 81.4 STRONG (6 words)
 - PASS - hook lands inside 3s: 2.1s

@@ -3,10 +3,9 @@
 - **Idea:** #3 Twice a week is a real program (consistency)
 - **Formula:** #20 Permission
 - **Hook:** "Start with 2 days a week." - 54.2 OK
-- **Hook note:** calendar line scored 48.2 WEAK in 7 words (2.5s) (under 50); rewritten inside #20 Permission to 54.2 OK in 6 words (2.1s), same idea and formula, on-screen card kept
 - **On screen:** START WITH 2 DAYS
 - **Length:** 28.59s across 10 scenes at 170 wpm (voice.md pace)
-- **CTA:** Follow for the next one - no equipment, no gym
+- **CTA:** Follow for the next one - no gym, no weights
 - **Evidence:** ACSM-2026 and NHS-STRENGTH: strength work on at least 2 days a week, at least 2 sets, and a gradual build; 3 sets can give more benefit (Apr and Jul 2026). S13: beginners start with 2 full-body sessions a week, 2 sets, 2-3 reps before failure for 2-4 weeks, then build to 3 sessions and 3 sets (Trainera, 20 Nov 2026; secondary summary). S12: beginner start is 2 full-body sessions a week and 2-3 reps in reserve (The Workout Mag, 11 Sep 2026; secondary summary).
 
 ## Scene by scene
@@ -97,7 +96,7 @@ Twice a week is a good beginner workout to repeat. A plan you can keep beats one
 
 - PASS - day is in the calendar: 2026-12-14 REEL #3
 - PASS - same idea and formula as the calendar: #3 #20 Permission
-- PASS - CTA matches the calendar: Follow for the next one - no equipment, no gym
+- PASS - CTA matches the calendar: Follow for the next one - no gym, no weights
 - PASS - one ask only: follow in the spoken script
 - PASS - hook scores 50+: 54.2 OK (6 words)
 - PASS - hook lands inside 3s: 2.1s

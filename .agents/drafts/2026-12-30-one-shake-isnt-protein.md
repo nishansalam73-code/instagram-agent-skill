@@ -1,9 +1,8 @@
-# Reel script - 2026-12-30 19:30 - #8 One shake a day is not your protein
+# Reel script - 2026-12-30 19:30 - #8 One shake can be one part of your day
 
-- **Idea:** #8 One shake a day is not your protein (nutrition)
+- **Idea:** #8 One shake can be one part of your day (nutrition)
 - **Formula:** #10 If This, Then Watch
 - **Hook:** "If your protein is 1 shake, watch this." - 51.8 OK
-- **Hook note:** calendar line scored 37.8 WEAK in 10 words (3.5s) (over the 3s hook window, under 50); rewritten inside #10 If This, Then Watch to 51.8 OK in 8 words (2.8s), same idea and formula, on-screen card kept
 - **On screen:** ONE SHAKE IS A START
 - **Length:** 28.58s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Send it to someone training at home with nothing

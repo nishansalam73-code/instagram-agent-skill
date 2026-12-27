@@ -189,6 +189,40 @@ class PrepTests(unittest.TestCase):
             for stale in ("bag", "slower and messier", "cannot progress what you do not track"):
                 self.assertNotIn(stale, evidence.lower(), f"#{idea_id} evidence keeps stale wording: {stale}")
 
+    def test_plan_hooks_cards_ctas_and_teases_match_drafts(self):
+        plan = PLAN.read_text(encoding="utf-8")
+        reels = {}
+        for match in re.finditer(
+            r"^### .*? - REEL #(\d+)\n\*\*(.*?)\*\*  ·  theme:.*?\n(.*?)(?=^### |\Z)",
+            plan, re.M | re.S,
+        ):
+            reels[match.group(1)] = (match.group(2), match.group(3))
+        stories = {}
+        for match in re.finditer(r"^- \*\*tease #(\d+) (.*?)\*\*: Poll: (.+)$", plan, re.M):
+            stories.setdefault(match.group(1), []).append((match.group(2), match.group(3)))
+        for path in sorted((AGENTS / "drafts").glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            idea_id = str(data["idea_id"])
+            self.assertIn(idea_id, reels)
+            title, block = reels[idea_id]
+            hook = data["scenes"][0]["spoken"]
+            card = data["scenes"][0]["on_screen"]
+            self.assertIn(f'- **Hook (spoken):** "{hook}"', block, f"#{idea_id} hook")
+            self.assertIn(f'- **On screen:** {card}', block, f"#{idea_id} card")
+            cta = next(line for line in block.splitlines() if line.startswith("- **CTA:** "))
+            if idea_id == "4":
+                self.assertIn("Comment PLAN", cta)
+                self.assertNotIn("DM", cta)
+                self.assertNotIn("I'll send", cta)
+            elif idea_id in ("5", "9"):
+                self.assertIn("by DM", cta)
+            self.assertNotIn("no equipment", cta.lower(), f"#{idea_id} CTA")
+            self.assertTrue(stories.get(idea_id), f"#{idea_id} has no story tease")
+            expected_poll = card if card.endswith("?") else card + "?"
+            for story_title, poll in stories[idea_id]:
+                self.assertEqual(story_title, title, f"#{idea_id} story title")
+                self.assertEqual(poll, expected_poll, f"#{idea_id} story poll")
+
     def test_second_run_skips_existing_drafts(self):
         self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)
         draft = self.tmp / "drafts" / "2026-12-23-15-minute-program.json"

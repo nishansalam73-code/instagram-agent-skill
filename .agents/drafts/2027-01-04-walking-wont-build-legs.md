@@ -1,9 +1,8 @@
-# Reel script - 2027-01-04 19:30 - #9 Walking is trending and it still won't build your legs
+# Reel script - 2027-01-04 19:30 - #9 Don't swap squats for steps
 
-- **Idea:** #9 Walking is trending and it still won't build your legs (myth)
+- **Idea:** #9 Don't swap squats for steps (myth)
 - **Formula:** #22 Contrarian Flip
 - **Hook:** "Don't swap squats for steps. Add resistance." - 80.2 STRONG
-- **Hook note:** calendar line scored 52.2 OK in 9 words (3.2s) (over the 3s hook window); rewritten inside #22 Contrarian Flip to 80.2 STRONG in 7 words (2.5s), same idea and formula, on-screen card kept
 - **On screen:** DON'T SWAP SQUATS
 - **Length:** 28.94s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Comment PLAN - the 4-move starter routine by DM

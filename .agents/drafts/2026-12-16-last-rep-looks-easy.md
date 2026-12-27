@@ -1,12 +1,11 @@
-# Reel script - 2026-12-16 19:30 - #4 Your last rep looks like your first
+# Reel script - 2026-12-16 19:30 - #4 If rep 8 feels easy, do two more
 
-- **Idea:** #4 Your last rep looks like your first (effort)
+- **Idea:** #4 If rep 8 feels easy, do two more (effort)
 - **Formula:** #10 If This, Then Watch
 - **Hook:** "If rep 8 feels easy, do two more." - 50.6 OK
-- **Hook note:** calendar line scored 45.0 WEAK in 12 words (4.2s) (over the 3s hook window, under 50); rewritten inside #10 If This, Then Watch to 50.6 OK in 8 words (2.8s), same idea and formula, on-screen card kept
 - **On screen:** IF REP 8 FEELS EASY
 - **Length:** 29.64s across 10 scenes at 170 wpm (voice.md pace)
-- **CTA:** Comment PLAN - the 4-move starter routine by DM
+- **CTA:** Comment PLAN - the 4-move starter routine
 - **Evidence:** ACSM-2026: effort can be near failure or about 2-3 reps in reserve; training to failure is not required (Apr 2026). TEMPO-2021: tempo should be controlled; a slower lowering may be favourable, but no single tempo is best (27 May 2021). S13: beginners stop 2-3 reps before failure; add 1-2 reps a set each week; write down every set (Trainera, 20 Nov 2026; secondary summary). S7: fact-led openings reached 3.79x usual views against 0.91x for guilt-trip openings (Blossom, 30 Nov 2026; reach data only, not a health claim). The rep-8 cue is a practical example, not a fixed rule.
 
 ## Scene by scene
@@ -97,7 +96,7 @@ Keep the last reps controlled on a hard set. That is how to make a home workout 
 
 - PASS - day is in the calendar: 2026-12-16 REEL #4
 - PASS - same idea and formula as the calendar: #4 #10 If This, Then Watch
-- PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine by DM
+- PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine
 - PASS - one ask only: comment a keyword in the spoken script
 - PASS - hook scores 50+: 50.6 OK (8 words)
 - PASS - hook lands inside 3s: 2.8s

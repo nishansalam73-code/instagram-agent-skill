@@ -1,9 +1,8 @@
-# Reel script - 2026-12-28 19:30 - #6 Home training isn't the beginner version
+# Reel script - 2026-12-28 19:30 - #6 Don't expect home training to be easy
 
-- **Idea:** #6 Home training isn't the beginner version (myth)
+- **Idea:** #6 Don't expect home training to be easy (myth)
 - **Formula:** #3 Nobody Tells You
 - **Hook:** "Don't expect your home training to be easy." - 52.2 OK
-- **Hook note:** calendar line scored 52.2 OK in 10 words (3.5s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 8 words (2.8s), same idea and formula, on-screen card kept
 - **On screen:** HOME STILL TAKES WORK
 - **Length:** 28.59s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Save it for your next session

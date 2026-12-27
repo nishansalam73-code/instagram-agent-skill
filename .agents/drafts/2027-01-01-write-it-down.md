@@ -1,11 +1,11 @@
-# Reel script - 2027-01-01 19:30 - #13 Write it down or you didn't train
+# Reel script - 2027-01-01 19:30 - #13 Write down your sets and check your reps
 
-- **Idea:** #13 Write it down or you didn't train (tracking)
+- **Idea:** #13 Write down your sets and check your reps (tracking)
 - **Formula:** #2 Negative Command
 - **Hook:** "Stop tracking your sets in your head." - 52.2 OK
 - **On screen:** WRITE IT DOWN
 - **Length:** 27.52s across 10 scenes at 170 wpm (voice.md pace)
-- **CTA:** Follow for the next one - no equipment, no gym
+- **CTA:** Follow for the next one - no gym, no weights
 - **Evidence:** S13: write down every set; add 1-2 reps per set each week; beginners start with 2 sets and 2-3 reps before failure, then build to 3 sets (Trainera, 20 Nov 2026; secondary summary). ACSM-2026 and NHS-STRENGTH: gradual progression; at least 2 sets, and 3 sets can give more benefit (Apr and Jul 2026). S13 does not prove that tracking is the only way to progress.
 
 ## Scene by scene
@@ -96,7 +96,7 @@ One way to see progress is a list. A simple home workout plan shows what changed
 
 - PASS - day is in the calendar: 2027-01-01 REEL #13
 - PASS - same idea and formula as the calendar: #13 #2 Negative Command
-- PASS - CTA matches the calendar: Follow for the next one - no equipment, no gym
+- PASS - CTA matches the calendar: Follow for the next one - no gym, no weights
 - PASS - one ask only: follow in the spoken script
 - PASS - hook scores 50+: 52.2 OK (7 words)
 - PASS - hook lands inside 3s: 2.5s
