@@ -7,7 +7,7 @@
 - **On screen:** ONE SHAKE IS A START
 - **Length:** 28.58s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Send it to someone training at home with nothing
-- **Evidence:** S13: protein target stated per kg of bodyweight, spread across meals, 20 Nov 2026. S12: 1.6-2.2 g per kg cited for beginners, 2 Sep 2026.
+- **Evidence:** ISSN-2017: for most exercising individuals, 1.4-2.0 g protein/kg/day supports muscle mass; protein should be spread across the day every 3-4 hours; whole foods and supplements can both supply protein (20 Jun 2017). S12 and S13: spread protein across 3-5 meals or every 3-4 hours; the draft gives no gram target (The Workout Mag, 11 Sep 2026, and Trainera, 20 Nov 2026; secondary summaries citing ISSN).
 
 ## Scene by scene
 

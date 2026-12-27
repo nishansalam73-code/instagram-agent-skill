@@ -7,7 +7,7 @@
 - **On screen:** SQUATS GOT EASY?
 - **Length:** 29.64s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Comment PLAN - the 4-move starter routine by DM
-- **Evidence:** S12: move to the next variation once you clear the top of the rep range at 2 RIR. S13: progression ladders with split squats for beginners at home, 20 Nov 2026.
+- **Evidence:** ACSM-2026 and NHS-STRENGTH: gradual progression; train major muscle groups at least 2 days a week; at least 2 sets; effort near 2-3 reps in reserve (Apr and Jul 2026). S13: rear-foot-elevated split squats are a harder split-squat variation; beginners start with 2 sets and 2-3 reps before failure, then build to 3 sets (Trainera, 20 Nov 2026; secondary summary). S12: a 1-second pause appears in a beginner tempo; keep the kneecap in line with the toes (The Workout Mag, 11 Sep 2026; secondary summary). Setup and form cues need an on-camera check.
 
 ## Scene by scene
 

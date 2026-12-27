@@ -5,9 +5,9 @@
 - **Hook:** "Don't expect your home training to be easy." - 52.2 OK
 - **Hook note:** calendar line scored 52.2 OK in 10 words (3.5s) (over the 3s hook window); rewritten inside #3 Nobody Tells You to 52.2 OK in 8 words (2.8s), same idea and formula, on-screen card kept
 - **On screen:** HOME STILL TAKES WORK
-- **Length:** 28.24s across 10 scenes at 170 wpm (voice.md pace)
+- **Length:** 28.59s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Save it for your next session
-- **Evidence:** S5: rising gym anxiety, not pandemic habit, is driving at-home demand; bodyweight and bands 'delivers' (Tidbits of Experience, 13 Oct 2026).
+- **Evidence:** S5: rising gym anxiety is a driver of at-home fitness demand; bodyweight and bands can deliver results; it does not compare home and gym difficulty (Tidbits of Experience, 13 Oct 2026). ACSM-2026 and NHS-STRENGTH: train all major muscle groups at least 2 days a week, at least 2 sets, and start gradually (Apr and Jul 2026). S13: beginners start with 2 full-body sessions a week, 2 sets, 2-3 reps before failure for 2-4 weeks, then build to 3 sessions and 3 sets; table rows train the back and biceps (Trainera, 20 Nov 2026; secondary summary). 'Home training is not the easy option' is an opinion; S5 does not measure difficulty.
 
 ## Scene by scene
 
@@ -42,31 +42,31 @@
 - **Say:** "The floor still asks for real work."
 - **On screen:** REAL WORK
 
-### Scene 6 - 0:14.5 to 0:16.6 (2.12s)
+### Scene 6 - 0:14.5 to 0:16.9 (2.47s)
 - **Camera:** Wide floor shot, full body in frame, same room.
-- **Action:** One push-up, one split squat, one table row. Cut between them.
-- **Say:** "Push-ups. Split squats. Sturdy table rows."
-- **On screen:** PUSH. SQUAT. ROW.
+- **Action:** One push-up, one split squat, one table row, one glute bridge. Cut between them.
+- **Say:** "Push-ups. Split squats. Table rows. Glute bridges."
+- **On screen:** PUSH. SQUAT. ROW. BRIDGE.
 
-### Scene 7 - 0:16.6 to 0:20.1 (3.53s)
+### Scene 7 - 0:16.9 to 0:20.5 (3.53s)
 - **Camera:** Low angle on the floor, start a push-up and hold at the bottom.
 - **Action:** Hold the bottom while the line finishes, then stand up.
 - **Say:** "Start with two sets. Stop two reps before you fail."
 - **On screen:** START WITH 2 SETS
 
-### Scene 8 - 0:20.1 to 0:22.9 (2.82s)
+### Scene 8 - 0:20.5 to 0:23.3 (2.82s)
 - **Camera:** MCU, notebook in hand, page legible.
 - **Action:** Pen writes one line, then circles the rep number.
 - **Say:** "No machine counts here. Write your reps down."
 - **On screen:** COUNT YOUR OWN REPS
 
-### Scene 9 - 0:22.9 to 0:26.1 (3.18s)
+### Scene 9 - 0:23.3 to 0:26.5 (3.18s)
 - **Camera:** Wide, same floor, sitting with the notebook down.
 - **Action:** Shrug once, then look straight at the lens.
 - **Say:** "Home training is real work. Not the easy option."
 - **On screen:** REAL WORK, NOT EASY
 
-### Scene 10 - 0:26.1 to 0:28.2 (2.12s)
+### Scene 10 - 0:26.5 to 0:28.6 (2.12s)
 - **Camera:** MCU to camera, lean in slightly.
 - **Action:** One nod. No wave, no smiley sign-off.
 - **Say:** "Save it for your next session."
@@ -85,11 +85,11 @@ Save this for your next session.
 
 Home training is not the easy option. Every excuse sits in your room. Start with 2 sets each.
 
-Push-ups, split squats and table rows. Stop 2 reps before you fail. Write your reps down.
+Push-ups, split squats, table rows and glute bridges. Stop 2 reps before you fail. Write your reps down.
 
 That's a beginner workout at home. This home workout has no rack, no crowd, no machine counting reps.
 
-Home training is real work. Start with 2 days a week, then build to 3 when ready.
+Home training is real work. Start with 2 days a week, then build to 3 sets and 3 days when ready.
 
 #homeworkout #beginnerworkout #homefitness #bodyweightworkout
 
@@ -102,20 +102,20 @@ Home training is real work. Start with 2 days a week, then build to 3 when ready
 - PASS - hook scores 50+: 52.2 OK (8 words)
 - PASS - hook lands inside 3s: 2.8s
 - PASS - no scene over 4s: longest 3.5s
-- PASS - length in range: 28.2s
-- PASS - length near target: 28.2s against a 30.0s target
+- PASS - length in range: 28.6s
+- PASS - length near target: 28.6s against a 30.0s target
 - PASS - voice guard clean: no forbidden claim in the script
 - PASS - no figure without a source: 0 figure(s), all in the calendar evidence
 - PASS - on-screen cards are 6 words or fewer: longest 5 words across 10 cards
 - PASS - every scene has a camera direction: 10 scenes
-- PASS - every scene has a spoken line: 10 scenes, 80 words
+- PASS - every scene has a spoken line: 10 scenes, 81 words
 - PASS - scenes run in order: timecodes ascend
 - PASS - caption lints READY: VERDICT  READY
 
 ## Fact-check record
 
 - **Status:** pending
-- **Reviewed:** 2026-12-25
+- **Reviewed:** 2026-12-27
 - **Reviewer:** Freebuff editorial review; account owner must confirm before filming
 - **Note:** Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.
 
@@ -142,12 +142,12 @@ Home training is real work. Start with 2 days a week, then build to 3 when ready
   - Changed from 'That's harder to start. It isn't easier.' S5 supports at-home demand and privacy, not a difficulty comparison. The new line is an opinion.
 - **opinion** - "The floor still asks for real work. Home training is real work. Not the easy option." (spoken, caption). Source: no source needed. Action: softened.
   - Value statements, not health claims. Changed 'honest version' to 'real work' to avoid suggesting moral superiority.
-- **supported** - "Push-ups. Split squats. Sturdy table rows." (spoken, caption). Source: S13, ACSM-2026. Action: softened.
-  - Changed from rows with a bag to table rows. S13 lists table rows for back and biceps. The routine trains several major muscle groups.
+- **supported** - "Push-ups. Split squats. Table rows. Glute bridges." (spoken, caption, on-screen). Source: S13, ACSM-2026. Action: softened.
+  - Uses the starter routine's four moves. Changed from rows with a bag to table rows. S13 lists table rows for back and biceps. Check the table is stable on camera.
 - **supported** - "Start with two sets. Stop two reps before you fail." (spoken, caption, on-screen). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
   - Changed from 'Three hard sets.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets.
-- **supported** - "Start with 2 days a week, then build to 3 when ready." (caption). Source: ACSM-2026, NHS-STRENGTH, S13. Action: keep.
-  - S13 starts beginners at 2 sessions for 2-4 weeks before 3; ACSM and NHS recommend at least 2 days a week.
+- **supported** - "Start with 2 days a week, then build to 3 sets and 3 days when ready." (caption). Source: ACSM-2026, NHS-STRENGTH, S13. Action: keep.
+  - S13 starts beginners at 2 sessions and 2 sets for 2-4 weeks before 3 sessions and 3 sets; ACSM and NHS recommend at least 2 days a week.
 - **partly supported** - "No machine counts here. Write your reps down." (spoken, caption). Source: S13. Action: softened.
   - Changed from 'No machine counts the reps for you.' Added 'here' so it describes the demo. Tracking is a practical tip supported by S13.
 

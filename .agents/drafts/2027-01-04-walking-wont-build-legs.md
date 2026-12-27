@@ -5,9 +5,9 @@
 - **Hook:** "Don't swap squats for steps. Add resistance." - 80.2 STRONG
 - **Hook note:** calendar line scored 52.2 OK in 9 words (3.2s) (over the 3s hook window); rewritten inside #22 Contrarian Flip to 80.2 STRONG in 7 words (2.5s), same idea and formula, on-screen card kept
 - **On screen:** DON'T SWAP SQUATS
-- **Length:** 27.89s across 10 scenes at 170 wpm (voice.md pace)
+- **Length:** 28.94s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Comment PLAN - the 4-move starter routine by DM
-- **Evidence:** S3: Japanese walking search interest up 2,968% and walking yoga up 2,414% heading into 2026 (PureGym UK Fitness Report, 8 Dec 2025). S2: workout demos break out at a median 4.7x (Virlo, 19 Nov 2026).
+- **Evidence:** NHS-STRENGTH and MERCK-WALKING: walking is aerobic activity, not strength training; even vigorous walking has little strengthening effect on lower-body strength unless the person is very deconditioned (Jul 2026 and 2 Apr 2026). ACSM-2026 and NHS-STRENGTH: train all major muscle groups at least 2 days a week, at least 2 sets, effort near 2-3 reps in reserve, gradual progression (Apr and Jul 2026). S13: beginners start with 2 sessions a week, 2 sets, 2-3 reps before failure for 2-4 weeks, then build to 3 sessions and 3 sets; table rows train the back and biceps (Trainera, 20 Nov 2026; secondary summary).
 
 ## Scene by scene
 
@@ -30,43 +30,43 @@
 - **Say:** "For stronger legs, add some resistance."
 - **On screen:** ADD RESISTANCE
 
-### Scene 4 - 0:07.4 to 0:10.6 (3.18s)
+### Scene 4 - 0:07.4 to 0:09.9 (2.47s)
 - **Camera:** Low angle on the floor, face and legs in frame.
-- **Action:** One squat, one split squat, one glute bridge. Cut between them.
-- **Say:** "Squats. Split squats. Glute bridges. All doable at home."
-- **On screen:** SQUAT. SPLIT SQUAT. BRIDGE.
+- **Action:** One push-up, one split squat, one table row, one glute bridge. Cut between them.
+- **Say:** "Push-ups. Split squats. Table rows. Glute bridges."
+- **On screen:** PUSH-UP. SPLIT SQUAT. ROW. BRIDGE.
 
-### Scene 5 - 0:10.6 to 0:13.8 (3.18s)
+### Scene 5 - 0:09.9 to 0:13.1 (3.18s)
 - **Camera:** Low angle on the floor, start a squat and hold at the bottom.
 - **Action:** Hold the bottom while the line finishes, then stand.
 - **Say:** "Start with two sets each. Stop two reps short."
 - **On screen:** START WITH 2 SETS
 
-### Scene 6 - 0:13.8 to 0:15.9 (2.12s)
-- **Camera:** Wide floor shot, push-up position, full body in frame.
-- **Action:** One push-up, then one table row. Cut between them.
-- **Say:** "Add push-ups and sturdy table rows."
-- **On screen:** PUSH-UPS AND ROWS
+### Scene 6 - 0:13.1 to 0:16.2 (3.18s)
+- **Camera:** Wide floor shot, full body in frame, sturdy table beside you.
+- **Action:** One table row, then one glute bridge on the floor. Cut between them.
+- **Say:** "Rows work your back. Glute bridges work your legs."
+- **On screen:** ROWS AND GLUTE BRIDGES
 
-### Scene 7 - 0:15.9 to 0:19.1 (3.18s)
+### Scene 7 - 0:16.2 to 0:20.1 (3.88s)
 - **Camera:** MCU, sitting on the floor, calendar taped to the wall behind you.
-- **Action:** Point at two days on the calendar, then one more.
-- **Say:** "Start with two days a week. Build to three."
+- **Action:** Point at two days on the calendar, then three.
+- **Say:** "Start with two days. Build to three sets and three days."
 - **On screen:** START WITH 2 DAYS
 
-### Scene 8 - 0:19.1 to 0:21.9 (2.82s)
+### Scene 8 - 0:20.1 to 0:22.9 (2.82s)
 - **Camera:** MCU to camera, same framing as scene 1. Jump cut.
 - **Action:** Shrug once on 'stays', then point at the floor.
 - **Say:** "Walking stays. It is not your strength work."
 - **On screen:** WALKING STAYS
 
-### Scene 9 - 0:21.9 to 0:25.1 (3.18s)
+### Scene 9 - 0:22.9 to 0:26.1 (3.18s)
 - **Camera:** MCU, notebook in hand, page legible.
 - **Action:** Circle one number, then add one tally mark.
 - **Say:** "Add one rep next week. Write the number down."
 - **On screen:** +1 REP NEXT WEEK
 
-### Scene 10 - 0:25.1 to 0:27.9 (2.82s)
+### Scene 10 - 0:26.1 to 0:28.9 (2.82s)
 - **Camera:** MCU, lean in slightly, point at the lens once.
 - **Action:** One nod. No wave, no smiley sign-off.
 - **Say:** "Comment PLAN and I'll send the four-move starter."
@@ -85,11 +85,11 @@ Comment PLAN and I'll send you the 4-move starter routine by DM.
 
 Walking is good, but it is not strength training for your legs. Add some resistance for stronger legs.
 
-Use this leg workout at home: squats, split squats and glute bridges. Start with 2 sets each. Stop 2 reps before you fail.
+Use this home leg workout: push-ups, split squats, table rows and glute bridges. Start with 2 sets each. Stop 2 reps before you fail.
 
-Add push-ups and sturdy table rows. Start with 2 days a week, then build to 3 when ready.
+Rows work your back. Glute bridges work your legs. Start with 2 days a week, then build to 3 sets and 3 days when ready.
 
-Walking stays. Add a home workout for your legs, not just more steps.
+Walking stays. Add this home workout, not just more steps.
 
 #homeworkout #legworkout #beginnerworkout #bodyweightworkout
 
@@ -101,21 +101,21 @@ Walking stays. Add a home workout for your legs, not just more steps.
 - PASS - one ask only: comment a keyword in the spoken script
 - PASS - hook scores 50+: 80.2 STRONG (7 words)
 - PASS - hook lands inside 3s: 2.5s
-- PASS - no scene over 4s: longest 3.2s
-- PASS - length in range: 27.9s
-- PASS - length near target: 27.9s against a 30.0s target
+- PASS - no scene over 4s: longest 3.9s
+- PASS - length in range: 28.9s
+- PASS - length near target: 28.9s against a 30.0s target
 - PASS - voice guard clean: no forbidden claim in the script
 - PASS - no figure without a source: 0 figure(s), all in the calendar evidence
-- PASS - on-screen cards are 6 words or fewer: longest 4 words across 10 cards
+- PASS - on-screen cards are 6 words or fewer: longest 5 words across 10 cards
 - PASS - every scene has a camera direction: 10 scenes
-- PASS - every scene has a spoken line: 10 scenes, 79 words
+- PASS - every scene has a spoken line: 10 scenes, 82 words
 - PASS - scenes run in order: timecodes ascend
 - PASS - caption lints READY: VERDICT  READY
 
 ## Fact-check record
 
 - **Status:** pending
-- **Reviewed:** 2026-12-25
+- **Reviewed:** 2026-12-27
 - **Reviewer:** Freebuff editorial review; account owner must confirm before filming
 - **Note:** Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.
 - **CTA fulfilment:** PLAN DM kept because this Reel is upcoming and the manual workflow can be planned. The owner must check comments and message requests daily for 7 days and use FULFILLMENT.md. If not staffed, remove the DM promise before posting.
@@ -139,14 +139,14 @@ Walking stays. Add a home workout for your legs, not just more steps.
   - Changed from 'Walking is trending. Still won't build your legs' and 'Your legs need load.' The old lines were absolute and used trend data for a strength claim. The new lines are advice backed by strength guidance.
 - **supported** - "Walking is good. It is not strength training. Walking stays. It is not your strength work." (spoken, caption). Source: NHS-STRENGTH, MERCK-WALKING, ACSM-2026. Action: softened.
   - Changed from 'It isn't a leg workout' and 'WALKING WON'T BUILD LEGS.' Walking is aerobic activity, not strength training. It can have some effect in deconditioned people, so the draft does not say it never builds any leg muscle.
-- **supported** - "Squats. Split squats. Glute bridges. All doable at home." (spoken, caption). Source: NHS-STRENGTH, ACSM-2026. Action: keep.
-  - Bodyweight exercises that train the legs and hips. No equipment required.
+- **supported** - "Push-ups. Split squats. Table rows. Glute bridges." (spoken, caption, on-screen). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
+  - Uses the starter routine's four moves and a table row. No equipment is not claimed; check the table is stable on camera.
 - **supported** - "Start with two sets each. Stop two reps short." (spoken, caption, on-screen). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
   - Changed from 'Three hard sets each.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets.
-- **supported** - "Add push-ups and sturdy table rows." (spoken, caption). Source: S13, ACSM-2026. Action: softened.
-  - Changed from 'rows with a bag' to table rows. S13 lists table rows for back and biceps; ACSM supports training all major muscle groups. Check table stability on camera.
-- **supported** - "Start with two days a week. Build to three." (spoken, caption, on-screen). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
-  - Changed from 'Monday, Wednesday, Friday.' S13 starts beginners at 2 sessions for 2-4 weeks before 3; ACSM and NHS recommend at least 2 days a week.
+- **supported** - "Rows work your back. Glute bridges work your legs." (spoken, caption, on-screen). Source: S13, ACSM-2026, NHS-STRENGTH. Action: softened.
+  - Table rows train the back and biceps (S13); glute bridges train the legs and hips. Changed from 'rows with a bag' to table rows. Check table stability on camera.
+- **supported** - "Start with two days. Build to three sets and three days." (spoken, caption, on-screen). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
+  - Changed from 'Monday, Wednesday, Friday.' S13 starts beginners at 2 sessions and 2 sets for 2-4 weeks before 3 sessions and 3 sets; ACSM and NHS recommend at least 2 days a week.
 - **supported** - "Add one rep next week. Write the number down." (spoken, caption). Source: ACSM-2026, S13. Action: keep.
   - S13 says add 1-2 reps each week; ACSM supports gradual progression.
 - **not supported** - "WALKING WON'T BUILD LEGS. Walking is trending." (old hook, on-screen, caption). Source: S3, MERCK-WALKING. Action: removed.

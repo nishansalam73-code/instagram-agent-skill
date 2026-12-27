@@ -21,7 +21,7 @@
   "fact_check_record": {
     "idea_id": 9,
     "status": "pending",
-    "reviewed": "2026-12-25",
+    "reviewed": "2026-12-27",
     "reviewer": "Freebuff editorial review; account owner must confirm before filming",
     "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
     "cta_fulfillment": "PLAN DM kept because this Reel is upcoming and the manual workflow can be planned. The owner must check comments and message requests daily for 7 days and use FULFILLMENT.md. If not staffed, remove the DM promise before posting.",
@@ -93,15 +93,16 @@
         "note": "Changed from 'It isn't a leg workout' and 'WALKING WON'T BUILD LEGS.' Walking is aerobic activity, not strength training. It can have some effect in deconditioned people, so the draft does not say it never builds any leg muscle."
       },
       {
-        "claim": "Squats. Split squats. Glute bridges. All doable at home.",
-        "where": "spoken, caption",
+        "claim": "Push-ups. Split squats. Table rows. Glute bridges.",
+        "where": "spoken, caption, on-screen",
         "verdict": "supported",
         "sources": [
+          "ACSM-2026",
           "NHS-STRENGTH",
-          "ACSM-2026"
+          "S13"
         ],
-        "action": "keep",
-        "note": "Bodyweight exercises that train the legs and hips. No equipment required."
+        "action": "softened",
+        "note": "Uses the starter routine's four moves and a table row. No equipment is not claimed; check the table is stable on camera."
       },
       {
         "claim": "Start with two sets each. Stop two reps short.",
@@ -116,18 +117,19 @@
         "note": "Changed from 'Three hard sets each.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets."
       },
       {
-        "claim": "Add push-ups and sturdy table rows.",
-        "where": "spoken, caption",
+        "claim": "Rows work your back. Glute bridges work your legs.",
+        "where": "spoken, caption, on-screen",
         "verdict": "supported",
         "sources": [
           "S13",
-          "ACSM-2026"
+          "ACSM-2026",
+          "NHS-STRENGTH"
         ],
         "action": "softened",
-        "note": "Changed from 'rows with a bag' to table rows. S13 lists table rows for back and biceps; ACSM supports training all major muscle groups. Check table stability on camera."
+        "note": "Table rows train the back and biceps (S13); glute bridges train the legs and hips. Changed from 'rows with a bag' to table rows. Check table stability on camera."
       },
       {
-        "claim": "Start with two days a week. Build to three.",
+        "claim": "Start with two days. Build to three sets and three days.",
         "where": "spoken, caption, on-screen",
         "verdict": "supported",
         "sources": [
@@ -136,7 +138,7 @@
           "S13"
         ],
         "action": "softened",
-        "note": "Changed from 'Monday, Wednesday, Friday.' S13 starts beginners at 2 sessions for 2-4 weeks before 3; ACSM and NHS recommend at least 2 days a week."
+        "note": "Changed from 'Monday, Wednesday, Friday.' S13 starts beginners at 2 sessions and 2 sets for 2-4 weeks before 3 sessions and 3 sets; ACSM and NHS recommend at least 2 days a week."
       },
       {
         "claim": "Add one rep next week. Write the number down.",
@@ -195,9 +197,9 @@
     },
     {
       "camera": "Low angle on the floor, face and legs in frame.",
-      "action": "One squat, one split squat, one glute bridge. Cut between them.",
-      "spoken": "Squats. Split squats. Glute bridges. All doable at home.",
-      "on_screen": "SQUAT. SPLIT SQUAT. BRIDGE."
+      "action": "One push-up, one split squat, one table row, one glute bridge. Cut between them.",
+      "spoken": "Push-ups. Split squats. Table rows. Glute bridges.",
+      "on_screen": "PUSH-UP. SPLIT SQUAT. ROW. BRIDGE."
     },
     {
       "camera": "Low angle on the floor, start a squat and hold at the bottom.",
@@ -206,15 +208,15 @@
       "on_screen": "START WITH 2 SETS"
     },
     {
-      "camera": "Wide floor shot, push-up position, full body in frame.",
-      "action": "One push-up, then one table row. Cut between them.",
-      "spoken": "Add push-ups and sturdy table rows.",
-      "on_screen": "PUSH-UPS AND ROWS"
+      "camera": "Wide floor shot, full body in frame, sturdy table beside you.",
+      "action": "One table row, then one glute bridge on the floor. Cut between them.",
+      "spoken": "Rows work your back. Glute bridges work your legs.",
+      "on_screen": "ROWS AND GLUTE BRIDGES"
     },
     {
       "camera": "MCU, sitting on the floor, calendar taped to the wall behind you.",
-      "action": "Point at two days on the calendar, then one more.",
-      "spoken": "Start with two days a week. Build to three.",
+      "action": "Point at two days on the calendar, then three.",
+      "spoken": "Start with two days. Build to three sets and three days.",
       "on_screen": "START WITH 2 DAYS"
     },
     {

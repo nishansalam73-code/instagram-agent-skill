@@ -4,6 +4,7 @@ import contextlib
 import io
 import json
 import pathlib
+import re
 import shutil
 import sys
 import tempfile
@@ -142,6 +143,51 @@ class PrepTests(unittest.TestCase):
         self.assertTrue(prep.dm_promise_in(data5, cap5))
         data9, cap9 = with_files(9)
         self.assertTrue(prep.dm_promise_in(data9, cap9))
+
+        for idea_id in (3, 6, 9, 10):
+            data, caption = with_files(idea_id)
+            full = " ".join(
+                [caption] + [s["spoken"] + " " + s["on_screen"] for s in data["scenes"]]
+            ).lower()
+            for phrase in ("table row", "glute bridge", "2 sets", "2 days"):
+                self.assertIn(phrase, full, f"#{idea_id}: {phrase}")
+            self.assertIn("3 sets and 3 days", caption.lower(), f"#{idea_id}: progression")
+
+    def test_voice_and_fulfillment_share_starter_routine(self):
+        voice = (AGENTS / "voice.md").read_text(encoding="utf-8")
+        fulfillment = (HERE / "FULFILLMENT.md").read_text(encoding="utf-8")
+        for text in (voice, fulfillment):
+            flat = " ".join(text.split()).lower()
+            self.assertIn("push-up, split squat, table row, glute bridge", flat)
+            self.assertIn("2 sets", flat)
+            self.assertIn("2 days", flat)
+            self.assertIn("3 sets and 3 days", flat)
+        self.assertNotIn("row with a bag", voice.lower())
+
+    def test_plan_evidence_aligns_with_fact_check_records(self):
+        plan = PLAN.read_text(encoding="utf-8")
+        blocks = {}
+        for match in re.finditer(r"^### .*? - REEL #(\d+)\n(.*?)(?=^### |\Z)", plan, re.M | re.S):
+            evidence = re.search(r"^- \*\*Evidence:\*\* (.+)$", match.group(2), re.M)
+            self.assertIsNotNone(evidence, f"missing evidence for #{match.group(1)}")
+            blocks[match.group(1)] = evidence.group(1)
+        for idea_id in ("2", "15", "3", "4", "10", "5", "6", "8", "13", "9"):
+            record = json.loads(
+                (HERE / "fact-checks" / f"{idea_id}.json").read_text(encoding="utf-8")
+            )
+            source_ids = {s["id"] for s in record["sources"]}
+            evidence = blocks[idea_id]
+            found = {
+                sid for sid in source_ids
+                if re.search(rf"(?<![A-Za-z0-9-]){re.escape(sid)}(?![A-Za-z0-9-])", evidence)
+            }
+            self.assertGreaterEqual(len(found), 2, f"#{idea_id} cites too few recorded sources")
+            cited_numbers = set(re.findall(r"\bS\d+\b", evidence))
+            self.assertTrue(cited_numbers, f"#{idea_id} evidence has no research source id")
+            self.assertTrue(cited_numbers <= source_ids,
+                            f"#{idea_id} cites unrecorded sources: {cited_numbers - source_ids}")
+            for stale in ("bag", "slower and messier", "cannot progress what you do not track"):
+                self.assertNotIn(stale, evidence.lower(), f"#{idea_id} evidence keeps stale wording: {stale}")
 
     def test_second_run_skips_existing_drafts(self):
         self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)

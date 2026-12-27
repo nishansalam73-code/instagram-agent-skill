@@ -5,9 +5,9 @@
 - **Hook:** "Stop thinking you need 45 minutes." - 81.4 STRONG
 - **Hook note:** calendar line scored 83.2 STRONG in 10 words (3.5s) (over the 3s hook window); rewritten inside #2 Negative Command to 81.4 STRONG in 6 words (2.1s), same idea and formula, on-screen card kept
 - **On screen:** TRY A 15-MINUTE SESSION
-- **Length:** 28.94s across 10 scenes at 170 wpm (voice.md pace)
+- **Length:** 29.29s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Follow for the next one - no equipment, no gym
-- **Evidence:** S4: 45.1% of new workouts are under 15 minutes, 2 Sep 2026. S9: 30-60s Reels had the highest reach rate in Socialinsider's sample (5.60%), decision inside 3 seconds (19 Nov 2026).
+- **Evidence:** S4: 45.1% of new workouts on the platform are under 15 minutes (Hyperhuman, 2 Sep 2026; content and usage data, not proof that 15 minutes is enough for every goal). S12: a 15-minute density circuit is an option when time is short; full sessions run 25-35 minutes (The Workout Mag, 11 Sep 2026; secondary summary). S13: beginners start with 2 sessions a week, 2 sets, 2-3 reps before failure for 2-4 weeks, then build to 3 sessions and 3 sets; table rows train the back and biceps (Trainera, 20 Nov 2026; secondary summary). ACSM-2026 and NHS-STRENGTH: at least 2 days a week, at least 2 sets, and gradual progression (Apr and Jul 2026). Two sets of each move is a short-session design choice, not a fixed guideline.
 
 ## Scene by scene
 
@@ -30,43 +30,43 @@
 - **Say:** "Pick four moves. Push-up, split squat, table row, glute bridge."
 - **On screen:** PICK 4 MOVES
 
-### Scene 4 - 0:08.8 to 0:11.3 (2.47s)
+### Scene 4 - 0:08.8 to 0:11.7 (2.82s)
 - **Camera:** Wide floor shot, full body in frame. The timer stays visible on the phone.
-- **Action:** Move through the first two moves at normal pace, then pause on the cut.
-- **Say:** "Do two rounds. Rest, then go again."
-- **On screen:** 2 ROUNDS, REST AS NEEDED
+- **Action:** Show one set of the first two moves, then pause on the cut.
+- **Say:** "Do two sets of each. Rest as needed."
+- **On screen:** 2 SETS EACH, REST AS NEEDED
 
-### Scene 5 - 0:11.3 to 0:14.5 (3.18s)
+### Scene 5 - 0:11.7 to 0:14.8 (3.18s)
 - **Camera:** Low angle on the floor, face and hands in frame.
 - **Action:** Start a push-up, hold at the bottom while the line finishes.
 - **Say:** "Stop two reps before you fail. Keep your form."
 - **On screen:** STOP 2 REPS SHORT
 
-### Scene 6 - 0:14.5 to 0:17.3 (2.82s)
+### Scene 6 - 0:14.8 to 0:17.6 (2.82s)
 - **Camera:** MCU, notebook in hand, page legible to the lens.
 - **Action:** Pen writes one line, then taps the rep number.
 - **Say:** "Write your reps down. Add one next week."
 - **On screen:** WRITE IT DOWN
 
-### Scene 7 - 0:17.3 to 0:20.1 (2.82s)
+### Scene 7 - 0:17.6 to 0:20.5 (2.82s)
 - **Camera:** MCU to camera, timer in the foreground.
 - **Action:** Tap the timer once as it stops, then look back at the lens.
 - **Say:** "The timer says 15. The session is done."
 - **On screen:** 15 MINUTES DONE
 
-### Scene 8 - 0:20.1 to 0:22.9 (2.82s)
+### Scene 8 - 0:20.5 to 0:23.3 (2.82s)
 - **Camera:** Wide, same floor, empty room around you.
 - **Action:** Look left, look right, then back to the lens.
 - **Say:** "No gym. No drive. No excuse to skip."
 - **On screen:** NO GYM. NO EXCUSE.
 
-### Scene 9 - 0:22.9 to 0:25.8 (2.82s)
+### Scene 9 - 0:23.3 to 0:26.1 (2.82s)
 - **Camera:** MCU, lean in slightly. Same framing as scene 1.
 - **Action:** One flat hand on the floor, then one nod.
 - **Say:** "This is a short session. Not a warm-up."
 - **On screen:** A SHORT SESSION
 
-### Scene 10 - 0:25.8 to 0:28.9 (3.18s)
+### Scene 10 - 0:26.1 to 0:29.3 (3.18s)
 - **Camera:** MCU to camera, point at the lens once, then drop the hand.
 - **Action:** One nod. No wave, no smiley sign-off.
 - **Say:** "Follow for the next one. No gym. No weights."
@@ -85,11 +85,11 @@ Follow for the next one. No gym. No weights.
 
 Short on time? Try this 15 minute home workout.
 
-Pick 4 moves: a push-up, a split squat, a table row and a glute bridge. Do 2 rounds. Rest as needed.
+Pick 4 moves: a push-up, a split squat, a table row and a glute bridge. Do 2 sets of each. Rest as needed.
 
 Stop 2 reps before you fail. Write your reps down. Add one next week.
 
-This home workout routine is a short bodyweight workout you can repeat. Start with 2 days a week, then build to 3 when ready.
+This home workout routine is a short bodyweight workout you can repeat. Start with 2 days a week, then build to 3 sets and 3 days when ready.
 
 #homeworkout #homeworkoutroutine #beginnerworkout #musclebuilding
 
@@ -102,20 +102,20 @@ This home workout routine is a short bodyweight workout you can repeat. Start wi
 - PASS - hook scores 50+: 81.4 STRONG (6 words)
 - PASS - hook lands inside 3s: 2.1s
 - PASS - no scene over 4s: longest 3.5s
-- PASS - length in range: 28.9s
-- PASS - length near target: 28.9s against a 30.0s target
+- PASS - length in range: 29.3s
+- PASS - length near target: 29.3s against a 30.0s target
 - PASS - voice guard clean: no forbidden claim in the script
 - PASS - no figure without a source: 0 figure(s), all in the calendar evidence
-- PASS - on-screen cards are 6 words or fewer: longest 5 words across 10 cards
+- PASS - on-screen cards are 6 words or fewer: longest 6 words across 10 cards
 - PASS - every scene has a camera direction: 10 scenes
-- PASS - every scene has a spoken line: 10 scenes, 82 words
+- PASS - every scene has a spoken line: 10 scenes, 83 words
 - PASS - scenes run in order: timecodes ascend
 - PASS - caption lints READY: VERDICT  READY
 
 ## Fact-check record
 
 - **Status:** pending
-- **Reviewed:** 2026-12-25
+- **Reviewed:** 2026-12-27
 - **Reviewer:** Freebuff editorial review; account owner must confirm before filming
 - **Note:** Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.
 
@@ -138,8 +138,8 @@ This home workout routine is a short bodyweight workout you can repeat. Start wi
   - Changed from 'Stop training 45 minutes. 15 is the program.' S4 only reports that 45.1% of new workouts are under 15 minutes. It does not say 45 minutes is wrong or that 15 minutes is enough for every goal.
 - **partly supported** - "Short on time? Try this 15 minute home workout." (spoken, caption). Source: S12, S4. Action: softened.
   - The draft no longer says '15 is the program', 'the whole program' or 'enough'. S12 offers a 15-minute circuit as a short-session option.
-- **partly supported** - "Pick 4 moves: push-up, split squat, table row, glute bridge. Do 2 rounds. Rest as needed." (spoken, caption). Source: S12, S13, NHS-STRENGTH. Action: softened.
-  - Changed from 3 rounds to 2 rounds and from a bag row to a table row. The exercise selection is a practical circuit design, not a fixed guideline. The amount matches the beginner start of 2 sets.
+- **partly supported** - "Pick 4 moves: push-up, split squat, table row, glute bridge. Do 2 sets of each. Rest as needed." (spoken, caption, on-screen). Source: S12, S13, NHS-STRENGTH. Action: softened.
+  - Changed from 3 rounds to 2 sets of each and from a bag row to a table row. The exercise selection is a practical circuit design, not a fixed guideline. Two sets matches the beginner start of 2 sets.
 - **supported** - "Stop two reps before you fail. Keep your form." (spoken, caption). Source: ACSM-2026, S13, NHS-STRENGTH. Action: keep.
   - ACSM supports about 2-3 reps in reserve; S13 says 2-3 reps before failure for beginners.
 - **supported** - "Write your reps down. Add one next week." (spoken, caption). Source: S13, ACSM-2026. Action: keep.
@@ -148,8 +148,8 @@ This home workout routine is a short bodyweight workout you can repeat. Start wi
   - Removed 'Your legs say it worked', which implied a guaranteed outcome.
 - **partly supported** - "This is a short session. Not a warm-up." (spoken). Source: S12. Action: softened.
   - Changed from 'This is the whole program. Not a warm-up.' The draft now calls it a short session, not a complete program for every goal.
-- **supported** - "Start with 2 days a week, then build to 3 when ready." (caption). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
-  - Changed from 'repeat three days a week.' S13 starts beginners at 2 sessions for 2-4 weeks before 3.
+- **supported** - "Start with 2 days a week, then build to 3 sets and 3 days when ready." (caption). Source: ACSM-2026, NHS-STRENGTH, S13. Action: softened.
+  - Changed from 'repeat three days a week.' S13 starts beginners at 2 sessions and 2 sets for 2-4 weeks before 3 sessions and 3 sets.
 - **not supported** - "No gym. No weights. No equipment workout. Just your floor." (old spoken and caption lines). Source: no source needed. Action: removed.
   - The old caption used a row with a bag while saying 'no equipment' and 'just your floor'. The draft now says 'No gym. No weights.' and uses a table row, so it does not claim no equipment.
 - **not supported** - "You don't need a longer workout. You need less sitting." (old spoken line). Source: no source needed. Action: removed.
@@ -158,4 +158,4 @@ This home workout routine is a short bodyweight workout you can repeat. Start wi
 ### Open checks before filming
 
 - Check the table is heavy and stable. Check the table row setup and form on camera.
-- Time two rounds on camera. Confirm the session fits the 15-minute label with rest included.
+- Time two sets of each move on camera. Confirm the session fits the 15-minute label with rest included.

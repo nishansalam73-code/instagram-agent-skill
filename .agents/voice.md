@@ -98,8 +98,9 @@ and ask me for the real one.
 - **My keyword CTA, if I use one:** PLAN. One word, sayable out loud, said in the
   video as well as written in the caption.
 - **What the keyword sends them:** the 4-move starter routine: push-up, split
-  squat, row with a bag, glute bridge. 3 sets of each, stop 2 reps before you
-  fail, add 1 rep a week.
+  squat, table row, glute bridge. Start with 2 sets of each and 2 days a week.
+  Stop 2 reps before you fail. Add 1 rep a week. Build gradually to 3 sets and
+  3 days when ready.
 - **Where my link goes:** nowhere. No link in captions. The routine goes out by
   DM.
 

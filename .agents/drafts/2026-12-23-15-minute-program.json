@@ -21,7 +21,7 @@
   "fact_check_record": {
     "idea_id": 10,
     "status": "pending",
-    "reviewed": "2026-12-25",
+    "reviewed": "2026-12-27",
     "reviewer": "Freebuff editorial review; account owner must confirm before filming",
     "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
     "sources": [
@@ -90,8 +90,8 @@
         "note": "The draft no longer says '15 is the program', 'the whole program' or 'enough'. S12 offers a 15-minute circuit as a short-session option."
       },
       {
-        "claim": "Pick 4 moves: push-up, split squat, table row, glute bridge. Do 2 rounds. Rest as needed.",
-        "where": "spoken, caption",
+        "claim": "Pick 4 moves: push-up, split squat, table row, glute bridge. Do 2 sets of each. Rest as needed.",
+        "where": "spoken, caption, on-screen",
         "verdict": "partly supported",
         "sources": [
           "S12",
@@ -99,7 +99,7 @@
           "NHS-STRENGTH"
         ],
         "action": "softened",
-        "note": "Changed from 3 rounds to 2 rounds and from a bag row to a table row. The exercise selection is a practical circuit design, not a fixed guideline. The amount matches the beginner start of 2 sets."
+        "note": "Changed from 3 rounds to 2 sets of each and from a bag row to a table row. The exercise selection is a practical circuit design, not a fixed guideline. Two sets matches the beginner start of 2 sets."
       },
       {
         "claim": "Stop two reps before you fail. Keep your form.",
@@ -143,7 +143,7 @@
         "note": "Changed from 'This is the whole program. Not a warm-up.' The draft now calls it a short session, not a complete program for every goal."
       },
       {
-        "claim": "Start with 2 days a week, then build to 3 when ready.",
+        "claim": "Start with 2 days a week, then build to 3 sets and 3 days when ready.",
         "where": "caption",
         "verdict": "supported",
         "sources": [
@@ -152,7 +152,7 @@
           "S13"
         ],
         "action": "softened",
-        "note": "Changed from 'repeat three days a week.' S13 starts beginners at 2 sessions for 2-4 weeks before 3."
+        "note": "Changed from 'repeat three days a week.' S13 starts beginners at 2 sessions and 2 sets for 2-4 weeks before 3 sessions and 3 sets."
       },
       {
         "claim": "No gym. No weights. No equipment workout. Just your floor.",
@@ -173,7 +173,7 @@
     ],
     "open_checks": [
       "Check the table is heavy and stable. Check the table row setup and form on camera.",
-      "Time two rounds on camera. Confirm the session fits the 15-minute label with rest included."
+      "Time two sets of each move on camera. Confirm the session fits the 15-minute label with rest included."
     ]
   },
   "edit_notes": [
@@ -205,9 +205,9 @@
     },
     {
       "camera": "Wide floor shot, full body in frame. The timer stays visible on the phone.",
-      "action": "Move through the first two moves at normal pace, then pause on the cut.",
-      "spoken": "Do two rounds. Rest, then go again.",
-      "on_screen": "2 ROUNDS, REST AS NEEDED"
+      "action": "Show one set of the first two moves, then pause on the cut.",
+      "spoken": "Do two sets of each. Rest as needed.",
+      "on_screen": "2 SETS EACH, REST AS NEEDED"
     },
     {
       "camera": "Low angle on the floor, face and hands in frame.",

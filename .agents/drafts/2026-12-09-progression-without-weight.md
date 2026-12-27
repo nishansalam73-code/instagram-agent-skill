@@ -7,7 +7,7 @@
 - **On screen:** NO WEIGHTS? GET HARDER
 - **Length:** 28.22s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Save it for your next session
-- **Evidence:** S12: three progression levers (volume, leverage, tempo), 11 Sep 2026. S4: strength is 30.3% of new workouts and 'make progression easier to understand' is named as the opportunity (Hyperhuman, 2 Sep 2026).
+- **Evidence:** ACSM-2026: progression needs a gradual increase in the training stimulus; effort can be near failure or about 2-3 reps in reserve (Apr 2026). TEMPO-2021: tempo should be controlled; a slower lowering may be favourable, but no single tempo is best (27 May 2021). S12: progression options include tempo and leverage; later weeks slow the lowering to 3-4 seconds (The Workout Mag, 11 Sep 2026; secondary summary). S13: start with 2 sets and build to 3 after 2-4 weeks (Trainera, 20 Nov 2026; secondary summary). The 3-second lowering is a cue, not a fixed rule.
 
 ## Scene by scene
 

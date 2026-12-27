@@ -21,7 +21,7 @@
   "fact_check_record": {
     "idea_id": 6,
     "status": "pending",
-    "reviewed": "2026-12-25",
+    "reviewed": "2026-12-27",
     "reviewer": "Freebuff editorial review; account owner must confirm before filming",
     "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
     "sources": [
@@ -104,15 +104,15 @@
         "note": "Value statements, not health claims. Changed 'honest version' to 'real work' to avoid suggesting moral superiority."
       },
       {
-        "claim": "Push-ups. Split squats. Sturdy table rows.",
-        "where": "spoken, caption",
+        "claim": "Push-ups. Split squats. Table rows. Glute bridges.",
+        "where": "spoken, caption, on-screen",
         "verdict": "supported",
         "sources": [
           "S13",
           "ACSM-2026"
         ],
         "action": "softened",
-        "note": "Changed from rows with a bag to table rows. S13 lists table rows for back and biceps. The routine trains several major muscle groups."
+        "note": "Uses the starter routine's four moves. Changed from rows with a bag to table rows. S13 lists table rows for back and biceps. Check the table is stable on camera."
       },
       {
         "claim": "Start with two sets. Stop two reps before you fail.",
@@ -127,7 +127,7 @@
         "note": "Changed from 'Three hard sets.' S13 starts beginners at 2 sets; ACSM supports about 2-3 reps in reserve; NHS supports at least 2 sets."
       },
       {
-        "claim": "Start with 2 days a week, then build to 3 when ready.",
+        "claim": "Start with 2 days a week, then build to 3 sets and 3 days when ready.",
         "where": "caption",
         "verdict": "supported",
         "sources": [
@@ -136,7 +136,7 @@
           "S13"
         ],
         "action": "keep",
-        "note": "S13 starts beginners at 2 sessions for 2-4 weeks before 3; ACSM and NHS recommend at least 2 days a week."
+        "note": "S13 starts beginners at 2 sessions and 2 sets for 2-4 weeks before 3 sessions and 3 sets; ACSM and NHS recommend at least 2 days a week."
       },
       {
         "claim": "No machine counts here. Write your reps down.",
@@ -195,9 +195,9 @@
     },
     {
       "camera": "Wide floor shot, full body in frame, same room.",
-      "action": "One push-up, one split squat, one table row. Cut between them.",
-      "spoken": "Push-ups. Split squats. Sturdy table rows.",
-      "on_screen": "PUSH. SQUAT. ROW."
+      "action": "One push-up, one split squat, one table row, one glute bridge. Cut between them.",
+      "spoken": "Push-ups. Split squats. Table rows. Glute bridges.",
+      "on_screen": "PUSH. SQUAT. ROW. BRIDGE."
     },
     {
       "camera": "Low angle on the floor, start a push-up and hold at the bottom.",

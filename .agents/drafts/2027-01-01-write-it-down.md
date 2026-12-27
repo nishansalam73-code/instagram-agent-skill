@@ -6,7 +6,7 @@
 - **On screen:** WRITE IT DOWN
 - **Length:** 27.52s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Follow for the next one - no equipment, no gym
-- **Evidence:** S13: 'write down every set, because you cannot progress what you do not track', 20 Nov 2026.
+- **Evidence:** S13: write down every set; add 1-2 reps per set each week; beginners start with 2 sets and 2-3 reps before failure, then build to 3 sets (Trainera, 20 Nov 2026; secondary summary). ACSM-2026 and NHS-STRENGTH: gradual progression; at least 2 sets, and 3 sets can give more benefit (Apr and Jul 2026). S13 does not prove that tracking is the only way to progress.
 
 ## Scene by scene
 

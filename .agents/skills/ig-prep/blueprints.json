@@ -186,8 +186,8 @@
       "caption_paragraphs": [
         "Follow for the next one. No gym. No weights.",
         "Start with 2 days a week for a home workout that fits your week.",
-        "Do two full-body sessions: Monday and Thursday. Pick 4 moves: a push-up, a split squat, a row and a glute bridge.",
-        "Start with 2 sets each. Stop 2 reps before you fail. After 2 to 4 weeks, build to 3 sets and add one rep.",
+        "Do two full-body sessions: Monday and Thursday. Pick 4 moves: a push-up, a split squat, a table row and a glute bridge.",
+        "Start with 2 sets each. Stop 2 reps before you fail. After 2 to 4 weeks, build to 3 sets and 3 days and add one rep.",
         "Twice a week is a good beginner workout to repeat. A plan you can keep beats one you drop."
       ],
       "scenes": [
@@ -207,7 +207,7 @@
         {
           "camera": "MCU, count moves on four fingers.",
           "action": "Count four moves on four fingers, one finger per move.",
-          "spoken": "Pick four moves. Push, squat, row, bridge.",
+          "spoken": "Pick four moves. Push-up, split squat, table row, bridge.",
           "on_screen": "PICK 4 MOVES"
         },
         {
@@ -354,9 +354,9 @@
       "caption_paragraphs": [
         "Follow for the next one. No gym. No weights.",
         "Short on time? Try this 15 minute home workout.",
-        "Pick 4 moves: a push-up, a split squat, a table row and a glute bridge. Do 2 rounds. Rest as needed.",
+        "Pick 4 moves: a push-up, a split squat, a table row and a glute bridge. Do 2 sets of each. Rest as needed.",
         "Stop 2 reps before you fail. Write your reps down. Add one next week.",
-        "This home workout routine is a short bodyweight workout you can repeat. Start with 2 days a week, then build to 3 when ready."
+        "This home workout routine is a short bodyweight workout you can repeat. Start with 2 days a week, then build to 3 sets and 3 days when ready."
       ],
       "scenes": [
         {
@@ -380,9 +380,9 @@
         },
         {
           "camera": "Wide floor shot, full body in frame. The timer stays visible on the phone.",
-          "action": "Move through the first two moves at normal pace, then pause on the cut.",
-          "spoken": "Do two rounds. Rest, then go again.",
-          "on_screen": "2 ROUNDS, REST AS NEEDED"
+          "action": "Show one set of the first two moves, then pause on the cut.",
+          "spoken": "Do two sets of each. Rest as needed.",
+          "on_screen": "2 SETS EACH, REST AS NEEDED"
         },
         {
           "camera": "Low angle on the floor, face and hands in frame.",
@@ -522,9 +522,9 @@
       "caption_paragraphs": [
         "Save this for your next session.",
         "Home training is not the easy option. Every excuse sits in your room. Start with 2 sets each.",
-        "Push-ups, split squats and table rows. Stop 2 reps before you fail. Write your reps down.",
+        "Push-ups, split squats, table rows and glute bridges. Stop 2 reps before you fail. Write your reps down.",
         "That's a beginner workout at home. This home workout has no rack, no crowd, no machine counting reps.",
-        "Home training is real work. Start with 2 days a week, then build to 3 when ready."
+        "Home training is real work. Start with 2 days a week, then build to 3 sets and 3 days when ready."
       ],
       "scenes": [
         {
@@ -560,9 +560,9 @@
         },
         {
           "camera": "Wide floor shot, full body in frame, same room.",
-          "action": "One push-up, one split squat, one table row. Cut between them.",
-          "spoken": "Push-ups. Split squats. Sturdy table rows.",
-          "on_screen": "PUSH. SQUAT. ROW."
+          "action": "One push-up, one split squat, one table row, one glute bridge. Cut between them.",
+          "spoken": "Push-ups. Split squats. Table rows. Glute bridges.",
+          "on_screen": "PUSH. SQUAT. ROW. BRIDGE."
         },
         {
           "camera": "Low angle on the floor, start a push-up and hold at the bottom.",
@@ -774,9 +774,9 @@
       "caption_paragraphs": [
         "Comment PLAN and I'll send you the 4-move starter routine by DM.",
         "Walking is good, but it is not strength training for your legs. Add some resistance for stronger legs.",
-        "Use this leg workout at home: squats, split squats and glute bridges. Start with 2 sets each. Stop 2 reps before you fail.",
-        "Add push-ups and sturdy table rows. Start with 2 days a week, then build to 3 when ready.",
-        "Walking stays. Add a home workout for your legs, not just more steps."
+        "Use this home leg workout: push-ups, split squats, table rows and glute bridges. Start with 2 sets each. Stop 2 reps before you fail.",
+        "Rows work your back. Glute bridges work your legs. Start with 2 days a week, then build to 3 sets and 3 days when ready.",
+        "Walking stays. Add this home workout, not just more steps."
       ],
       "scenes": [
         {
@@ -800,9 +800,9 @@
         },
         {
           "camera": "Low angle on the floor, face and legs in frame.",
-          "action": "One squat, one split squat, one glute bridge. Cut between them.",
-          "spoken": "Squats. Split squats. Glute bridges. All doable at home.",
-          "on_screen": "SQUAT. SPLIT SQUAT. BRIDGE."
+          "action": "One push-up, one split squat, one table row, one glute bridge. Cut between them.",
+          "spoken": "Push-ups. Split squats. Table rows. Glute bridges.",
+          "on_screen": "PUSH-UP. SPLIT SQUAT. ROW. BRIDGE."
         },
         {
           "camera": "Low angle on the floor, start a squat and hold at the bottom.",
@@ -811,15 +811,15 @@
           "on_screen": "START WITH 2 SETS"
         },
         {
-          "camera": "Wide floor shot, push-up position, full body in frame.",
-          "action": "One push-up, then one table row. Cut between them.",
-          "spoken": "Add push-ups and sturdy table rows.",
-          "on_screen": "PUSH-UPS AND ROWS"
+          "camera": "Wide floor shot, full body in frame, sturdy table beside you.",
+          "action": "One table row, then one glute bridge on the floor. Cut between them.",
+          "spoken": "Rows work your back. Glute bridges work your legs.",
+          "on_screen": "ROWS AND GLUTE BRIDGES"
         },
         {
           "camera": "MCU, sitting on the floor, calendar taped to the wall behind you.",
-          "action": "Point at two days on the calendar, then one more.",
-          "spoken": "Start with two days a week. Build to three.",
+          "action": "Point at two days on the calendar, then three.",
+          "spoken": "Start with two days. Build to three sets and three days.",
           "on_screen": "START WITH 2 DAYS"
         },
         {

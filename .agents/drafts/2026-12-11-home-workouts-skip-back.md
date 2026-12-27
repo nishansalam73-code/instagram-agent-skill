@@ -7,7 +7,7 @@
 - **On screen:** DON'T SKIP YOUR BACK
 - **Length:** 29.28s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Send it to someone training at home with nothing
-- **Evidence:** S11: beginner routines requested as push/pull/legs and most at-home answers list push-ups and squats only (r/CalisthenicsBeginners, 21 Aug 2026). S13: row variations with a bag named for home beginners, 20 Nov 2026.
+- **Evidence:** S11: one beginner post asks for a push/pull/legs routine and says most pull progressions assume a bar (r/CalisthenicsBeginners, 21 Aug 2026; single post, not population data). S12: rows work the upper back and biceps (The Workout Mag, 11 Sep 2026; secondary summary). S13: table rows train the back and biceps; train each muscle at least twice a week; use a solid, heavy table (Trainera, 20 Nov 2026; secondary summary). ACSM-2026 and NHS-STRENGTH: train all major muscle groups at least 2 days a week, with at least 2 sets and effort near 2-3 reps in reserve (Apr and Jul 2026).
 
 ## Scene by scene
 

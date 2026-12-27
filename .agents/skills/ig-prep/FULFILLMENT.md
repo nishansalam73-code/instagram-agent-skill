@@ -19,14 +19,11 @@ the official Instagram app.
    script and caption to a CTA with no delivery promise, for example:
    `Comment PLAN if you want the 4-move starter routine.`
    Then re-run `ig-script/script.py` and `ig-caption/caption.py`.
-4. Use this corrected beginner-safe routine text until the owner approves an
-   update to `../voice.md`:
-   push-up, split squat, table row, glute bridge. Start with 2 sets of each,
-   stop 2 reps before you fail, and add 1 rep a week. Start with 2 days a week;
-   build to 3 when ready. Stop if something hurts.
-   The older `../voice.md` line says 3 sets of each and a row with a bag. Do not
-   send the older wording: it conflicts with the beginner start in S12/S13 and
-   the table-row setup in the corrected drafts.
+4. Use this beginner-safe routine text, matched to `../../voice.md`:
+   push-up, split squat, table row, glute bridge. Start with 2 sets of each and
+   2 days a week. Stop 2 reps before you fail. Add 1 rep a week. Build
+   gradually to 3 sets and 3 days when ready. Use a sturdy, heavy table for the
+   table row. Stop if something hurts.
    Keep the PLAN DM promise only in drafts that are dated today or upcoming and
    can be staffed. The overdue #4 draft now asks for a comment without promising
    a DM. Check this before each post.
@@ -39,9 +36,10 @@ the official Instagram app.
 3. For each person, send one manual DM from the official app. Suggested text:
 
    > Here is the 4-move starter routine: push-up, split squat, table row,
-   > glute bridge. Start with 2 sets of each. Stop 2 reps before you fail. Add
-   > 1 rep a week. Start with 2 days a week and build to 3 when ready. Stop if
-   > something hurts.
+   > glute bridge. Start with 2 sets of each and 2 days a week. Stop 2 reps
+   > before you fail. Add 1 rep a week. Build gradually to 3 sets and 3 days
+   > when ready. Use a sturdy, heavy table for the table row. Stop if something
+   > hurts.
 
 4. After the DM is sent, you may reply to the comment once: `Sent to your DMs.`
    Do not reply that it was sent before it was actually sent.

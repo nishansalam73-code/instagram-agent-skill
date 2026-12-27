@@ -7,7 +7,7 @@
 - **On screen:** IF REP 8 FEELS EASY
 - **Length:** 29.64s across 10 scenes at 170 wpm (voice.md pace)
 - **CTA:** Comment PLAN - the 4-move starter routine by DM
-- **Evidence:** S12: aim for 2-3 reps in reserve, so the last rep should be slower and messier. S7: fact-led tips reached 3.79x usual views against 0.91x for the guilt-trip opener (Blossom, 30 Nov 2026).
+- **Evidence:** ACSM-2026: effort can be near failure or about 2-3 reps in reserve; training to failure is not required (Apr 2026). TEMPO-2021: tempo should be controlled; a slower lowering may be favourable, but no single tempo is best (27 May 2021). S13: beginners stop 2-3 reps before failure; add 1-2 reps a set each week; write down every set (Trainera, 20 Nov 2026; secondary summary). S7: fact-led openings reached 3.79x usual views against 0.91x for guilt-trip openings (Blossom, 30 Nov 2026; reach data only, not a health claim). The rep-8 cue is a practical example, not a fixed rule.
 
 ## Scene by scene
 
