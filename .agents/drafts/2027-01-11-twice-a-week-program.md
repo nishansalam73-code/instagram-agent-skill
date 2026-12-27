@@ -1,4 +1,4 @@
-# Reel script - 2026-12-14 19:30 - #3 Twice a week is a real program
+# Reel script - 2027-01-11 19:30 - #3 Twice a week is a real program
 
 - **Idea:** #3 Twice a week is a real program (consistency)
 - **Formula:** #20 Permission
@@ -94,7 +94,7 @@ Twice a week is a good beginner workout to repeat. A plan you can keep beats one
 
 ## Checks
 
-- PASS - day is in the calendar: 2026-12-14 REEL #3
+- PASS - day is in the calendar: 2027-01-11 REEL #3
 - PASS - same idea and formula as the calendar: #3 #20 Permission
 - PASS - CTA matches the calendar: Follow for the next one - no gym, no weights
 - PASS - one ask only: follow in the spoken script

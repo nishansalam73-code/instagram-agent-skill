@@ -1,4 +1,4 @@
-# Reel script - 2026-12-16 19:30 - #4 If rep 8 feels easy, do two more
+# Reel script - 2027-01-13 19:30 - #4 If rep 8 feels easy, do two more
 
 - **Idea:** #4 If rep 8 feels easy, do two more (effort)
 - **Formula:** #10 If This, Then Watch
@@ -94,7 +94,7 @@ Keep the last reps controlled on a hard set. That is how to make a home workout 
 
 ## Checks
 
-- PASS - day is in the calendar: 2026-12-16 REEL #4
+- PASS - day is in the calendar: 2027-01-13 REEL #4
 - PASS - same idea and formula as the calendar: #4 #10 If This, Then Watch
 - PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine
 - PASS - one ask only: comment a keyword in the spoken script

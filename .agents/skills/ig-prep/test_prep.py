@@ -32,12 +32,12 @@ class PrepTests(unittest.TestCase):
 
     def args(self, *extra):
         return ["--plan", str(PLAN), "--out-dir", str(self.tmp / "drafts"),
-                "--scripts-dir", str(SCRIPTS), "--today", "2026-12-25", *extra]
+                "--scripts-dir", str(SCRIPTS), "--today", "2027-01-13", *extra]
 
     def test_generate_all_writes_ten_drafts_and_skips_finished(self):
         code, out, err = run_prep(self.args("--all"))
         self.assertEqual(code, 0, err)
-        self.assertIn("10 written (5 overdue, 1 today, 4 upcoming), 3 skipped, 0 error(s)", out)
+        self.assertIn("10 written (7 overdue, 1 today, 2 upcoming), 3 skipped, 0 error(s)", out)
         self.assertIn("OVERDUE", out)
         self.assertIn("FACT_CHECK.md", out)
         drafts = sorted((self.tmp / "drafts").glob("*.json"))
@@ -46,7 +46,8 @@ class PrepTests(unittest.TestCase):
         self.assertNotIn("2026-12-07", dates)
         self.assertNotIn("2026-12-18", dates)
         self.assertNotIn("2026-12-21", dates)
-        self.assertIn("2026-12-23", dates)
+        self.assertIn("2027-01-15", dates)
+        self.assertNotIn("2026-12-23", dates)
         for path in drafts:
             data = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(path.name[:10], data["date"])
@@ -232,31 +233,31 @@ class PrepTests(unittest.TestCase):
                 self.assertEqual(poll, expected_poll, f"#{idea_id} story poll")
 
     def test_second_run_skips_existing_drafts(self):
-        self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)
-        draft = self.tmp / "drafts" / "2026-12-23-15-minute-program.json"
+        self.assertEqual(run_prep(self.args("--date", "2027-01-15"))[0], 0)
+        draft = self.tmp / "drafts" / "2027-01-15-15-minute-program.json"
         before = draft.read_text(encoding="utf-8")
-        code, out, _ = run_prep(self.args("--date", "2026-12-23"))
+        code, out, _ = run_prep(self.args("--date", "2027-01-15"))
         self.assertEqual(code, 0)
         self.assertIn("SKIP", out)
         self.assertIn("0 written (0 overdue, 0 today, 0 upcoming), 1 skipped", out)
         self.assertEqual(draft.read_text(encoding="utf-8"), before)
 
     def test_force_refreshes_draft_but_never_finished_script(self):
-        self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)
-        draft = self.tmp / "drafts" / "2026-12-23-15-minute-program.json"
+        self.assertEqual(run_prep(self.args("--date", "2027-01-15"))[0], 0)
+        draft = self.tmp / "drafts" / "2027-01-15-15-minute-program.json"
         draft.write_text("broken", encoding="utf-8")
-        code, out, _ = run_prep(self.args("--date", "2026-12-23", "--force"))
+        code, out, _ = run_prep(self.args("--date", "2027-01-15", "--force"))
         self.assertEqual(code, 0)
         self.assertIn("DRAFT", out)
-        self.assertEqual(json.loads(draft.read_text(encoding="utf-8"))["date"], "2026-12-23")
+        self.assertEqual(json.loads(draft.read_text(encoding="utf-8"))["date"], "2027-01-15")
 
         scripts = self.tmp / "scripts"
         scripts.mkdir()
-        finished = scripts / "2026-12-23-existing.json"
+        finished = scripts / "2027-01-15-existing.json"
         finished.write_text("{\"finished\": true}\n", encoding="utf-8")
         code, out, err = run_prep([
             "--plan", str(PLAN), "--out-dir", str(self.tmp / "force-drafts"),
-            "--scripts-dir", str(scripts), "--date", "2026-12-23", "--force"])
+            "--scripts-dir", str(scripts), "--date", "2027-01-15", "--force"])
         self.assertEqual(code, 0, err)
         self.assertIn("finished script exists", out)
         self.assertEqual(finished.read_text(encoding="utf-8"), "{\"finished\": true}\n")
@@ -265,28 +266,28 @@ class PrepTests(unittest.TestCase):
     def test_draft_output_cannot_be_scripts_folder(self):
         code, _, err = run_prep([
             "--plan", str(PLAN), "--out-dir", str(SCRIPTS),
-            "--scripts-dir", str(SCRIPTS), "--date", "2026-12-23"])
+            "--scripts-dir", str(SCRIPTS), "--date", "2027-01-15"])
         self.assertEqual(code, 2)
         self.assertIn("must not be the scripts folder", err)
 
     def test_check_passes_generated_and_fails_corrupted_draft(self):
-        self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)
-        code, out, _ = run_prep(self.args("--check", "--date", "2026-12-23"))
+        self.assertEqual(run_prep(self.args("--date", "2027-01-15"))[0], 0)
+        code, out, _ = run_prep(self.args("--check", "--date", "2027-01-15"))
         self.assertEqual(code, 0)
-        self.assertIn("PASS    [OVERDUE] 2026-12-23", out)
+        self.assertIn("PASS    [UPCOMING] 2027-01-15", out)
         self.assertIn("FACT_CHECK.md", out)
-        caption = self.tmp / "drafts" / "2026-12-23-15-minute-program.caption.txt"
+        caption = self.tmp / "drafts" / "2027-01-15-15-minute-program.caption.txt"
         caption.write_text("Hello there.\n", encoding="utf-8")
-        code, out, _ = run_prep(self.args("--check", "--date", "2026-12-23"))
+        code, out, _ = run_prep(self.args("--check", "--date", "2027-01-15"))
         self.assertEqual(code, 1)
-        self.assertIn("FAIL    [OVERDUE] 2026-12-23", out)
+        self.assertIn("FAIL    [UPCOMING] 2027-01-15", out)
 
     def test_bad_blueprint_fails_before_writing(self):
         data = json.loads(prep.DEFAULT_BLUEPRINTS.read_text(encoding="utf-8"))
         data["drafts"]["10"]["scenes"][1]["spoken"] += " 99% of people quit."
         bad = self.tmp / "bad-blueprints.json"
         bad.write_text(json.dumps(data), encoding="utf-8")
-        code, _, err = run_prep(self.args("--date", "2026-12-23", "--blueprints", str(bad)))
+        code, _, err = run_prep(self.args("--date", "2027-01-15", "--blueprints", str(bad)))
         self.assertEqual(code, 1)
         self.assertIn("failed validation", err)
         self.assertFalse(list((self.tmp / "drafts").glob("*")))
@@ -294,7 +295,7 @@ class PrepTests(unittest.TestCase):
     def test_missing_blueprint_and_bad_arguments_are_clean_errors(self):
         empty = self.tmp / "empty-blueprints.json"
         empty.write_text("{\"drafts\": {}}", encoding="utf-8")
-        code, _, err = run_prep(self.args("--date", "2026-12-23", "--blueprints", str(empty)))
+        code, _, err = run_prep(self.args("--date", "2027-01-15", "--blueprints", str(empty)))
         self.assertEqual(code, 1)
         self.assertIn("no blueprint", err)
         self.assertFalse(list((self.tmp / "drafts").glob("*")))
@@ -314,15 +315,15 @@ class PrepTests(unittest.TestCase):
         self.assertEqual(run_prep(self.args("--all"))[0], 0)
         code, out, _ = run_prep(self.args("--list"))
         self.assertEqual(code, 0)
-        self.assertIn("WARNING: 5 Reel day(s) are overdue and not finished", out)
+        self.assertIn("WARNING: 7 Reel day(s) are overdue and not finished", out)
         self.assertIn("not upcoming", out)
-        self.assertIn("drafts: 5 overdue, 1 today, 4 upcoming", out)
-        lines = {line.split()[0]: line for line in out.splitlines() if line[:4] == "2026"}
-        self.assertIn("OVERDUE", lines["2026-12-09"])
-        self.assertIn("draft", lines["2026-12-09"])
-        self.assertIn("TODAY", lines["2026-12-25"])
-        self.assertIn("UPCOMING", lines["2026-12-28"])
-        self.assertIn("draft", lines["2026-12-28"])
+        self.assertIn("drafts: 7 overdue, 1 today, 2 upcoming", out)
+        lines = {line.split()[0]: line for line in out.splitlines() if line[:4] in ("2026", "2027")}
+        self.assertIn("OVERDUE", lines["2027-01-11"])
+        self.assertIn("draft", lines["2027-01-11"])
+        self.assertIn("TODAY", lines["2027-01-13"])
+        self.assertIn("UPCOMING", lines["2027-01-15"])
+        self.assertIn("draft", lines["2027-01-15"])
 
         code, future_out, _ = run_prep([
             "--plan", str(PLAN), "--out-dir", str(self.tmp / "drafts"),
@@ -332,20 +333,20 @@ class PrepTests(unittest.TestCase):
         self.assertIn("0 overdue, 0 today, 10 upcoming", future_out)
 
     def test_generate_warns_for_overdue_date_and_keeps_draft(self):
-        code, out, err = run_prep(self.args("--date", "2026-12-09"))
+        code, out, err = run_prep(self.args("--date", "2027-01-06"))
         self.assertEqual(code, 0, err)
-        self.assertIn("WARNING 2026-12-09 #2", out)
+        self.assertIn("WARNING 2027-01-06 #2", out)
         self.assertIn("date is overdue", out)
         self.assertIn("DRAFT   [OVERDUE]", out)
-        draft = self.tmp / "drafts" / "2026-12-09-progression-without-weight.json"
+        draft = self.tmp / "drafts" / "2027-01-06-progression-without-weight.json"
         self.assertTrue(draft.exists())
         data = json.loads(draft.read_text(encoding="utf-8"))
         self.assertTrue(data["draft"])
         self.assertEqual(data["fact_check"], "pending")
         before = draft.read_text(encoding="utf-8")
-        code, out, _ = run_prep(self.args("--date", "2026-12-09"))
+        code, out, _ = run_prep(self.args("--date", "2027-01-06"))
         self.assertEqual(code, 0)
-        self.assertIn("WARNING 2026-12-09 #2", out)
+        self.assertIn("WARNING 2027-01-06 #2", out)
         self.assertIn("SKIP    [OVERDUE]", out)
         self.assertEqual(draft.read_text(encoding="utf-8"), before)
 
@@ -353,16 +354,16 @@ class PrepTests(unittest.TestCase):
         self.assertEqual(run_prep(self.args("--all"))[0], 0)
         code, out, _ = run_prep(self.args("--all", "--check"))
         self.assertEqual(code, 0)
-        self.assertIn("checked 10 draft(s): 5 overdue, 1 today, 4 upcoming, 0 failure(s)", out)
-        self.assertIn("WARNING: 5 checked draft(s) are overdue", out)
+        self.assertIn("checked 10 draft(s): 7 overdue, 1 today, 2 upcoming, 0 failure(s)", out)
+        self.assertIn("WARNING: 7 checked draft(s) are overdue", out)
         self.assertEqual(len(list((self.tmp / "drafts").glob("*.json"))), 10)
 
     def test_dm_promise_note_and_manual_fulfilment_checklist(self):
         synthetic = {"scenes": [{"spoken": "Comment PLAN and I'll send the four-move starter."}]}
         self.assertTrue(prep.dm_promise_in(synthetic, ""))
         self.assertTrue(prep.dm_promise_in({}, "Comment PLAN and I'll send it by DM."))
-        self.assertEqual(run_prep(self.args("--date", "2026-12-25"))[0], 0)
-        code, out, _ = run_prep(self.args("--check", "--date", "2026-12-25"))
+        self.assertEqual(run_prep(self.args("--date", "2027-01-18"))[0], 0)
+        code, out, _ = run_prep(self.args("--check", "--date", "2027-01-18"))
         self.assertEqual(code, 0)
         self.assertNotIn("promise a manual DM", out)
         self.assertIn("FACT_CHECK.md", out)
@@ -382,9 +383,9 @@ class PrepTests(unittest.TestCase):
         self.assertIn("--today must be YYYY-MM-DD", err)
 
     def test_scheduling_reads_only_the_scripts_folder(self):
-        self.assertEqual(run_prep(self.args("--date", "2026-12-23"))[0], 0)
+        self.assertEqual(run_prep(self.args("--date", "2027-01-15"))[0], 0)
         draft_dir = self.tmp / "drafts"
-        draft_json = draft_dir / "2026-12-23-15-minute-program.json"
+        draft_json = draft_dir / "2027-01-15-15-minute-program.json"
         scripts = self.tmp / "scripts"
         scripts.mkdir()
         videos = self.tmp / "videos"
@@ -396,7 +397,7 @@ class PrepTests(unittest.TestCase):
         state, counts = pub_schedule.build_schedule(
             str(PLAN), str(scripts), str(videos), {}, {})
         self.assertEqual(counts["total"], 13)
-        item = next(i for i in state["items"] if i["date"] == "2026-12-23")
+        item = next(i for i in state["items"] if i["date"] == "2027-01-15")
         self.assertIsNone(item["script"])
         self.assertIsNone(item["caption"])
 
@@ -406,7 +407,7 @@ class PrepTests(unittest.TestCase):
             shutil.copy(src, scripts / src.name)
         state, _ = pub_schedule.build_schedule(
             str(PLAN), str(scripts), str(videos), {}, {})
-        item = next(i for i in state["items"] if i["date"] == "2026-12-23")
+        item = next(i for i in state["items"] if i["date"] == "2027-01-15")
         self.assertTrue(item["script"].endswith(".md"))
         self.assertTrue(item["caption"].endswith(".caption.txt"))
 

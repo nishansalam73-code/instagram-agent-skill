@@ -1,4 +1,4 @@
-# Reel script - 2026-12-25 19:30 - #5 Squats got easy? Try a harder variation
+# Reel script - 2027-01-18 19:30 - #5 Squats got easy? Try a harder variation
 
 - **Idea:** #5 Squats got easy? Try a harder variation (progression)
 - **Formula:** #12 The Objection
@@ -94,7 +94,7 @@ Easy squats may mean your leg workout needs a progression. Add it to your home w
 
 ## Checks
 
-- PASS - day is in the calendar: 2026-12-25 REEL #5
+- PASS - day is in the calendar: 2027-01-18 REEL #5
 - PASS - same idea and formula as the calendar: #5 #12 The Objection
 - PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine
 - PASS - one ask only: comment a keyword in the spoken script

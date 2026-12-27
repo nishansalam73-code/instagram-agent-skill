@@ -1,4 +1,4 @@
-# Reel script - 2026-12-09 19:30 - #2 Progression without adding weight
+# Reel script - 2027-01-06 19:30 - #2 Progression without adding weight
 
 - **Idea:** #2 Progression without adding weight (progression)
 - **Formula:** #7 Wrong Way, Right Way
@@ -94,7 +94,7 @@ After a few weeks, build to 3 sets. Write down what happened.
 
 ## Checks
 
-- PASS - day is in the calendar: 2026-12-09 REEL #2
+- PASS - day is in the calendar: 2027-01-06 REEL #2
 - PASS - same idea and formula as the calendar: #2 #7 Wrong Way, Right Way
 - PASS - CTA matches the calendar: Save it for your next session
 - PASS - one ask only: save this in the spoken script

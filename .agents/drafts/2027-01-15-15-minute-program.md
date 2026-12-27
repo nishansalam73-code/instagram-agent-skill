@@ -1,4 +1,4 @@
-# Reel script - 2026-12-23 19:30 - #10 Try a 15-minute home workout
+# Reel script - 2027-01-15 19:30 - #10 Try a 15-minute home workout
 
 - **Idea:** #10 Try a 15-minute home workout (time)
 - **Formula:** #2 Negative Command
@@ -94,7 +94,7 @@ This home workout routine is a short bodyweight workout you can repeat. Start wi
 
 ## Checks
 
-- PASS - day is in the calendar: 2026-12-23 REEL #10
+- PASS - day is in the calendar: 2027-01-15 REEL #10
 - PASS - same idea and formula as the calendar: #10 #2 Negative Command
 - PASS - CTA matches the calendar: Follow for the next one - no gym, no weights
 - PASS - one ask only: follow in the spoken script

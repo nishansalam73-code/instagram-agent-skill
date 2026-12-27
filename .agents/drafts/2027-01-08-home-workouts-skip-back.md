@@ -1,4 +1,4 @@
-# Reel script - 2026-12-11 19:30 - #15 Don't let your home workout skip your back
+# Reel script - 2027-01-08 19:30 - #15 Don't let your home workout skip your back
 
 - **Idea:** #15 Don't let your home workout skip your back (imbalance)
 - **Formula:** #3 Nobody Tells You
@@ -94,7 +94,7 @@ Back work balances your push-ups and squats. Add one rep next week.
 
 ## Checks
 
-- PASS - day is in the calendar: 2026-12-11 REEL #15
+- PASS - day is in the calendar: 2027-01-08 REEL #15
 - PASS - same idea and formula as the calendar: #15 #3 Nobody Tells You
 - PASS - CTA matches the calendar: Send it to someone training at home with nothing
 - PASS - one ask only: none in the spoken script
