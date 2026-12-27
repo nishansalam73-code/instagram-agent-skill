@@ -11,12 +11,12 @@ script, caption, comment or DM. Filled in from the user's own answers on
 - **Name:** Marcus
 - **Handle:** @riseup1275
 - **What I do, in one sentence:** I teach beginners how to build muscle at home,
-  with no gym and no equipment.
+  with no gym or bought equipment. The table row needs a sturdy table.
 - **Who I am talking to:** complete beginners training at home. No gym
   membership, nothing to buy, probably short on time and not sure they are doing
   it right. They have tried a workout video before and quit.
-- **What I sell:** nothing yet. The 4-move starter routine goes out free by DM
-  when someone comments PLAN.
+- **What I sell:** nothing yet. The 4-move starter routine is free in public
+  posts. It stays in public content where the caption gives it.
 
 ## What I sound like
 
@@ -52,8 +52,9 @@ script, caption, comment or DM. Filled in from the user's own answers on
 Three to five things I believe that some of my audience does not. These are
 where the good reels come from.
 
-1. **You do not need a gym or equipment to build muscle.** A floor, four moves
-   and 20 minutes is enough, and it is enough for years, not weeks.
+1. **You do not need a gym or bought equipment to build muscle.** A floor, a
+   sturdy table, four moves and 20 minutes is enough, and it is enough for years,
+   not weeks. The table row needs a sturdy table.
 2. **Effort is the thing beginners get wrong, not gear.** Most people stop a set
    when it starts to feel hard instead of two reps before they fail. That is the
    whole difference between a workout and a hard set.
@@ -98,8 +99,9 @@ and ask me for the real one.
 - **My keyword CTA, if I use one:** PLAN. One word, sayable out loud, said in the
   video as well as written in the caption.
 - **What the keyword sends them:** the 4-move starter routine: push-up, split
-  squat, row with a bag, glute bridge. 3 sets of each, stop 2 reps before you
-  fail, add 1 rep a week.
+  squat, table row, glute bridge. Start with 2 sets of each and 2 days a week.
+  Stop 2 reps before you fail. Add 1 rep a week. Build gradually to 3 sets and
+  3 days when ready.
 - **Where my link goes:** nowhere. No link in captions. The routine goes out by
   DM.
 
