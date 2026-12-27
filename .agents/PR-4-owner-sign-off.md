@@ -12,7 +12,7 @@ No draft is approved yet. All 10 drafts and all 10 fact-check records still have
 ## Current state
 
 - All 10 drafts pass script validation: **16/16 checks, caption READY, 0 failures**.
-- Plan hooks, on-screen cards, CTAs, story teases and evidence match the revised drafts.
+- Plan hooks, on-screen cards, CTAs, story teases and evidence match the revised drafts. The plan header now records that those fields were revised after fact-check.
 - The starter routine is the same in the four routine drafts, `voice.md` and `FULFILLMENT.md`: push-up, split squat, table row, glute bridge. Start with 2 sets each and 2 days a week. Build to 3 sets and 3 days when ready.
 - The `voice.md` wording conflict is resolved. Both copies say no gym or bought equipment, and that the table row needs a sturdy table. The three finished scripts are unchanged.
 - 6 Reels are **overdue** as of 2026-12-27: #2 (2026-12-09), #15 (2026-12-11), #3 (2026-12-14), #4 (2026-12-16), #10 (2026-12-23), #5 (2026-12-25).
@@ -86,7 +86,6 @@ Primary pages ACSM, NHS, Merck and ISSN and the secondary guides S12 and S13 wer
 
 ## Non-blocking documentation notes
 
-- The plan header still says "nothing was added here." Titles, hooks, cards, CTAs and evidence were revised after fact-check. Update that header so the plan describes its own edits.
 - Draft file names still use old slugs such as `walking-wont-build-legs` and `one-shake-isnt-protein`. These names are internal and are not published. Rename only if you want a clean archive.
 - The three finished scripts still use the old bag row and 3-set routine. They are not approved for the current PLAN DM.
 - S3 is over one year old and is not used as strength evidence. Do not add a walking-trend claim without current data.
