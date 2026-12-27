@@ -11,7 +11,7 @@ script, caption, comment or DM. Filled in from the user's own answers on
 - **Name:** Marcus
 - **Handle:** @riseup1275
 - **What I do, in one sentence:** I teach beginners how to build muscle at home,
-  with no gym and no equipment.
+  with no gym or bought equipment. The table row needs a sturdy table.
 - **Who I am talking to:** complete beginners training at home. No gym
   membership, nothing to buy, probably short on time and not sure they are doing
   it right. They have tried a workout video before and quit.
@@ -52,8 +52,9 @@ script, caption, comment or DM. Filled in from the user's own answers on
 Three to five things I believe that some of my audience does not. These are
 where the good reels come from.
 
-1. **You do not need a gym or equipment to build muscle.** A floor, four moves
-   and 20 minutes is enough, and it is enough for years, not weeks.
+1. **You do not need a gym or bought equipment to build muscle.** A floor, a
+   sturdy table, four moves and 20 minutes is enough, and it is enough for years,
+   not weeks. The table row needs a sturdy table.
 2. **Effort is the thing beginners get wrong, not gear.** Most people stop a set
    when it starts to feel hard instead of two reps before they fail. That is the
    whole difference between a workout and a hard set.

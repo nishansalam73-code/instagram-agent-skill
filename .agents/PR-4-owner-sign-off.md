@@ -14,6 +14,7 @@ No draft is approved yet. All 10 drafts and all 10 fact-check records still have
 - All 10 drafts pass script validation: **16/16 checks, caption READY, 0 failures**.
 - Plan hooks, on-screen cards, CTAs, story teases and evidence match the revised drafts.
 - The starter routine is the same in the four routine drafts, `voice.md` and `FULFILLMENT.md`: push-up, split squat, table row, glute bridge. Start with 2 sets each and 2 days a week. Build to 3 sets and 3 days when ready.
+- The `voice.md` wording conflict is resolved. Both copies say no gym or bought equipment, and that the table row needs a sturdy table. The three finished scripts are unchanged.
 - 6 Reels are **overdue** as of 2026-12-27: #2 (2026-12-09), #15 (2026-12-11), #3 (2026-12-14), #4 (2026-12-16), #10 (2026-12-23), #5 (2026-12-25).
 - 4 Reels are **upcoming**: #6 (2026-12-28), #8 (2026-12-30), #13 (2027-01-01), #9 (2027-01-04).
 
@@ -41,13 +42,14 @@ Decision: `[ ]` Reschedule   `[ ]` Post late   `[ ]` Archive. New dates: _______
 Decision for #5: `[ ]` Staff daily for 7 days   `[ ]` Remove DM promise   Date: __________  
 Decision for #9: `[ ]` Staff daily for 7 days   `[ ]` Remove DM promise
 
-### 3. Approve the voice wording for "no equipment" and the old routine references
+### 3. Resolved: voice wording for bought equipment and the sturdy table
 
-**Evidence:** `voice.md` still says "no gym and no equipment" and "A floor, four moves and 20 minutes is enough." The current starter routine includes a table row, and `FULFILLMENT.md` says to use a sturdy, heavy table. The voice sample `.agents/reels/home-muscle-beginner-30s.md` and the three finished scripts in `.agents/scripts/` still show the older bag row, 3 sets and 3 days. The finished scripts must not be changed under the current instruction.
+**Resolved 2026-12-27.** Both `.agents/voice.md` and `~/.claude/instagram/voice.md` now say "no gym or bought equipment" and that the table row needs a sturdy table. The two copies are byte-identical. The earlier conflict with the table row is closed.
 
-**Recommendation:** Approve one wording change to `voice.md`: "no gym and no bought equipment; the table row needs a sturdy table." Treat the three finished scripts and the old sample as archive only. Do not use them for the current PLAN DM or as current routine instructions. If you later want those finished scripts edited, give a separate explicit instruction.
+**Evidence:** The old profile text said "no gym and no equipment" and "A floor, four moves and 20 minutes is enough." The starter routine includes a table row, and `FULFILLMENT.md` says to use a sturdy, heavy table. The voice sample `.agents/reels/home-muscle-beginner-30s.md` and the three finished scripts in `.agents/scripts/` still show the older bag row, 3 sets and 3 days. The finished scripts were not changed.
 
-Decision: `[ ]` Approve `voice.md` wording change   `[ ]` Keep current wording and accept a table as household furniture  
+**Recommendation:** Treat the three finished scripts and the old sample as archive only. Do not use them for the current PLAN DM or as current routine instructions. If you later want those finished scripts edited, give a separate explicit instruction.
+
 Decision: `[ ]` Mark old sample and finished scripts as archive-only
 
 ## Draft-by-draft approval list
@@ -119,6 +121,7 @@ After the owner approves, update each record's status and the draft `fact_check`
 - `cd .agents/skills/ig-prep && python3 -m unittest test_prep -v`: **18 tests OK**.
 - `cd .agents/skills/ig-publish && python3 -m unittest test_publish`: **58 tests OK**.
 - `.agents/scripts`: **no changes**.
-- `.agents/voice.md` and `~/.claude/instagram/voice.md`: **byte-identical**.
+- `.agents/voice.md` and `~/.claude/instagram/voice.md`: **byte-identical** after the wording update.
 - `git diff --check`: **clean**.
+- Checks were re-run after the voice wording update.
 - No live publishing was enabled or run. PR #4 was not merged.
