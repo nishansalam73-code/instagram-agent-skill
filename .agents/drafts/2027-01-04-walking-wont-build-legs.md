@@ -4,8 +4,8 @@
 - **Formula:** #22 Contrarian Flip
 - **Hook:** "Don't swap squats for steps. Add resistance." - 80.2 STRONG
 - **On screen:** DON'T SWAP SQUATS
-- **Length:** 28.94s across 10 scenes at 170 wpm (voice.md pace)
-- **CTA:** Comment PLAN - the 4-move starter routine by DM
+- **Length:** 28.24s across 10 scenes at 170 wpm (voice.md pace)
+- **CTA:** Comment PLAN - the 4-move starter routine
 - **Evidence:** NHS-STRENGTH and MERCK-WALKING: walking is aerobic activity, not strength training; even vigorous walking has little strengthening effect on lower-body strength unless the person is very deconditioned (Jul 2026 and 2 Apr 2026). ACSM-2026 and NHS-STRENGTH: train all major muscle groups at least 2 days a week, at least 2 sets, effort near 2-3 reps in reserve, gradual progression (Apr and Jul 2026). S13: beginners start with 2 sessions a week, 2 sets, 2-3 reps before failure for 2-4 weeks, then build to 3 sessions and 3 sets; table rows train the back and biceps (Trainera, 20 Nov 2026; secondary summary).
 
 ## Scene by scene
@@ -65,10 +65,10 @@
 - **Say:** "Add one rep next week. Write the number down."
 - **On screen:** +1 REP NEXT WEEK
 
-### Scene 10 - 0:26.1 to 0:28.9 (2.82s)
+### Scene 10 - 0:26.1 to 0:28.2 (2.12s)
 - **Camera:** MCU, lean in slightly, point at the lens once.
 - **Action:** One nod. No wave, no smiley sign-off.
-- **Say:** "Comment PLAN and I'll send the four-move starter."
+- **Say:** "Comment PLAN for the four-move starter."
 - **On screen:** COMMENT PLAN
 
 ## Edit
@@ -80,7 +80,7 @@
 
 ## Caption
 
-Comment PLAN and I'll send you the 4-move starter routine by DM.
+Comment PLAN for the 4-move starter routine.
 
 Walking is good, but it is not strength training for your legs. Add some resistance for stronger legs.
 
@@ -96,18 +96,18 @@ Walking stays. Add this home workout, not just more steps.
 
 - PASS - day is in the calendar: 2027-01-04 REEL #9
 - PASS - same idea and formula as the calendar: #9 #22 Contrarian Flip
-- PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine by DM
+- PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine
 - PASS - one ask only: comment a keyword in the spoken script
 - PASS - hook scores 50+: 80.2 STRONG (7 words)
 - PASS - hook lands inside 3s: 2.5s
 - PASS - no scene over 4s: longest 3.9s
-- PASS - length in range: 28.9s
-- PASS - length near target: 28.9s against a 30.0s target
+- PASS - length in range: 28.2s
+- PASS - length near target: 28.2s against a 30.0s target
 - PASS - voice guard clean: no forbidden claim in the script
 - PASS - no figure without a source: 0 figure(s), all in the calendar evidence
 - PASS - on-screen cards are 6 words or fewer: longest 5 words across 10 cards
 - PASS - every scene has a camera direction: 10 scenes
-- PASS - every scene has a spoken line: 10 scenes, 82 words
+- PASS - every scene has a spoken line: 10 scenes, 80 words
 - PASS - scenes run in order: timecodes ascend
 - PASS - caption lints READY: VERDICT  READY
 
@@ -117,7 +117,7 @@ Walking stays. Add this home workout, not just more steps.
 - **Reviewed:** 2026-12-27
 - **Reviewer:** Freebuff editorial review; account owner must confirm before filming
 - **Note:** Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.
-- **CTA fulfilment:** PLAN DM kept because this Reel is upcoming and the manual workflow can be planned. The owner must check comments and message requests daily for 7 days and use FULFILLMENT.md. If not staffed, remove the DM promise before posting.
+- **CTA fulfilment:** DM promise removed. The CTA asks for a comment without promising a DM or personal follow-up. The 4-move starter routine stays in the public caption. No daily manual DM staffing is needed. Do not add a DM promise unless FULFILLMENT.md is staffed.
 
 ### Sources checked
 

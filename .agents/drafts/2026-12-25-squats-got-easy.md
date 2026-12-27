@@ -4,8 +4,8 @@
 - **Formula:** #12 The Objection
 - **Hook:** "Squats got easy? Fine. Try this instead." - 59.0 OK
 - **On screen:** SQUATS GOT EASY?
-- **Length:** 29.64s across 10 scenes at 170 wpm (voice.md pace)
-- **CTA:** Comment PLAN - the 4-move starter routine by DM
+- **Length:** 28.94s across 10 scenes at 170 wpm (voice.md pace)
+- **CTA:** Comment PLAN - the 4-move starter routine
 - **Evidence:** ACSM-2026 and NHS-STRENGTH: gradual progression; train major muscle groups at least 2 days a week; at least 2 sets; effort near 2-3 reps in reserve (Apr and Jul 2026). S13: rear-foot-elevated split squats are a harder split-squat variation; beginners start with 2 sets and 2-3 reps before failure, then build to 3 sets (Trainera, 20 Nov 2026; secondary summary). S12: a 1-second pause appears in a beginner tempo; keep the kneecap in line with the toes (The Workout Mag, 11 Sep 2026; secondary summary). Setup and form cues need an on-camera check.
 
 ## Scene by scene
@@ -65,10 +65,10 @@
 - **Say:** "You may be ready for a harder variation."
 - **On screen:** TRY A HARDER VARIATION
 
-### Scene 10 - 0:26.8 to 0:29.6 (2.82s)
+### Scene 10 - 0:26.8 to 0:28.9 (2.12s)
 - **Camera:** MCU, lean in slightly, point at the lens once.
 - **Action:** One nod. No wave, no smiley sign-off.
-- **Say:** "Comment PLAN and I'll send the four-move starter."
+- **Say:** "Comment PLAN for the four-move starter."
 - **On screen:** COMMENT PLAN
 
 ## Edit
@@ -80,7 +80,7 @@
 
 ## Caption
 
-Comment PLAN and I'll send you the 4-move starter routine by DM.
+Comment PLAN for the 4-move starter routine.
 
 If squats feel easy, your legs may have adapted. Try a rear-foot-elevated split squat.
 
@@ -96,28 +96,28 @@ Easy squats may mean your leg workout needs a progression. Add it to your home w
 
 - PASS - day is in the calendar: 2026-12-25 REEL #5
 - PASS - same idea and formula as the calendar: #5 #12 The Objection
-- PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine by DM
+- PASS - CTA matches the calendar: Comment PLAN - the 4-move starter routine
 - PASS - one ask only: comment a keyword in the spoken script
 - PASS - hook scores 50+: 59.0 OK (7 words)
 - PASS - hook lands inside 3s: 2.5s
 - PASS - no scene over 4s: longest 3.9s
-- PASS - length in range: 29.6s
-- PASS - length near target: 29.6s against a 30.0s target
+- PASS - length in range: 28.9s
+- PASS - length near target: 28.9s against a 30.0s target
 - PASS - voice guard clean: no forbidden claim in the script
 - PASS - no figure without a source: 0 figure(s), all in the calendar evidence
 - PASS - on-screen cards are 6 words or fewer: longest 4 words across 10 cards
 - PASS - every scene has a camera direction: 10 scenes
-- PASS - every scene has a spoken line: 10 scenes, 84 words
+- PASS - every scene has a spoken line: 10 scenes, 82 words
 - PASS - scenes run in order: timecodes ascend
 - PASS - caption lints READY: VERDICT  READY
 
 ## Fact-check record
 
 - **Status:** pending
-- **Reviewed:** 2026-12-25
+- **Reviewed:** 2026-12-27
 - **Reviewer:** Freebuff editorial review; account owner must confirm before filming
 - **Note:** Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.
-- **CTA fulfilment:** PLAN DM kept because this Reel is dated today and the manual workflow can be staffed. The owner must check comments and message requests daily for 7 days and use FULFILLMENT.md. If not staffed, remove the DM promise before posting.
+- **CTA fulfilment:** DM promise removed. The CTA asks for a comment without promising a DM or personal follow-up. No daily manual DM staffing is needed. Do not add a DM promise unless FULFILLMENT.md is staffed.
 
 ### Sources checked
 

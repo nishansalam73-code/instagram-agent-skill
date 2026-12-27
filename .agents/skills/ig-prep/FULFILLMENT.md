@@ -25,8 +25,8 @@ the official Instagram app.
    gradually to 3 sets and 3 days when ready. Use a sturdy, heavy table for the
    table row. Stop if something hurts.
    Keep the PLAN DM promise only in drafts that are dated today or upcoming and
-   can be staffed. The overdue #4 draft now asks for a comment without promising
-   a DM. Check this before each post.
+   can be staffed. The overdue #4 draft, #5 and #9 now ask for a comment without
+   promising a DM. Check this before each post.
 
 ## Daily manual workflow
 

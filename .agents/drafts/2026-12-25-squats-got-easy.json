@@ -21,10 +21,10 @@
   "fact_check_record": {
     "idea_id": 5,
     "status": "pending",
-    "reviewed": "2026-12-25",
+    "reviewed": "2026-12-27",
     "reviewer": "Freebuff editorial review; account owner must confirm before filming",
     "source_note": "Script validation checks format and voice, not facts. This record covers the listed claims only. The owner makes the final call.",
-    "cta_fulfillment": "PLAN DM kept because this Reel is dated today and the manual workflow can be staffed. The owner must check comments and message requests daily for 7 days and use FULFILLMENT.md. If not staffed, remove the DM promise before posting.",
+    "cta_fulfillment": "DM promise removed. The CTA asks for a comment without promising a DM or personal follow-up. No daily manual DM staffing is needed. Do not add a DM promise unless FULFILLMENT.md is staffed.",
     "sources": [
       {
         "id": "ACSM-2026",
@@ -219,7 +219,7 @@
     {
       "camera": "MCU, lean in slightly, point at the lens once.",
       "action": "One nod. No wave, no smiley sign-off.",
-      "spoken": "Comment PLAN and I'll send the four-move starter.",
+      "spoken": "Comment PLAN for the four-move starter.",
       "on_screen": "COMMENT PLAN"
     }
   ]

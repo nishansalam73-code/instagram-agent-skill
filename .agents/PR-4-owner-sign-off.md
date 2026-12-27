@@ -13,7 +13,8 @@ No draft is approved yet. All 10 drafts and all 10 fact-check records still have
 
 - All 10 drafts pass script validation: **16/16 checks, caption READY, 0 failures**.
 - Plan hooks, on-screen cards, CTAs, story teases and evidence match the revised drafts. The plan header now records that those fields were revised after fact-check.
-- The starter routine is the same in the four routine drafts, `voice.md` and `FULFILLMENT.md`: push-up, split squat, table row, glute bridge. Start with 2 sets each and 2 days a week. Build to 3 sets and 3 days when ready.
+- The starter routine is the same in the four routine drafts, `voice.md` and `FULFILLMENT.md`: push-up, split squat, table row, glute bridge. Start with 2 sets each and 2 days a week. Build to 3 sets and 3 days when ready. The routine stays in public content where the caption gives it, such as #9.
+- The manual PLAN DM promise is removed from #5 and #9. Their captions, spoken lines, plan CTAs and fact-check records now ask for a comment without promising a DM or personal follow-up. No daily DM staffing is needed for these two Reels. Their on-screen text remains `COMMENT PLAN`. Their story teasers use only a poll and had no DM promise.
 - The `voice.md` wording conflict is resolved. Both copies say no gym or bought equipment, and that the table row needs a sturdy table. The three finished scripts are unchanged.
 - 6 Reels are **overdue** as of 2026-12-27: #2 (2026-12-09), #15 (2026-12-11), #3 (2026-12-14), #4 (2026-12-16), #10 (2026-12-23), #5 (2026-12-25).
 - 4 Reels are **upcoming**: #6 (2026-12-28), #8 (2026-12-30), #13 (2027-01-01), #9 (2027-01-04).
@@ -29,18 +30,17 @@ No draft is approved yet. All 10 drafts and all 10 fact-check records still have
 - move it to a new date and update the plan, story teasers and CTA notes, or
 - mark it as archive and do not post it.
 
-Do not present an overdue Reel as a current-day post. If #5 is posted late, update its DM note and staffing plan first.
+Do not present an overdue Reel as a current-day post. If #5 is posted late, update its date in the plan and story teaser first. #5 no longer promises a DM, so no DM staffing plan is needed.
 
 Decision: `[ ]` Reschedule   `[ ]` Post late   `[ ]` Archive. New dates: ____________________
 
-### 2. Confirm manual PLAN DM staffing for #5 and #9
+### 2. Resolved: manual PLAN DM promise removed from #5 and #9
 
-**Evidence:** #5 and #9 captions and spoken CTAs promise a DM. `FULFILLMENT.md` requires the owner to check comments and message requests at least once a day for 7 days after posting. No tool sends DMs. The #5 record was reviewed on 2026-12-25 and says the Reel is "dated today"; that date is now overdue. #9 is dated 2027-01-04. #4 no longer promises a DM.
+**Resolved 2026-12-27.** #5 and #9 no longer promise a DM or personal follow-up. Their captions and spoken lines now ask for a comment, like #4. The plan CTAs, fact-check records and draft files match. The 4-move starter routine stays in public content where the caption gives it, such as #9. No daily manual DM staffing is needed for #5 or #9.
 
-**Recommendation:** Confirm daily staffing for #5 and #9, or remove the DM promise from any draft you cannot staff and re-run the script and caption checks. Do not use the old finished scripts as the current DM copy; see decision 3.
+**Evidence:** #5 and #9 captions and spoken lines now say `Comment PLAN for the 4-move starter routine.` and `Comment PLAN for the four-move starter.` The on-screen text is `COMMENT PLAN`, with no DM promise. The story teasers are poll-only. `prep.py` no longer prints the manual DM note for any draft. `FULFILLMENT.md` still covers the old finished script #14, which was not changed.
 
-Decision for #5: `[ ]` Staff daily for 7 days   `[ ]` Remove DM promise   Date: __________  
-Decision for #9: `[ ]` Staff daily for 7 days   `[ ]` Remove DM promise
+**Recommendation:** Do not add a DM promise to #5 or #9. If you later staff the manual workflow, use `FULFILLMENT.md`. Do not use the old finished scripts as current DM copy; see decision 3.
 
 ### 3. Resolved: voice wording for bought equipment and the sturdy table
 
@@ -63,11 +63,11 @@ Each item below is still `fact_check: pending`. The recommendation is a suggeste
 | **#3** 2026-12-14 | Table row safety. "Monday and Thursday" is a schedule suggestion. | `S13`: sturdy table and table rows for the back and biceps. `ACSM-2026` and `NHS-STRENGTH`: at least 2 days a week. Record marks the weekday choice as opinion. | Approve the weekday suggestion. Show a stable table setup. Keep "No gym. No weights." Do not claim "no equipment." |
 | **#4** 2026-12-16 | "If rep 8 feels easy, do two more" is only partly supported and can sound like a fixed rule. Push-up and split-squat form need a check. DM promise is removed. | `ACSM-2026` and `S13`: stop about 2-3 reps before failure; failure is not required. Record calls rep 8 a teaching example, not a rule. Record says DM promise removed. | Approve only as an example. Keep "stop with two reps left" and clean form. Do not reinstate a DM promise unless you can staff it. |
 | **#10** 2026-12-23 | The 15-minute label needs a real timing check with 4 moves, 2 sets each and rest. "Not a warm-up" is only partly supported. | `S4`: 45.1% of new workouts are under 15 minutes; this is usage data, not proof that 15 minutes is enough. `S12`: a 15-minute circuit is a short-session option when time is short. Record open check: time two sets of each move on camera. | Time the full session with rest on camera. If it runs over 15 minutes, change the label or format before posting. Keep the "short session" wording. Check the table setup. |
-| **#5** 2026-12-25 | Rear-foot-elevated split squat on a chair; knee, foot and balance check; 1-second bottom pause; "easy squats may mean your legs adapted"; overdue date and DM staffing. | `S13`: rear-foot-elevated split squat is a harder variation; sturdy table and chair safety. `S12`: keep the kneecap in line with the second and third toes; 1-second pause is a beginner tempo cue. Record says "easy" can also come from short range or low effort. #5 record still says "dated today" from 2026-12-25. | Approve after checking the chair does not slide and the knee and foot stay aligned. Keep "may." Confirm the pause is comfortable. Reschedule #5 and confirm daily DM staffing, or remove the DM promise. |
+| **#5** 2026-12-25 | Rear-foot-elevated split squat on a chair; knee, foot and balance check; 1-second bottom pause; "easy squats may mean your legs adapted"; overdue date. | `S13`: rear-foot-elevated split squat is a harder variation; sturdy table and chair safety. `S12`: keep the kneecap in line with the second and third toes; 1-second pause is a beginner tempo cue. Record says "easy" can also come from short range or low effort. Record says the DM promise is removed. | Approve after checking the chair does not slide and the knee and foot stay aligned. Keep "may." Confirm the pause is comfortable. Reschedule #5. No DM staffing is needed. |
 | **#6** 2026-12-28 | "Home training is not the easy option" is an opinion. Table row safety. "No machine counts here" describes the demo. | `S5`: rising gym anxiety drives at-home demand; bodyweight and bands can deliver results; it does not compare home and gym difficulty. Record calls the "not easy" line opinion. | Approve only as opinion in delivery. Do not claim home training is harder than gym training. Check the table setup. |
 | **#8** 2026-12-30 | No gram target or body-weight dose is given. S12's protein number conflicts with the primary source. | `ISSN-2017`: 1.4-2.0 g/kg/day for most exercising people; spread protein across the day about every 3-4 hours; food and supplements can both supply protein. `S12` says 1.6-2.2 g/kg/day, which does not match the ISSN range. The draft gives no numbers. | Approve the general food-first wording with no gram target and no medical advice. If you want to add a number later, check the primary ISSN source and keep it general. |
 | **#13** 2027-01-01 | "If it isn't written, you can't check it" is a practical tip, not a proven rule. Notebook and phone notes need a privacy check. | `S13`: write down every set; the source states the stronger "cannot progress" line, but no primary guideline was found for that exact claim. Record keeps the softer wording. | Approve the softer tracking tip. Show notebook and phone notes clearly, with no personal data, handles or private details on screen. |
-| **#9** 2027-01-04 | Table row safety. PLAN DM promise needs daily staffing. | `NHS-STRENGTH` and `MERCK-WALKING`: walking is aerobic, not strength training; even vigorous walking has little strengthening effect unless the person is very deconditioned. `S13`: sturdy table, 2 sets and 2 days, build to 3 sets and 3 days. | Approve the walking and routine wording. Check the table setup. Confirm daily DM staffing for 7 days after posting, or remove the DM promise. |
+| **#9** 2027-01-04 | Table row safety. The DM promise is removed. | `NHS-STRENGTH` and `MERCK-WALKING`: walking is aerobic, not strength training; even vigorous walking has little strengthening effect unless the person is very deconditioned. `S13`: sturdy table, 2 sets and 2 days, build to 3 sets and 3 days. Record says the DM promise is removed and the starter routine stays in the public caption. | Approve the walking and routine wording. Check the table setup. No DM staffing is needed. |
 
 ## Source key
 
@@ -87,7 +87,7 @@ Primary pages ACSM, NHS, Merck and ISSN and the secondary guides S12 and S13 wer
 ## Non-blocking documentation notes
 
 - Draft file names still use old slugs such as `walking-wont-build-legs` and `one-shake-isnt-protein`. These names are internal and are not published. Rename only if you want a clean archive.
-- The three finished scripts still use the old bag row and 3-set routine. They are not approved for the current PLAN DM.
+- The three finished scripts still use the old bag row, 3-set routine and PLAN DM CTA. They are not approved for the current PLAN DM.
 - S3 is over one year old and is not used as strength evidence. Do not add a walking-trend claim without current data.
 
 ## Owner decision
@@ -116,7 +116,7 @@ After the owner approves, update each record's status and the draft `fact_check`
 
 ## Checks run
 
-- `python3 .agents/skills/ig-prep/prep.py --all --check --today 2026-12-27`: **10/10 drafts pass, 16/16 checks each, caption READY, 0 failures** (6 overdue, 4 upcoming).
+- `python3 .agents/skills/ig-prep/prep.py --all --check --today 2026-12-27`: **10/10 drafts pass, 16/16 checks each, caption READY, 0 failures** (6 overdue, 4 upcoming), with no manual DM note.
 - `cd .agents/skills/ig-prep && python3 -m unittest test_prep -v`: **18 tests OK**.
 - `cd .agents/skills/ig-publish && python3 -m unittest test_publish`: **58 tests OK**.
 - `.agents/scripts`: **no changes**.

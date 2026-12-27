@@ -140,9 +140,19 @@ class PrepTests(unittest.TestCase):
         self.assertIn("Comment PLAN", cap4)
         self.assertNotIn("I'll send", cap4)
         data5, cap5 = with_files(5)
-        self.assertTrue(prep.dm_promise_in(data5, cap5))
+        self.assertFalse(prep.dm_promise_in(data5, cap5))
+        self.assertIn("Comment PLAN", cap5)
+        self.assertNotIn("I'll send", cap5)
         data9, cap9 = with_files(9)
-        self.assertTrue(prep.dm_promise_in(data9, cap9))
+        self.assertFalse(prep.dm_promise_in(data9, cap9))
+        self.assertIn("Comment PLAN", cap9)
+        self.assertNotIn("I'll send", cap9)
+        for idea_id in (4, 5, 9):
+            data, caption = with_files(idea_id)
+            self.assertIn("DM promise removed", data["fact_check_record"]["cta_fulfillment"])
+            spoken = " ".join(s["spoken"] for s in data["scenes"])
+            self.assertNotIn("DM", caption + spoken)
+            self.assertNotIn("I'll send", caption + spoken)
 
         for idea_id in (3, 6, 9, 10):
             data, caption = with_files(idea_id)
@@ -210,12 +220,10 @@ class PrepTests(unittest.TestCase):
             self.assertIn(f'- **Hook (spoken):** "{hook}"', block, f"#{idea_id} hook")
             self.assertIn(f'- **On screen:** {card}', block, f"#{idea_id} card")
             cta = next(line for line in block.splitlines() if line.startswith("- **CTA:** "))
-            if idea_id == "4":
+            if idea_id in ("4", "5", "9"):
                 self.assertIn("Comment PLAN", cta)
                 self.assertNotIn("DM", cta)
                 self.assertNotIn("I'll send", cta)
-            elif idea_id in ("5", "9"):
-                self.assertIn("by DM", cta)
             self.assertNotIn("no equipment", cta.lower(), f"#{idea_id} CTA")
             self.assertTrue(stories.get(idea_id), f"#{idea_id} has no story tease")
             expected_poll = card if card.endswith("?") else card + "?"
@@ -350,11 +358,13 @@ class PrepTests(unittest.TestCase):
         self.assertEqual(len(list((self.tmp / "drafts").glob("*.json"))), 10)
 
     def test_dm_promise_note_and_manual_fulfilment_checklist(self):
+        synthetic = {"scenes": [{"spoken": "Comment PLAN and I'll send the four-move starter."}]}
+        self.assertTrue(prep.dm_promise_in(synthetic, ""))
+        self.assertTrue(prep.dm_promise_in({}, "Comment PLAN and I'll send it by DM."))
         self.assertEqual(run_prep(self.args("--date", "2026-12-25"))[0], 0)
         code, out, _ = run_prep(self.args("--check", "--date", "2026-12-25"))
         self.assertEqual(code, 0)
-        self.assertIn("FULFILLMENT.md", out)
-        self.assertIn("manual DM", out)
+        self.assertNotIn("promise a manual DM", out)
         self.assertIn("FACT_CHECK.md", out)
         self.assertIn("not factual truth", out)
         fulfillment = (HERE / "FULFILLMENT.md").read_text(encoding="utf-8")
