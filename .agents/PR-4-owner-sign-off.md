@@ -15,7 +15,7 @@ No draft is approved yet. All 10 drafts and all 10 fact-check records still have
 - Plan hooks, on-screen cards, CTAs, story teases and evidence match the revised drafts. The plan header now records that those fields were revised after fact-check.
 - The starter routine is the same in the four routine drafts, `voice.md` and `FULFILLMENT.md`: push-up, split squat, table row, glute bridge. Start with 2 sets each and 2 days a week. Build to 3 sets and 3 days when ready. The routine stays in public content where the caption gives it, such as #9.
 - The manual PLAN DM promise is removed from #5 and #9. Their captions, spoken lines, plan CTAs and fact-check records now ask for a comment without promising a DM or personal follow-up. No daily DM staffing is needed for these two Reels. Their on-screen text remains `COMMENT PLAN`. Their story teasers use only a poll and had no DM promise.
-- The `voice.md` wording conflict is resolved. Both copies say no gym or bought equipment, and that the table row needs a sturdy table. The three finished scripts are unchanged.
+- The `voice.md` wording conflict is resolved. Both copies say no gym or bought equipment, and that the table row needs a sturdy table. Both copies also no longer say the starter routine goes out by DM. They say the routine is free in public posts and stays in public content where the caption gives it. The two copies are byte-identical. The three finished scripts are unchanged.
 - 6 Reels are **overdue** as of 2026-12-27: #2 (2026-12-09), #15 (2026-12-11), #3 (2026-12-14), #4 (2026-12-16), #10 (2026-12-23), #5 (2026-12-25).
 - 4 Reels are **upcoming**: #6 (2026-12-28), #8 (2026-12-30), #13 (2027-01-01), #9 (2027-01-04).
 
@@ -44,9 +44,9 @@ Decision: `[ ]` Reschedule   `[ ]` Post late   `[ ]` Archive. New dates: _______
 
 ### 3. Resolved: voice wording for bought equipment and the sturdy table
 
-**Resolved 2026-12-27.** Both `.agents/voice.md` and `~/.claude/instagram/voice.md` now say "no gym or bought equipment" and that the table row needs a sturdy table. The two copies are byte-identical. The earlier conflict with the table row is closed.
+**Resolved 2026-12-27.** Both `.agents/voice.md` and `~/.claude/instagram/voice.md` now say "no gym or bought equipment" and that the table row needs a sturdy table. Both copies also no longer say the starter routine goes out by DM. They now say the routine is free in public posts and stays in public content where the caption gives it. The two copies are byte-identical. The earlier conflict with the table row and the DM wording is closed.
 
-**Evidence:** The old profile text said "no gym and no equipment" and "A floor, four moves and 20 minutes is enough." The starter routine includes a table row, and `FULFILLMENT.md` says to use a sturdy, heavy table. The voice sample `.agents/reels/home-muscle-beginner-30s.md` and the three finished scripts in `.agents/scripts/` still show the older bag row, 3 sets and 3 days. The finished scripts were not changed.
+**Evidence:** The old profile text said "no gym and no equipment", "A floor, four moves and 20 minutes is enough." and that the starter routine goes out free by DM when someone comments PLAN. The current profile has none of those DM lines, and a byte comparison of the two copies passes. The starter routine includes a table row, and `FULFILLMENT.md` says to use a sturdy, heavy table. The voice sample `.agents/reels/home-muscle-beginner-30s.md` and the three finished scripts in `.agents/scripts/` still show the older bag row, 3 sets, 3 days and the old PLAN DM CTA. The finished scripts were not changed.
 
 **Recommendation:** Treat the three finished scripts and the old sample as archive only. Do not use them for the current PLAN DM or as current routine instructions. If you later want those finished scripts edited, give a separate explicit instruction.
 
@@ -120,7 +120,7 @@ After the owner approves, update each record's status and the draft `fact_check`
 - `cd .agents/skills/ig-prep && python3 -m unittest test_prep -v`: **18 tests OK**.
 - `cd .agents/skills/ig-publish && python3 -m unittest test_publish`: **58 tests OK**.
 - `.agents/scripts`: **no changes**.
-- `.agents/voice.md` and `~/.claude/instagram/voice.md`: **byte-identical** after the wording update.
+- `.agents/voice.md` and `~/.claude/instagram/voice.md`: **byte-identical** after the wording update, with no PLAN DM promise in the voice profile.
 - `git diff --check`: **clean**.
 - Checks were re-run after the voice wording update.
 - No live publishing was enabled or run. PR #4 was not merged.

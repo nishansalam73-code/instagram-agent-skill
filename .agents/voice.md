@@ -15,8 +15,8 @@ script, caption, comment or DM. Filled in from the user's own answers on
 - **Who I am talking to:** complete beginners training at home. No gym
   membership, nothing to buy, probably short on time and not sure they are doing
   it right. They have tried a workout video before and quit.
-- **What I sell:** nothing yet. The 4-move starter routine goes out free by DM
-  when someone comments PLAN.
+- **What I sell:** nothing yet. The 4-move starter routine is free in public
+  posts. It stays in public content where the caption gives it.
 
 ## What I sound like
 
